@@ -4,3 +4,8 @@ site/
 .env
 .DS_Store
 .vscode/
+
+# 개인 메모·캡처 문서 (API 키가 들어 있을 수 있음)
+*.docx
+*.pdf
+~$*

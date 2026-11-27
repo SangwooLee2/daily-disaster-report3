@@ -17,6 +17,13 @@
 </li>
 {% endmacro %}
 
+{# 기상법(2026-09-18 시행): 기상청 자료를 보여 주는 화면에서 바로 출처·가공 사실을 확인할 수 있어야 한다 #}
+{% macro kma_caption(items) %}
+{% if items | selectattr("sources", "ne", none) | map(attribute="sources") | map("first") | map(attribute="name") | select("equalto", "기상청") | list %}
+<p class="caption">자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)</p>
+{% endif %}
+{% endmacro %}
+
 {% block body %}
 <header>
   <h1>전국 재난·통신·교통 일일 현황</h1>
@@ -28,7 +35,7 @@
 </header>
 
 {% if report.sample %}<div class="notice"><strong>⚠️ 샘플 데이터입니다.</strong> 화면 확인용 가상 사례이며 실제 상황이 아닙니다.</div>{% endif %}
-<div class="notice">모든 항목은 <strong>언론 보도·웹 검색 기반</strong>으로 자동 수집했습니다. 각 항목의 출처 링크에서 원문을 확인하세요.</div>
+<div class="notice">기상특보·지진 항목은 <strong>기상청</strong>, 도로 돌발·통제·산불·위험물질 차량 사고 항목은 <strong>국토교통부 국가교통정보센터</strong> 공식 자료이고, 그 밖의 항목은 <strong>언론 보도</strong>를 AI(Google Gemini)로 묶고 요약했습니다. 각 항목의 출처 링크에서 원문을 확인하세요.</div>
 
 <section>
   <h2>한눈에 보기</h2>
@@ -47,6 +54,7 @@
   <h2><span class="badge critical">긴급</span> 지금 확인해야 할 사항</h2>
   {% if urgent %}
   <ul class="events">{% for e in urgent %}{{ event_item(e) }}{% endfor %}</ul>
+  {{ kma_caption(urgent) }}
   {% else %}
   <p class="empty">진행 중인 긴급 사항 없음</p>
   {% endif %}
@@ -58,6 +66,7 @@
   <h2>{{ label }}</h2>
   {% if items %}
   <ul class="events">{% for e in items %}{{ event_item(e) }}{% endfor %}</ul>
+  {{ kma_caption(items) }}
   {% else %}
   <p class="empty">보고 기간 중 접수된 사항 없음</p>
   {% endif %}

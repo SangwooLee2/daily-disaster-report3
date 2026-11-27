@@ -1,0 +1,240 @@
+{
+  "report_date": "2026-11-15",
+  "generated_at": "2026-11-15T23:45:11+09:00",
+  "window": {
+    "start": "2026-11-14T07:00:00+09:00",
+    "end": "2026-11-15T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 24건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 17건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 31건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 72건 → 사건 6건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "남양주 단독주택 화재",
+      "summary": "경기 남양주시의 한 단독주택에서 화재가 발생해 60대 남성 1명이 숨졌습니다.",
+      "region": [
+        "경기"
+      ],
+      "started_at": "2026-11-14T09:35:02+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "인천일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WQXNoV3NjdDVib21zenhRZEdPRUFtZlVmS2dRSk9rdjdIVS14cEJQR0prQm5LakRQUDVWMjdEUGs5cUZmcFFUMUtwbUIzWFJXcFBpT0hDeEZ0Q2I5emZOcmRCWDRvWFJyU3JoMUJydVA?oc=5",
+          "published_at": "2026-11-14T09:35:02+09:00"
+        }
+      ],
+      "id": "2026-11-15-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "강원 고성 버스 추돌 사고",
+      "summary": "강원 고성군에서 버스 추돌 사고가 발생하여 9명이 부상을 입었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-11-14T21:55:18+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EcTA2WjV1M1REZEh5OWdRLURnVmdaSmk1Q2JHMWJfRjhxLWdRVFR1V09hZXZRQWw4MmRBanpNek9JajBvSURmb3NjdkhBOGpoYURHVXdZTFFYWVRxeHc?oc=5",
+          "published_at": "2026-11-14T21:55:18+09:00"
+        }
+      ],
+      "id": "2026-11-15-disaster-0002"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "전국 국립공원 탐방로 입산 통제",
+      "summary": "11월 15일부터 한 달간 전국 18개 국립공원 내 148개 탐방로 출입이 통제됩니다.",
+      "region": [
+        "전국"
+      ],
+      "started_at": "2026-11-15T00:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "OMATE 시니어",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05REtNRmN1b3VOZzZ6cmNITEl4ZTFWeVRNaEswZ2g5aWhFbUlOWEZGS04xNy0yd3BzQWhYNG94Q3lTTnQ3OTFla1FuQzBwSVBIdkZzeHJ2WmlVa29wYnFhRTc3by0?oc=5",
+          "published_at": "2026-11-14T19:37:07+09:00"
+        }
+      ],
+      "id": "2026-11-15-traffic-0003"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "미국 관제 장애 여파 인천공항 미국행 항공편 결항·지연",
+      "summary": "미국 관제 통신망 장애 여파로 인천국제공항을 출발하는 미국행 여객기가 결항되거나 지연된 후 운항이 정상화되었습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-11-14T11:10:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10WVhWbHo4Y3Q0bVVaQnhxbTVpblEycUxwYV9DaWh4U2g0VmM2M0w4X3dXQU5wOXR1UWVid0EyTmpQa0YzUlFEbDRnbw?oc=5",
+          "published_at": "2026-11-14T11:10:00+09:00"
+        },
+        {
+          "name": "경기일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TLTV6M3l1bkdxQ1owWnJVcnhnY0VlMzhuRzV4WGJ1TERRY3JOUnAxQ04wWGZ1V3dpRFZVeloyQ3JSbE1UNWVTQ2J4YWRHNUtiZjVxSE1jeEhyeHM?oc=5",
+          "published_at": "2026-11-14T11:25:00+09:00"
+        },
+        {
+          "name": "중앙신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNZ0pDeDAydHAtdHM0SU1WS1VyVENxODJEY3AyVFBmY3hkSV9xZ3NNZjZjTUo0RHZjaDhyUkZBU01lWHlVenZXdU03YVF2bExnR0xCbWV4WEdoR1F5UE9iZnRhR3RJQWhHWmRZZlVKVk1ZYjhRMDNiTFoyVDdVYzd4Q0dJakMwdk82X0RVNHF4ZGlIdk9RVnUtZk41dmRiMjhBMGhORUM2RG92YjY1bVd1c2NEU24wQVB3RUpkWk44cGtnT3pMM3ZNMUdYbUJKSjBHdG5HZk16WE5LbXAxTU9YcXcyMTV6UVpDazZiWUUwcUIteXRoTDRQdGFLTHB4c0VsWUphZzVmWE42XzdLdmlvbXByZUZJSUc1RlJyRWFRaTdHbkZLZmNqZEE5OERHTUxua1YyN3RDMDlpWUNpdG5zOXIxUjdFRzdqSWNvV3Z3dFZFWFVYd1RESHo2RmxNZ3hrN0tiRm1SaE5Cbl9lYlZLTEptSGxLTG9aZTBHS2c0QkJpYy0xeEVB?oc=5",
+          "published_at": "2026-11-14T12:03:16+09:00"
+        },
+        {
+          "name": "뉴스웍스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tM0czMnBWYmlZYWhQSTB1a3FIT1pIUHE4enZuQmdtOC1HY21XV1czUXRVY3RBMXFjZUdoUldReWV3eEwyMkg5Sk40SkVpRS0tS2xsZDNubm1NSU4xWU04dGpiNGtCdmhkRzcxTkMtelRpTkHSAXNBVV95cUxOLTNHMzJwVmJpWWFoUEkwdWtxSE9aSFBxOHp2bkJnbTgtR2NtV1dXM1F0VWN0QTFxY2VHaFJXUXlld3hMMjJIOUpONEpFaUUtLUtsbGQzbm5tTUlOMVlNOHRqYjRrQnZoZEc3MU5DLXpUaU5B?oc=5",
+          "published_at": "2026-11-14T12:09:29+09:00"
+        },
+        {
+          "name": "쿠키뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00cGYtWXlkS2VRSlJnVm1Ob2dSWDk5TVdxM1Z5QUJGSXhGNkhMV2lsSnl6bTBCNVlscVBpRzZxakR5SUNOazdEUnJXcHRFOTNvczlTM0xXWU9JWVE5SmZPODZDbw?oc=5",
+          "published_at": "2026-11-14T12:09:57+09:00"
+        },
+        {
+          "name": "프리진뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCb3lBS3VQZ3RoTVlUWmFUT1NOQTA2Ujg2dGphb0Y1dEZVZkJjMjFnRDdxa2xUMGZLczRySW1Tem9ZTlR3NTAxb0ZmV0JUX0F3QnA0aVU2ZUJNREhzc2czU29rallVVlBnR3VoWlk4Yw?oc=5",
+          "published_at": "2026-11-14T12:22:38+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90bUt6aHdldnE1cEYyaTVCN0pyUWl6ZTZOVURnVURaX0M1WWRmOS15b1VRZXZXSS1xYWFBRkQ1NXU0cHhzZDhhTjlQUQ?oc=5",
+          "published_at": "2026-11-14T12:51:47+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDM2lxYkV4WFY2ZGE4Ui05MUl4eklrMlBEajZtY1NLcUhyV3ZIVGJDYkE1aFBMRmIzLU5QcTJwY19ob3M2a3pFTklENA?oc=5",
+          "published_at": "2026-11-14T13:01:46+09:00"
+        }
+      ],
+      "id": "2026-11-15-traffic-0004"
+    },
+    {
+      "category": "telecom",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "마이크로소프트 365 서비스 장애",
+      "summary": "마이크로소프트 365 및 아웃룩에서 클라우드 장애가 발생하여 국내 기업 업무와 이메일 수발신에 차질이 빚어졌습니다.",
+      "region": [
+        "전국"
+      ],
+      "started_at": "2026-11-14T17:03:59+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "머니투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PbkdJM3RYQl8zX3pTaEtqeGtvdEhZUFNsS3RHVERFS280MS1pVk5wOGxmamV6eE15SGstVXQyNlNJOFgzcURRcVhoRmRCZ2lsRW1aVTA2NVdXZFJlYkhpb19xNnpKZGfSAWxBVV95cUxOYzZZR3ZNNU0xZElvZGctUld3QkdFVnRibHpkbWE2ZUxOSUtyZlFqZ1hMVzZLSTRseGpwRjB3Nk9ZLXRidWJxMlJxUi1McUN0WHcxUWdTVFpwY0wza0VGMFpZQlpqM2FMWFY4aW4?oc=5",
+          "published_at": "2026-11-14T17:03:59+09:00"
+        },
+        {
+          "name": "NSP통신",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jNGpQR3hpWG9jSGlIUVhKOWNPWnctZ0U1ZDFxOEQ1Z0E5dExWZmYtcFJ2NldHbnRiZ0ZZeXJRZE1Lb3U4N015WTUxS3B3N1pTcHRmb2VwdHFKZGFkd19Vdg?oc=5",
+          "published_at": "2026-11-14T17:42:48+09:00"
+        },
+        {
+          "name": "디지털데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ST2Y2bEVzOXJ1VmdPNWZWVnhMSm52SU4wbjROVTJPem1zRElpS0xaRXB6TXVHRXE3MGtoV01tZWw0cVRQV2dmaXVwRXNiQlRMYnlvbDdzRnlaS01XV3Jtb1VfaUc?oc=5",
+          "published_at": "2026-11-14T19:36:29+09:00"
+        }
+      ],
+      "id": "2026-11-15-telecom-0005"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "인천 고잔톨게이트 인근 승용차 추돌 및 화재",
+      "summary": "인천 고잔톨게이트 인근에서 승용차 추돌 후 화재가 발생했으나 인명피해 없이 14분 만에 진화되었습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-11-14T14:54:40+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yTVJCRTAycFNCRnRtMy1PTWdDMlpaVk5za3FnRXRzSldYX3RpXzZGOFVtb3VVVWtnYjF2RlpWWFZwR3VEV3VyLWs3UQ?oc=5",
+          "published_at": "2026-11-14T14:54:40+09:00"
+        },
+        {
+          "name": "경기일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Da2tGMXlQRzJUMTRJZ3cwTzV0cDREX0J2cDdMTnJvNk1KZFdJSnJ3WUhlaHJOb192MlRCMml2SFJOZkh6cS1SWFp4RHE4OGRVbXlyS29zVW5mNVE?oc=5",
+          "published_at": "2026-11-14T17:00:13+09:00"
+        }
+      ],
+      "id": "2026-11-15-disaster-0006"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "report_date": "2026-11-07",
+  "generated_at": "2026-11-15T23:48:42+09:00",
+  "window": {
+    "start": "2026-11-06T07:00:00+09:00",
+    "end": "2026-11-07T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 5건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 48건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 3건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 14건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 65건 → 사건 6건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "풍랑경보 발효 중",
+      "summary": "동해중부안쪽먼바다, 동해중부바깥먼바다, 동해남부북쪽바깥먼바다에 풍랑경보가 발효 중입니다. (기상청 발표 11-06 11:00 ~ 11-06 16:00)",
+      "region": [],
+      "started_at": "2026-11-06T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-06T16:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0001"
+    },
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "부산 불꽃축제 광안대교 전면 통제",
+      "summary": "부산 불꽃축제 개최로 인해 광안대교 구간 통행이 전면 통제됩니다.",
+      "region": [
+        "부산"
+      ],
+      "started_at": "2026-11-06T17:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "https://www.2news.co.kr/",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LQ1E4R05XNm5ZOUVsQ2pCQVM4em9UWldwZXRUcGQzWjJvNWRqak43ZjI0TFUtU2RadFNaeFdKYWFOekZLaGl1MFdHdVp5V1FGcFJuOXlsUXk5cnVQcGtOMDM2WnRTVjBB?oc=5",
+          "published_at": "2026-11-06T17:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-traffic-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "경남 통영 조선소 작업자 사망 사고",
+      "summary": "경남 통영시 조선소에서 작업자가 사망하는 인명피해 사고가 발생했습니다.",
+      "region": [
+        "경남"
+      ],
+      "started_at": "2026-11-06T21:02:06+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYOGZuRVJ2QU9wRnNLYWsySUEyTGhhZ0Y0MjViZ0M0cVNMMEtIMTRZRUQ1aGZLNFBtNnJ6YXROdFRTUTA0LWc5cDhzNDFFbUVMRTNrSzgtLU9fMlIwcGc?oc=5",
+          "published_at": "2026-11-06T21:02:06+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "가로수 충돌 승용차 화재 사망 사고",
+      "summary": "승용차가 가로수를 들이받은 후 발생한 화재로 60대 운전자가 사망했습니다.",
+      "region": [],
+      "started_at": "2026-11-07T04:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oWlozejlZZVZfYWNzZ2xodFNqZnQwb1QtUDl1Q0RJbVlCUHU1ZmxIeTRDVGZFWUc4NncwSWJtbzJfd2QyVkRyal9BQ1k1ZTF6SHhYN3hpcnpWLWtDd2c?oc=5",
+          "published_at": "2026-11-07T04:30:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "제주도서부앞바다, 동해남부남쪽안쪽먼바다, 동해남부남쪽바깥먼바다, 경북북부앞바다, 경북남부앞바다, 동해중부안쪽먼바다 등 8개 구역에 풍랑주의보가 발효 중입니다. 보고 기간 중 전남북부서해앞바다, 제주도동부앞바다, 강원북부앞바다, 강원중부앞바다, 강원남부앞바다, 서해중부바깥먼바다 등 12개 구역에서는 해제되었습니다. (기상청 발표 11-06 07:00 ~ 11-07 07:00)",
+      "region": [
+        "경북",
+        "제주"
+      ],
+      "started_at": "2026-11-06T07:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-07T07:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0005"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "주말 서울 도심 대규모 집회 및 마라톤 도로 통제",
+      "summary": "주말 서울 도심과 여의도, 서강대교, 세종대로 일대에서 대규모 집회와 마라톤 행사가 열려 주요 도로 통행이 통제됩니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-11-06T09:50:17+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "청년일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0NzBDWjZLT2U4OHFtZTdSb3FIWkNBSHdib1NFbm8wTUt6NG1uVmlGOUI1ZmRmRzNTY3NyLTBJN0ZiTF9icDdBbkxEOTBoSEdKczlDRUc4cFVlS1Z6QTBFSEoxak1ocVE?oc=5",
+          "published_at": "2026-11-06T09:50:17+09:00"
+        },
+        {
+          "name": "위키트리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05RUdaVlZzOWZoMnpHcXRTWF9YX2U3Rk05X1hrLUNRWWNnNEhPaGJYU0xKcEpLamlETVBqQl9YalgxdmhvYTg3WE9KaUVYbjVqUi0zSlF3?oc=5",
+          "published_at": "2026-11-06T10:11:00+09:00"
+        },
+        {
+          "name": "한국재난뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GcDk4dFNnV2RhdGowdnVDZ2hJdTdfUHFaUXk0VXBNWjJiNVJ2NUpST2hIVzBQYzdxR002RjVBSEdnM1Jjak9BZnc0eUZfRUlPOHVScHBFNWhPcWRPNTJBemJaSGFZU3kxUWc?oc=5",
+          "published_at": "2026-11-06T10:58:20+09:00"
+        },
+        {
+          "name": "전국매일신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfWG9UR2VhLXh4T2FrRmRFS1QzTVlBa19aWW95aUU4UW1YQjgxMTNXVkpaZXhodWZlTjM1OTB0MmJUN0p3TjY3Rko5d1pJbzhOb292RWNUTjdBaTBaaXpiV0lwUWcyN2lIcXREbUpR?oc=5",
+          "published_at": "2026-11-06T11:26:49+09:00"
+        },
+        {
+          "name": "코리아이글뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fME42aDdRb3JlYS1xZlVVOV81aXNrZUpGazdqN0JCSXZrMFUyY2NDa21QV2NhQmcyMENwZVYxS2dRMDctZlUyNjRsejF6TldPZ0pwM29HRi1Bc0VTcFhvdG9GMXJRMTdoZmxJeWVDa2VVQ1E?oc=5",
+          "published_at": "2026-11-06T12:00:00+09:00"
+        },
+        {
+          "name": "애드뉴스인천",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02aFF6X1kxNjQ2UHhjTUZpc3MzTXlGMXhJQjhTNW1CbXl3T3JZZ3prNVNfYjhsaEVZZXB5R2Z4NFNQeHJZV3ptRUM2ZVZlZzRob3ZHRkZlQm5MLWRKRndCZjBSaWVoNUFlTEIw?oc=5",
+          "published_at": "2026-11-06T14:24:00+09:00"
+        },
+        {
+          "name": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rNWJaZTFoRmVSRzB3em81NWptSW1xYTYycXB5M2prb1VlWWpUQUY0bEpXZDZCNG9EMUpwVDhsUjdxTVZEd1Y5Vm5XZ3AxaThyN0tFbw?oc=5",
+          "published_at": "2026-11-06T17:00:00+09:00"
+        },
+        {
+          "name": "국민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JdlByd3pmcmw4WjNubFFlU1g0WS0weDBDWFNfaFZmQTNrbjZUSzVTUkV1d0dSeVN1d0xfUklhUy1mdkY5MzBneDZzekZzMFJSZTV3bEw2elM?oc=5",
+          "published_at": "2026-11-06T17:00:00+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUNTIwUHhTcVlDWWFweF9qZldEb3dJeGdkc1JIWFNKSGtpUVl4dmhIOXl1Q3N5WTdTTFUyQm5RdVo2MEk0dS1XZW5BOA?oc=5",
+          "published_at": "2026-11-07T06:07:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-traffic-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "한파주의보 발효 중",
+      "summary": "함양서북부, 합천군서북부, 거창군남부, 산청군북부, 산청군서남부, 하동군남부 등 45개 구역에 한파주의보가 발효 중입니다. (기상청 발표 11-06 11:00)",
+      "region": [
+        "경기",
+        "강원",
+        "충북",
+        "전남",
+        "경북",
+        "경남"
+      ],
+      "started_at": "2026-11-06T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-06T11:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "대전당진고속도로 화물차 화재 사고",
+      "summary": "충남 공주시 대전당진고속도로 당진 방향에서 가스통을 실은 5톤 화물차에 불이 나 고속도로 통제가 이루어졌으며, 불은 폭발 없이 진화되었습니다.",
+      "region": [
+        "충남"
+      ],
+      "started_at": "2026-11-06T08:59:57+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "국제뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zcDVLWmhkSzd0NmtjWTR0Rms3ZmJ4RFZqcGczZjVFWXVmSU9mY25DUEJFb1JidW9LSlJVbHZtQkJydlNQZEp3ZnJYSjg4UlF2a2loZXhrN3l2UjRRajlnYVVlWVlnejVZQkZuOUZn?oc=5",
+          "published_at": "2026-11-06T08:59:57+09:00"
+        },
+        {
+          "name": "이투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pWkpxS2FSOUl4OUFOQXVxc1hsZy1PbDBoLU9ObWR4N0l4YnhPcXBLdWFhOFR0eGJpOXJ1bzhQVERDM1R4eGpYZGZCY3gza1dwZEcxeQ?oc=5",
+          "published_at": "2026-11-06T09:04:00+09:00"
+        },
+        {
+          "name": "백제뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wclJGNWtidEdOVjJ1U1JtMjNYNmdBdkVXaXBGRHFLQlMyT2JSLVM1bkRVaFRmMjFtc0piNjJ2WXdJeTBsY09RRm50MFB2V3o2T0dyX3dtVlhHMzhXSnQ5YUtfLWdIRVJkbl80LQ?oc=5",
+          "published_at": "2026-11-06T10:16:16+09:00"
+        },
+        {
+          "name": "에이티엔뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUQ2RrTGN0NkdHekZxWDNKVnhrV0tnTVZmZFZZVzNfTjNhVU90MHNkNUZOUlFjOUR2VGlOX203REFxMVdDcFB2SVlJTmQxcW1lQ0t0UkFwTHViMUNlRkRBVl85UWtyZDJzZ0l0eA?oc=5",
+          "published_at": "2026-11-06T11:22:44+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "ongoing",
+      "title": "건조주의보 발효 중",
+      "summary": "고성군평지, 속초시평지, 양양군평지에 건조주의보가 발효 중입니다. (기상청 발표 11-06 10:00)",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-11-06T10:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-06T10:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0009"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "강풍주의보 해제",
+      "summary": "보고 기간 중 제주시동부, 제주시서부, 서귀포시서부, 여수시, 고흥군남부, 완도군(여서도 제외) 등 17개 구역의 강풍주의보가 해제되었습니다. (기상청 발표 11-06 08:00 ~ 11-07 02:00)",
+      "region": [
+        "인천",
+        "강원",
+        "충남",
+        "전남",
+        "제주"
+      ],
+      "started_at": "2026-11-06T08:00:00+09:00",
+      "ended_at": "2026-11-07T02:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-07T02:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0010"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "부산 대변항 태풍 피해 복구 완료",
+      "summary": "부산 대변항의 태풍 피해 복구 및 내진보강 공사가 완료되었습니다.",
+      "region": [
+        "부산"
+      ],
+      "started_at": "2026-11-06T17:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UU1BFVkNleG56eElfd0lFMFlVM3YwTDZ3YldGSmZNTmk0UEZrVU9SVGVNV05NUXhIclIteGVEdXN0ZHRHbWZweENxRFVGY2NLejJyeEt6eXMwWDTSAWBBVV95cUxNWHJqWVM4YVZwaTkwdVp4NFU1aUlHVWRxd0Z1ZW1hZnFZM1hheUhDZFJrWXJWQWV6cms2bFRDZllqSGRfcm1UbnczX2xMV0lvNDZlTkxVTEpKcU1DWFN6SkY?oc=5",
+          "published_at": "2026-11-06T17:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-07-disaster-0011"
+    }
+  ]
+}

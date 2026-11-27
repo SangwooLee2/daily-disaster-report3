@@ -20,6 +20,8 @@ from .config import (
     CATEGORIES, GEMINI_DEADLINE_SEC, GEMINI_FALLBACK_MODELS, GEMINI_MODEL, GEMINI_ROUNDS, KST, REGIONS,
     report_window,
 )
+from .its import collect_its
+from .kma import collect_kma
 
 RSS_URL = "https://news.google.com/rss/search"
 MAX_ARTICLES = 250  # Gemini에 넘길 최대 기사 수
@@ -66,7 +68,7 @@ PROMPT = """너는 대한민국 재난·통신·교통 상황을 정리하는 �
 - region은 다음 중에서만 고른다: {regions}, 전국. 알 수 없으면 빈 배열.
 - started_at은 기사로 알 수 있는 사건 시작 시각(ISO 8601, +09:00)이며, 모르면 null로 둔다.
 - summary는 일반 시민이 이해할 수 있는 쉬운 문장 1~2개로 쓴다.
-- 해당 사건이 없는 분야는 비워 둔다.
+- 해당 사건이 없는 분야는 비워 둔다.{official_rule}
 
 [출력] JSON 배열만 출력한다.
 [{{"category": "disaster|telecom|traffic", "severity": "critical|warning|info",
@@ -196,16 +198,28 @@ def _attach_sources(events: list, articles: list) -> None:
             event["started_at"] = cited[0]["published_at"].isoformat()
 
 
+OFFICIAL_RULE = """
+- 기상특보 발표·해제와 지진 발생 사실 자체는 기상청 공식 자료로 따로 싣는다. 이런 사건은 만들지 말고,
+  그로 인한 피해·대피·통제·결항 같은 후속 상황만 사건으로 쓴다."""
+
+
 def collect(report_date: date) -> dict:
-    """RSS 수집 + Gemini 1회 호출로 원시 사건 목록과 수집 상태를 돌려준다."""
+    """기상청·국가교통정보센터 공식 자료 + RSS 수집 + Gemini 1회 호출로 원시 사건 목록과 수집 상태를 돌려준다."""
     start, end = report_window(report_date)
-    articles, statuses = gather_articles(report_date)
+    official, statuses = collect_kma(report_date)
+    # 기상청 수집이 모두 성공했을 때만 Gemini에게 특보·지진 자체를 빼라고 한다 (실패하면 기사로 보완)
+    official_rule = OFFICIAL_RULE if all(s["ok"] for s in statuses) else ""
+    road_events, road_statuses = collect_its(report_date)
+    official += road_events
+    statuses += road_statuses
+    articles, rss_statuses = gather_articles(report_date)
+    statuses += rss_statuses
     gemini = {"name": "Gemini 분류·요약", "ok": False, "message": ""}
     statuses.append(gemini)
     if not articles:
         gemini["message"] = "분석할 기사가 없어 호출하지 않았습니다"
-        gemini["ok"] = any(s["ok"] for s in statuses[:-1])
-        return {"events": [], "sources_status": statuses}
+        gemini["ok"] = any(s["ok"] for s in rss_statuses)
+        return {"events": official, "sources_status": statuses}
     try:
         lines = "\n".join(
             f"{i} | {a['category']} | {a['published_at']:%m-%d %H:%M} | {a['press']} | {a['title']}"
@@ -213,15 +227,15 @@ def collect(report_date: date) -> dict:
         )
         text, model, failures = _ask_gemini(PROMPT.format(
             start=f"{start:%Y-%m-%d %H:%M}", end=f"{end:%Y-%m-%d %H:%M}",
-            regions=", ".join(REGIONS), articles=lines,
+            regions=", ".join(REGIONS), articles=lines, official_rule=official_rule,
         ))
         events = _extract_json(text)
         _attach_sources(events, articles)
         note = f" · 재시도 {len(failures)}회" if failures else ""
         gemini.update(ok=True, message=f"{model}: 기사 {len(articles)}건 → 사건 {len(events)}건{note}")
-        return {"events": events, "sources_status": statuses}
+        return {"events": official + events, "sources_status": statuses}
     except KeyError:
         gemini["message"] = "GEMINI_API_KEY가 설정되지 않았습니다 (.env 또는 환경 변수)"
     except Exception as e:  # F8: 수집 실패해도 발행은 계속한다
         gemini["message"] = f"{type(e).__name__}: {e}"[:300]
-    return {"events": [], "sources_status": statuses}
+    return {"events": official, "sources_status": statuses}

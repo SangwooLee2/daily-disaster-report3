@@ -1,0 +1,287 @@
+{
+  "report_date": "2026-11-16",
+  "generated_at": "2026-11-16T23:34:49+09:00",
+  "window": {
+    "start": "2026-11-15T07:00:00+09:00",
+    "end": "2026-11-16T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 2건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": true,
+      "message": "공식 정보 3건"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": true,
+      "message": "공식 정보 2건"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": true,
+      "message": "공식 정보 1건"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 55건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 9건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 27건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 91건 → 사건 1건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "강원 영월 주택 화목난로 폭발 사고",
+      "summary": "강원도 영월군의 한 주택에서 화목난로가 폭발하는 사고가 발생해 일가족 등 7명이 중경상을 입었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-11-15T07:20:41+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45V1UwWVFBUmFrYlpiNGhQLU5PQTJDR0w3UTNMeXpXdXlKRHZoeFJYSFoxWFQ5azNwSW5hV2ZWV0Y3Y2N0TVh4Q0djUmc4TVVxdTFvakhOeFR4NkQxbGJqT9IBYEFVX3lxTE45V1UwWVFBUmFrYlpiNGhQLU5PQTJDR0w3UTNMeXpXdXlKRHZoeFJYSFoxWFQ5azNwSW5hV2ZWV0Y3Y2N0TVh4Q0djUmc4TVVxdTFvakhOeFR4NkQxbGJqTw?oc=5",
+          "published_at": "2026-11-15T07:20:41+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13NEJnVkpGZkxLcnJaa1lTSW5rSV9lcV92czczdGdsUWgwaHZJZGJES21zejlpMmFrSkYyR2xaY2RzQUhHem5QT2t2aw?oc=5",
+          "published_at": "2026-11-15T07:37:00+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5aktNQTNCaHZaalhOZkNHdjF2NDBLM2NXQlpUYVdpWkwwMkh6eXBoamxqal94UHoxSzNCT3B6bFZSWTFiNUNlLURJVmNHUy0tVjVCMA?oc=5",
+          "published_at": "2026-11-15T08:15:08+09:00"
+        },
+        {
+          "name": "이로운넷",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10d2E4b1QtMk5OcmVncDd0bVRlbmJIMjVFNnJCVEw5aUR4clF3cFItUzlwbEsyV0JzbXlDYkFJNmo3VGcxQWg3RmxvSzEyamhBS0gxMFVyV0dET25jUFh2d0NCeFhGQQ?oc=5",
+          "published_at": "2026-11-15T09:03:59+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IazdwMm1HQXNCV1ozVEEzalhMbWNKN21xWms4RlRlcDVhUWpYLXA3TmNqdmNKTE1DLVdGSmpWeWxES0w2SUc4aUxGUF9MNkJWOV9JSjVXS1V2ZEExWTd4YdIBYEFVX3lxTE9IazdwMm1HQXNCV1ozVEEzalhMbWNKN21xWms4RlRlcDVhUWpYLXA3TmNqdmNKTE1DLVdGSmpWeWxES0w2SUc4aUxGUF9MNkJWOV9JSjVXS1V2ZEExWTd4YQ?oc=5",
+          "published_at": "2026-11-15T11:38:27+09:00"
+        },
+        {
+          "name": "부산일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Eb05BaXROUF9kVmxvU281WUc4QWdITUVGT1pvZHlzS1JOcTh3ZGZsalJPX1dvVnJUMlZPa0t2M0djaUp6Ull0Q1NvTmRrM3lXbjdYcEN0eThDRzdGRmZqZFVOLWtqTG9kcXlhSjNPQlgtbHdiTVdz?oc=5",
+          "published_at": "2026-11-15T15:32:41+09:00"
+        },
+        {
+          "name": "강원일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWndBZHRucWNMTTFQQkNqck1HcGh3OERYb1FkbkxlcE9nb3JxZXppOTAxS2VYVllXTXVsWUx4SnlfaG5veTFMYUdXalN1eGJGYXJibk1KVE5SbEU?oc=5",
+          "published_at": "2026-11-16T00:20:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "경북북부앞바다, 동해남부북쪽안쪽먼바다, 동해중부안쪽먼바다, 동해중부바깥먼바다, 강원남부앞바다, 강원중부앞바다 등 8개 구역에 풍랑주의보가 발효 중입니다. (기상청 발표 11-15 12:30 ~ 11-16 07:00)",
+      "region": [
+        "강원",
+        "경북"
+      ],
+      "started_at": "2026-11-15T12:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-16T07:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "경기도 파주시 광탄면 발랑리 산불",
+      "summary": "경기도 파주시 광탄면 발랑리에서 산불이 발생해 인근 도로에 안내가 나갔습니다. [위험경보] 산불에 따른 인근 도로 주의 요망",
+      "region": [
+        "경기"
+      ],
+      "started_at": "2026-11-15T18:38:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "국토교통부 국가교통정보센터",
+          "type": "official",
+          "url": "https://www.its.go.kr/",
+          "published_at": "2026-11-15T18:38:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-disaster-0003"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "국도4호선 추돌사고",
+      "summary": "국도 국도4호선에서 추돌사고 상황이 발생했습니다.",
+      "region": [],
+      "started_at": "2026-11-16T00:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "국토교통부 국가교통정보센터",
+          "type": "official",
+          "url": "https://www.its.go.kr/",
+          "published_at": "2026-11-16T00:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-traffic-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "울릉도.독도에 강풍주의보가 발효 중입니다. (기상청 발표 11-16 01:30)",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-11-16T01:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-16T01:30:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-disaster-0005"
+    },
+    {
+      "category": "traffic",
+      "severity": "info",
+      "status": "ongoing",
+      "title": "한강대로77길 공사 통제",
+      "summary": "시군도 한강대로77길에서 공사 통제 상황이 발생했습니다. 한강대로77길 · 남영동삼거리 · 남영역앞교차로 · 양방향 전체차로 · [공사/전면통제] 원효가도교 개량공사 / 장소: 한강대로 77길 (남영역 1번출구 옆 굴다리) / 양방향 전면통제 · 도로공사 서울청",
+      "region": [],
+      "started_at": "2026-11-16T00:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "국토교통부 국가교통정보센터",
+          "type": "official",
+          "url": "https://www.its.go.kr/",
+          "published_at": "2026-11-16T00:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-traffic-0006"
+    },
+    {
+      "category": "traffic",
+      "severity": "info",
+      "status": "ongoing",
+      "title": "양재대로 공사 통제",
+      "summary": "국도 양재대로에서 공사 통제 상황이 발생했습니다. 양재대로 · 구룡지하차도 · 염곡동서지하차도 · 진행방향 전체차로 · [공사]2026년 정밀안전진단 및 내진성능평가,실태조사 / 장소: 양재대로 과천방향 구룡지하차도, 염곡동서지하차도(지하차도 옆 도로 통행가능) / 전면통제 · 도로공사 서울청",
+      "region": [],
+      "started_at": "2026-11-16T00:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "국토교통부 국가교통정보센터",
+          "type": "official",
+          "url": "https://www.its.go.kr/",
+          "published_at": "2026-11-16T00:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-traffic-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "충청남도 예산군 대흥면 대률리 산불",
+      "summary": "충청남도 예산군 대흥면 대률리에서 산불이 발생해 인근 도로에 안내가 나갔습니다. [위험경보] 산불에 따른 인근 도로 주의 요망 (종료 11-15 18:05)",
+      "region": [
+        "충남"
+      ],
+      "started_at": "2026-11-15T17:36:00+09:00",
+      "ended_at": "2026-11-15T18:05:00+09:00",
+      "sources": [
+        {
+          "name": "국토교통부 국가교통정보센터",
+          "type": "official",
+          "url": "https://www.its.go.kr/",
+          "published_at": "2026-11-15T17:36:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-disaster-0008"
+    },
+    {
+      "category": "traffic",
+      "severity": "info",
+      "status": "resolved",
+      "title": "위험물질 운송차량 사고 (11-16 00:47)",
+      "summary": "위험물질을 싣고 가던 차량의 사고가 접수되었습니다 (위치: 북위 35.812, 동경 129.173). 사고 처리가 종료되었습니다.",
+      "region": [],
+      "started_at": "2026-11-16T00:47:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "국토교통부 국가교통정보센터",
+          "type": "official",
+          "url": "https://www.its.go.kr/",
+          "published_at": "2026-11-16T00:47:00+09:00"
+        }
+      ],
+      "id": "2026-11-16-traffic-0009"
+    }
+  ]
+}

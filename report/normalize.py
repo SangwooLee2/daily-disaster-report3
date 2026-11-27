@@ -23,6 +23,8 @@ def _upgrade_severity(event: dict) -> str:
     severity = event["severity"]
     if event["status"] == "resolved":  # 복구 안내는 모델 판단을 그대로 쓴다
         return severity
+    if all(s.get("type") == "official" for s in event["sources"]):  # 기상청 공식 등급은 그대로 쓴다
+        return severity
     if any(w in text for w in CRITICAL_WORDS) or re.search(r"(?<!주의)경보", text):
         candidate = "critical"
     elif any(w in text for w in WARNING_WORDS):
