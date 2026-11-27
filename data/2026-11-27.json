@@ -1,0 +1,496 @@
+{
+  "report_date": "2026-11-27",
+  "generated_at": "2026-11-27T23:05:15+09:00",
+  "window": {
+    "start": "2026-11-26T07:00:00+09:00",
+    "end": "2026-11-27T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 3건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 61건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 7건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 48건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 116건 → 사건 7건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "인천 부평IC 크레인 전도 사고로 경인고속도로 진입 통제 후 재개",
+      "summary": "인천 부평IC 진입로에서 발생한 대형 크레인 전도 사고로 경인고속도로 진입이 28시간 동안 전면 통제되었다가 통행이 재개되었습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-11-26T07:51:35+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMzB1UUhwTlVNQXBlWE56eVdMWFN6bGlGSFZTQmZjWmR2eF9kZFlGX2pET0xmc3RJRGZuaDNCM3F3WGZLdlRlb0pCNlF4bVBfalI4OEZ5eVI4a0lFY0FyVNIBYEFVX3lxTE9GMzB1UUhwTlVNQXBlWE56eVdMWFN6bGlGSFZTQmZjWmR2eF9kZFlGX2pET0xmc3RJRGZuaDNCM3F3WGZLdlRlb0pCNlF4bVBfalI4OEZ5eVI4a0lFY0FyVA?oc=5",
+          "published_at": "2026-11-26T07:51:35+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyWFR4UUZmTHI5d1Jfak5SdUNKaDZxVFNhdEJ1MVJ2SGpJdk9CQWRPellWX1owZHNaOF96RWNJcDZhTGtUdkRSWEtTdw?oc=5",
+          "published_at": "2026-11-26T08:14:00+09:00"
+        },
+        {
+          "name": "OBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xOEZBZUo4dEszUUd6YkVpVmtkaGw0MkxXVE1qcjVYcVFIQ1gwMmp5NXdYVUZTc1l0a1h3UkJDQUJ3TXhqSW5zZk03c0sxVlM4emJPVnlwOU53VHY1b3hIQmV3RmhNRGQ1d3c?oc=5",
+          "published_at": "2026-11-26T08:43:19+09:00"
+        },
+        {
+          "name": "현대경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XYllWd0JLcE9jOVZPWHQ0RDFOaVRSMWJnTzl2VjlpT2tLRDdUcXltOTY3Uk9aQU56TVFYOFhFRDhXa1pvOFk1OEIwcGxOeGJDbFNXREE4Qk02TVdOZTF4bGp3NVZLNVg2bVhB?oc=5",
+          "published_at": "2026-11-26T09:57:10+09:00"
+        },
+        {
+          "name": "기호일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQnJTMnExWXdJS3VtY0ZUQ1Z0REFHZGd2bWpjUGdZMzE4T2YybDVHUmxieDFmaUwzUDB5N19IQmZtSl9aMDc1cUlRRFNFYWtvY3hmeml5N21VckpHX2dHdGxpaFAtY0hIVzNUNHVoVQ?oc=5",
+          "published_at": "2026-11-26T10:32:34+09:00"
+        },
+        {
+          "name": "KBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VRkNXZ2hacnNSbHE4N180RjBzQzlNNWxxY2FRbE9sbDY3S3ZxREpWRkdjcEhQQ0taT1ZZWkJuWUcyTlZKaW00LTYwWlZRV3RUSl9mVWpaSll4QWV1RTFnODFRUk1kZw?oc=5",
+          "published_at": "2026-11-26T11:53:00+09:00"
+        },
+        {
+          "name": "인천일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42TDlQb3Z2Q0ljLU90LTE5N1JWYUpZY2c0UG4zcnBkb2VaLW5uaHJ2NmxSUU9hWkQzMDVIYjlybVl4czJHR3FwdU1CTjhsQ244NXltR1JxWjNQNENaZEZnUWVZSHZISmFMb3NQelJkTW4?oc=5",
+          "published_at": "2026-11-26T12:39:00+09:00"
+        },
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZVHlvek9MNXhBaWFxbFNIM1BDbi1ZMmZvZVJOTGVHYVg2cVhUSFpUR3FhbTJRSmJJS0VSRGZXY2xIRThpcG1Malo4OVlvTjBVWHZCV3BodHpTc1ZiVjU4ZFJGZmFYbnlZNzQzQzMxMk5qMVk?oc=5",
+          "published_at": "2026-11-26T14:33:01+09:00"
+        },
+        {
+          "name": "인천투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4djlZRnh1M0FzRnZPZEVoZ0VOWHEyY1ktOWhCV3FkTWVacDJhWlJLbkVCNVJ4YlI3M0p6WTA4dzY2SEhPVXVYTDFhTDVrb0ZwRlZjWExsb1VwTDcyeGlPRXVtaWdQV0pXNUpjU0ZpV1g?oc=5",
+          "published_at": "2026-11-26T14:33:55+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OUnR1RHg4QWt6WUhzTHA0UjJOT195UmdQYm55dGMwUHFhSHNIak9seVFOMXdpWVZwZ29KVElxQWo0SkFtb21LYldNQVFlb3F6VWFTcFdRRXpKdVVUbDRHOdIBeEFVX3lxTFBuSlYtSTAzZkhwNDdNMlZxWVZSRXd0SXFxbVEtejNnOUYyWHhjUlZYVVlBWm90NEhud2Rwa1VEaE9IUWNQWEZJQ05mS2VVWDV5X05CNXpkV3phQmlTLWRIT0FpaHlPQ2V2SlE3ajdvM1BFTUhnVWlaVw?oc=5",
+          "published_at": "2026-11-26T15:27:21+09:00"
+        },
+        {
+          "name": "경인방송 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tdkhPa1VSM01veVhnWXpHYTkxcjJwWFNnS3BLZmRTNkp4ajhrS3Noc0Y4bGY4Ny03MDFhTVBHSk52ejIwNU9IM0l1Yk9Dc3RMZVVyc1RkU1l3OTQzNm45VklSVnZKMFNz0gFoQVVfeXFMTy12SE9rVVIzTW95WGdZekdhOTFyMnBYU2dLcEtmZFM2SnhqOGtLc2hzRjhsZjg3LTcwMWFNUEdKTnZ6MjA1T0gzSXViT0NzdExlVXJzVGRTWXc5NDM2bjlWSVJWdkowU3M?oc=5",
+          "published_at": "2026-11-26T16:52:37+09:00"
+        },
+        {
+          "name": "SBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1haGdSc0NwN3FxVm5aWVk2V3E5SWdwY1JnalVzSms0SXc4VEgxQ0FMYmNRMmJoMFBMUllZbjFIczVibWUtalpvMENUVjN2S0RUWGUxWFY3OFUzUU9FT2F5UEQ4RGlzOVZqMV8w0gFmQVVfeXFMUDFqV1NuVDdVb2t5akxUOVJFOFUzMHV4aFZSY2NJVzB5T1dNSjJhWjkyRVBuZjJFZGNJeVd0cW9CU2M0NTJaZFNfVVJRcHlhM2tmN01vM1JpakVHY3hwX1BFbTI5NjJR?oc=5",
+          "published_at": "2026-11-27T06:31:35+09:00"
+        }
+      ],
+      "id": "2026-11-27-traffic-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "경기 광명시 아파트 화재",
+      "summary": "경기 광명시의 한 아파트에서 불이 나 1명이 숨지고 1명이 중상을 입었습니다.",
+      "region": [
+        "경기"
+      ],
+      "started_at": "2026-11-26T11:26:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "인천일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQSEJVMXJsV1h2TlNvbDl2enFoUklfMm42clJzMVJhb051TUNKWTc0RDJRcmV5LTh1MjBJblhiU25SWFl5WVVKM0lkSnF5WXcwNHZ0bjZXaFBEWFJHUUlMTXJJendNV2sxYXI1bFhRZnQ?oc=5",
+          "published_at": "2026-11-26T11:26:00+09:00"
+        }
+      ],
+      "id": "2026-11-27-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "인천 남동국가산업단지 공장 화재",
+      "summary": "인천 남동국가산업단지 내 공장에서 화재가 발생해 1명이 사망했습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-11-26T21:53:25+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tekN1X0w1ODZPcjFGWTNnODZxNHp4SG44U3ZiRDd4RUUzTkJyQklRYk1YM0pidHFEZVo1a0lVTzAtTkt4ZGsxYjVLX0h5LTVIdXo0OFdYSFdNeUFBcWc?oc=5",
+          "published_at": "2026-11-26T21:53:25+09:00"
+        }
+      ],
+      "id": "2026-11-27-disaster-0003"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "철도노조 준법투쟁으로 전철 및 열차 지연·운휴",
+      "summary": "철도노조의 안전운행 투쟁(태업)으로 전국 광역전철과 KTX, 일반열차 수백 편이 지연 운행되고 일부 열차 운행이 중단되었습니다.",
+      "region": [
+        "전국"
+      ],
+      "started_at": "2026-11-26T07:44:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "위키트리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtMTY5YlV3dDVwRnFWaDBYQUIwQU8xUmY5WVAtR1N5bGd1TG01TU5hLVZ6RHc1TTNzdWZ4aVI3UVdqam1uT2c0X1pDdFNzSlNuM0ZXbXdR?oc=5",
+          "published_at": "2026-11-26T07:44:00+09:00"
+        },
+        {
+          "name": "뉴스핌",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0cTJ3bjI1eWdxdVhKc1prZ0ZqRlo4TkVaRFhrZS1BSDlKZEctSEdCb0JDVHpmeWNfcjk5di00SE53aTRHSHhicGd6SmVjQS05WjhWY0l1ZE1sQm43?oc=5",
+          "published_at": "2026-11-26T10:54:00+09:00"
+        },
+        {
+          "name": "머니투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iWXI0MDdlZ0ZCdWlmVnlxTXlzOGZNN1pBZlFlSW9xby1iU19yazFMcGFXYnA5U3hCZlQ0R2NuUUxSMnJUNm5IUUFfblEzSktIWFJGWmNVRzhBMV9JQ29vTy1uMXlzU1NBSnRF0gFwQVVfeXFMUFdwaWgwWWlvN2xzb1BibDJUUEY5SGVwamI0X2dPQzhUUURrVVJEeDc0V3I2aE9ENm1pYkJjc2w4eVc5X3FxSVJJS0trQnpMQmFpUWdlb3J2X0gwdDZmMXI1OVFRSmNra3EyYmpWT0Q3Rw?oc=5",
+          "published_at": "2026-11-26T11:02:22+09:00"
+        },
+        {
+          "name": "자본시장뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wVFR4QXNEVkZWeGpZQmZabV9RalVvWktGRDJ6Zmo0MS1jZjFGZGNTZGVVbDFfTlNCSEpDdkdoZ2Fxdnk0TmhqRTNITGY5MWVwZzV0Nk1kY2xJdUZoUU9lUGt5R2hubkE?oc=5",
+          "published_at": "2026-11-26T11:10:00+09:00"
+        },
+        {
+          "name": "대전일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10dXZZRHlwMV9ySGNEZGQ3cEt6VE9HXzNoblM0b3BIRkozM2xhYlJqZGx6NmNpWXhUSnNjNEpGOG1mdVhzaWZjcWwtUDM1aVFPNFFYTEpVVUhIWFRCSXhScG9vdzhhMnZTR19KUjVrRdIBc0FVX3lxTE1tcHNtY281eDd4R0M2YXRIUVlrZXdZM3lzRzVXOGNMeEN2ZXMxdHNZa093emh4cHo5Uk1EdHpndm90WlY0UWpTSmdVT0hVYkwxWGtvaTlJVUlTTC1UZlk0bDJqcFdrQVVBMUJ2SHVjeDdkTjQ?oc=5",
+          "published_at": "2026-11-26T15:57:00+09:00"
+        },
+        {
+          "name": "싱글리스트",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VNlN5Qzh2MFVGUFVrZWhEMGhFVWNkbXJ2V1pNUkd1R1d0dmpQVzM3RGNTSW9QRWpNMDBkZE1xS3RIWW5xbjhsOFdTVGUxZ1ZsLTZHX09vbW9tV2xaREM0Q2ZxZ3JqUQ?oc=5",
+          "published_at": "2026-11-26T16:11:05+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43LUoySjZzU05Gc2t1b2QzTEQtdXVfUlpsRlZkcm1ZZWtXTkJ4SmtITzZneVAzOG8xN0dZMDRQVzYwSFA2MUFySlJDNlc1QUdzb2RYZDdaMUdNREllMzFRS9IBeEFVX3lxTE9XZEFreTF6Y01MMmZsTFA3WHNHMWlQWngxZndlbi1ZVUswWlQzSkJnTzF5RUdKb0Q2RHRJeWhwWDNwclVPdWhDZGlxbHhFWDREdk52WVRydWc2MV8xT19VSmJHWElvWWlFbkJpS2NTVkhtNUFHbkpqTw?oc=5",
+          "published_at": "2026-11-26T16:21:27+09:00"
+        },
+        {
+          "name": "경기일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWkdhbHN1bXgtazQ3LXk3UEpBOEgzQjVwVHQ5WGo5dVlzR0FwVG5FNmJ4VXRTa19HeGtLUkRsSnZ2T2ZOQlI4c0xOMXhNOTJ1Z2hlUTU1dGVXb0E?oc=5",
+          "published_at": "2026-11-26T16:27:36+09:00"
+        },
+        {
+          "name": "이데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTlVNaGI2MU1GMldSUWpHZnZTSUpGLWwya1lCbENjS1RUQ1VTSThiNGRDVHhvaWlHU2hYSHd0d2tGMTlkZmlLamxDckl4Wl9UVkhIZW1VeWFkMTRTaEtiUXI3bFNsY212OHlLY05yQXdRVnI4c3hibDMzU18yNVMxaw?oc=5",
+          "published_at": "2026-11-26T16:34:17+09:00"
+        },
+        {
+          "name": "남도일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wNEV2M05aczl2XzFjY00yTnRoejBhRUNxUzlmanBQY0xObTg3SWR1dmtySXRmLU05MkdUUkJyZFJWQnB0ck9mNkdQbE9ZZzRxSXhUZGt1b2xtSlJwZjNTLUZmNmtOa2RiMW5JLXVRZ1_SAXBBVV95cUxPMDRFdjNOWnM5dl8xY2NNMk50aHowYUVDcVM5ZmpwUGNMTm04N0lkdXZrckl0Zi1NOTJHVFJCcmRSVkJwdHJPZjZHUGxPWWc0cUl4VGRrdW9sbUpScGYzUy1GZjZrTmtkYjFuSS11UWdf?oc=5",
+          "published_at": "2026-11-26T16:40:00+09:00"
+        },
+        {
+          "name": "위키트리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MRXdtWUhvR2pvMnZqLTlORVpVd3AxbkhyNE9mRnJGemhiVGp1TldrS3QyZ3l5SGZNMmtfOUg5dEg4bjVDdlplTEpIa0FtODdJc1RHcFNB?oc=5",
+          "published_at": "2026-11-26T18:00:00+09:00"
+        },
+        {
+          "name": "한국경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qdmN3ZGZBbkdmaTdud1l3OWM5TlkyZ3dzWkU5NmdSZDJ3czFQMGpWM0psbVh2eURIcm5VYVl6RWItUVRwbTRuTE52cmRXVmJnakRXSElYb05Rdw?oc=5",
+          "published_at": "2026-11-26T18:03:43+09:00"
+        },
+        {
+          "name": "한국경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzLWJHYml4akZmNGd4SzFLYThSb1hpRnc4S1VZeU1NNV8xdEJFQVA0MkkybWFvYm8zbkwtRjNKcFFac0Jtb1dSWTBad3d4VS14VVBMVHJsdkZvUQ?oc=5",
+          "published_at": "2026-11-26T18:07:48+09:00"
+        },
+        {
+          "name": "중앙일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41eVhscnB5dURlakQ0UnUwNzMwWk5meFVob1ROVHZSd3c5cVdySmpvT0lFNFJOMXlERzFwZ0c5TWFOWnlCT1JHbTV2RXF1UEthN1IzWFVB?oc=5",
+          "published_at": "2026-11-26T18:08:11+09:00"
+        },
+        {
+          "name": "남도일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIaXkzTE5rU3dvT3VscW45WE9hRUU5N0hfUUhjNTR4T2RKREwxdlpyYWdwb2VaUVRhWXktRmJFTDZCdm53azU4WXl6YU1yUFQydldseHRIRkdDaFNvV2lCUThQTmZ0dEp5aTM5SVE3ODTSAXBBVV95cUxQSGl5M0xOa1N3b091bHFuOVhPYUVFOTdIX1FIYzU0eE9kSkRMMXZacmFncG9lWlFUYVl5LUZiRUw2QnZud2s1OFl5emFNclBUMnZXbHh0SEZHQ2hTb1dpQlE4UE5mdHRKeWkzOUlRNzg0?oc=5",
+          "published_at": "2026-11-26T18:13:57+09:00"
+        },
+        {
+          "name": "이투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JdWRIbmlYVFNQOW1LZGtxbXhVZlNBSV9mS2p2OUNuTlJNaWZLZkhORHk4Zl92VmwxMGF4aXJRZkExZzROd3NOb3RlWWkybTlPSXZWMQ?oc=5",
+          "published_at": "2026-11-26T18:14:00+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wVEVlUXB4Z211MmtlQ0JFb3VZWVp1RUhxNmZRTWxWdnI0LUhmU0xFYi1rTkFJQ3NoQXkyb1Ayem1ZdTNMb045ck9jZjhJOXB6N3BUWFZndzZodlhhSGx4X9IBeEFVX3lxTFBmYUFadnZERmlpNmxlZkZSb0VQamptaWlOR3FNbzI5QVdpTy00MGNqSV9ZcVJrZTJMc2hGYkk1TTM0R2haNC02RS1hMU52LUEyVV9DcHJSUzJTX3JkbEVHcDdXcl9yV0Fadm9JV25wcUhJRlBNZjZ0NQ?oc=5",
+          "published_at": "2026-11-26T18:19:53+09:00"
+        },
+        {
+          "name": "이데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRTk5R0VDTXdlN3B4TlNXaFJwVzk1ZlI3d3B5ZGVYU3JyZDJfMmg0dFNiR0l5M1ZGLWVPbExUS0xBWjZuYWlfd3pJZHF6SmYyOVFNVFJJalNRYWg3aXRKQVp5a3dOWlEzVzN0cmtWM3FoUHB5VFNOTlgweEZKMF8waQ?oc=5",
+          "published_at": "2026-11-26T18:23:42+09:00"
+        },
+        {
+          "name": "강원도민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ReC1iZWotbU0wYWt1Yzd1RXE4ZUlyMmowUlhoQUZZM2hNTDQ3Sk05VTRXcHYxMlZSYXhHN0l2Z0o0Q3prS3kxWnVtbGdjSV9WSzloWUtfRk5wazE3aEdvaDE3TkZVSjA?oc=5",
+          "published_at": "2026-11-26T18:28:06+09:00"
+        },
+        {
+          "name": "서울일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPc25uS0hWRldFc0ZMTFoxWmduQXJfQkhUdjd5ZDFsZnRwbTZxcDZvODUtY3YyQjBFcUtKYjR2NjduejJHM2lWd3VpdGtta2hmS0ZITG5hMEFUeC1tWjRWSy02anM3VlYtbkVN0gFvQVVfeXFMUEh6R1RSN09TUWw2Sldib3V1OUdXTWxVLW5icVBPaFZXYmVDbWg0YXZkLTg4LVBjWkYtcjZZWXZKbGFnaFVpX1hMdGU4Umw0X2E5Qk5uMTFfWGtPSndMU2dBX3R6VGJxMDZqdUtTRkFz?oc=5",
+          "published_at": "2026-11-26T19:30:00+09:00"
+        },
+        {
+          "name": "서울신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHYU85SDQwTDZMWVc0ZGptbmYwWngteWNYaDJqNHo1Mk5BZGh0ZTRBVUM5ZjhQTW9Rd0RHOHA2ckJUbHJhOXlrcXdySnVMQ0NpYkdnNlNsUQ?oc=5",
+          "published_at": "2026-11-26T20:57:35+09:00"
+        },
+        {
+          "name": "경향신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ySURTdnBIX2p3ZGlFMXAxbHVfblBEb1N0ZDRBamRnMS1TUE12Q0c1am9PbXFUUDZFQnZyb09QVnoxWWVWZ2FDaDRwbjE3cVBBaDdCOWxxTWVqd9IBX0FVX3lxTE53bmtqM1F4eW8yUGtva2tFbGtFeE9wNDN1ZjNwb0hFZkQwMmVGWnBhR1ZDMGZkeHpiZC1QN2pPOUFaS2h1VDhaWW4wekxaazdvQXhPc2xXUkYzU2NXYWJJ?oc=5",
+          "published_at": "2026-11-26T21:06:00+09:00"
+        },
+        {
+          "name": "www.dt.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBESF9ETDVSYVo4LTRXMGNaMFNiWm1GTFZiaGxUN2xrNjBRRVk3eG5yWFZSdEhWeFNtNzdkYW55TjFWWG4tU05TVVczOVNrdw?oc=5",
+          "published_at": "2026-11-26T21:54:11+09:00"
+        },
+        {
+          "name": "OBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUTdwbWtOQi1CcEliWFhFRUhWSW10blFOOG5oUWFlZF9MLTNZeGxQM3BTNkpEQzZnUG9EbWtiYUxYMV9XTkIycHNINVhRZXFNWFZISjJKZUVaajVVN0poeE1sb1RpRWJqa2c?oc=5",
+          "published_at": "2026-11-26T22:39:06+09:00"
+        },
+        {
+          "name": "경상일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wVXdDdnJOZTQ5cm54aHRlVk5saEZwWmsyY3BGY1RWaV82YUtJb0N3T3hEZ09SOFlrMGk5VFNaMFhobW9QT0tBbi1lR1AzLXRlUmI2RmpqSVhBeFRudFV4Z3FfZ0d1aXJhRFhQSw?oc=5",
+          "published_at": "2026-11-27T00:00:03+09:00"
+        }
+      ],
+      "id": "2026-11-27-traffic-0004"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "남해고속도로 화물차 화재 사고 처리로 인한 통제",
+      "summary": "남해고속도로 순천-부산 구간에서 발생한 화물차 화재 사고 수습 작업으로 도로 통제가 진행되었습니다.",
+      "region": [],
+      "started_at": "2026-11-26T11:08:21+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13eElabDJadno4bS1GUlVicXJOYmhQaHNleUJrNXpWcVc5NVdCV253MUJjcE9STmxOcEhuYzhaOFB4cXZKTFF6Z0VMbmtLSmt0ZDdoc2dYR3JJX1NNbVJTcEVWd011R1BTVlN5RzRvNWp3aFE?oc=5",
+          "published_at": "2026-11-26T11:08:21+09:00"
+        }
+      ],
+      "id": "2026-11-27-traffic-0005"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "대구 신천대로 통행 통제 지속",
+      "summary": "대구 신천대로 구간의 도로 통제가 계속해서 유지되고 있습니다.",
+      "region": [
+        "대구"
+      ],
+      "started_at": "2026-11-26T17:18:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "대구신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44R3duMVpQYmNzZFJQMlVLU1FzNnEyWlR3bk9NWmdqbDlsc2FRZ3B6QWNRdEtfMkJJbjRaaERIVXBJMlJyNF9qcWswX1ZXMjdIVGlqekJMSE5HUGM2c2FBZVZIdHo0bnVxR253?oc=5",
+          "published_at": "2026-11-26T17:18:00+09:00"
+        }
+      ],
+      "id": "2026-11-27-traffic-0006"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "인천 서구 원창동 도로 싱크홀 발생으로 차로 통제",
+      "summary": "인천 서구 원창동 도로에서 땅꺼짐 현상이 발생해 2개 차로의 통행이 통제되었습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-11-26T18:45:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "KBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oN19zMF9nalVDUFQzakpTZi1XMnlteHdtSVg4cnVSMElZUzY3YTZLSWdWeDZFcjBWbE9Ua3J4WmZGYTR2OWlkajZ2ZFNBYmo3MUJlQVp5UmZiYk0?oc=5",
+          "published_at": "2026-11-26T18:45:00+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vbFMwYk90bEFtZjdPa2h3cmZ3VnI4UE5fWkVjRldna0NhZ3FKcEhOM2pxUE1Ra2h6NWMtekhoTnQ0NnlEczJJaWgtM1JJeHlXZVBROThPdUNTN1k0Y1h2WdIBeEFVX3lxTFBlYVRVYkExUElQVEZ4eUtFeTZxVzlzUEstSVNJcGR6a3ZXUUd2dWpLemFQSERreElrckRnaGFtY3loVWE0Tjg5dGFUYzhjNDhnSkd6cG8wZVdRR2xka2NtRlFzd3NNTTM5c1c5NG1LWllQTXVocEt3eA?oc=5",
+          "published_at": "2026-11-26T19:15:37+09:00"
+        }
+      ],
+      "id": "2026-11-27-traffic-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "강풍주의보 해제",
+      "summary": "보고 기간 중 보령(도서제외), 태안군, 보령도서, 군산어청도, 속초시평지, 인제군산지 등 15개 구역의 강풍주의보가 해제되었습니다. (기상청 발표 11-26 07:00 ~ 11-26 18:00)",
+      "region": [
+        "인천",
+        "강원",
+        "충남",
+        "전북"
+      ],
+      "started_at": "2026-11-26T07:00:00+09:00",
+      "ended_at": "2026-11-26T18:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-26T18:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-27-disaster-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "풍랑주의보 해제",
+      "summary": "보고 기간 중 충남남부앞바다, 충남북부앞바다, 동해남부북쪽안쪽먼바다, 동해남부북쪽바깥먼바다, 동해중부바깥먼바다, 서해남부북쪽바깥먼바다 등 11개 구역의 풍랑주의보가 해제되었습니다. (기상청 발표 11-26 07:00 ~ 11-27 00:00)",
+      "region": [
+        "충남"
+      ],
+      "started_at": "2026-11-26T07:00:00+09:00",
+      "ended_at": "2026-11-27T00:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-27T00:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-27-disaster-0009"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "폭풍해일주의보 해제",
+      "summary": "보고 기간 중 무안군북부, 무안군남부, 목포시, 신안군(흑산면제외), 영암군의 폭풍해일주의보가 해제되었습니다. (기상청 발표 11-26 14:50 ~ 11-26 16:00)",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-11-26T14:50:00+09:00",
+      "ended_at": "2026-11-26T16:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-26T16:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-27-disaster-0010"
+    }
+  ]
+}
