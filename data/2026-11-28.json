@@ -1,0 +1,501 @@
+{
+  "report_date": "2026-11-28",
+  "generated_at": "2026-11-28T12:45:30+09:00",
+  "window": {
+    "start": "2026-11-27T07:00:00+09:00",
+    "end": "2026-11-28T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": false,
+      "message": "TimeoutError: The read operation timed out"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 55건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 5건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 29건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 89건 → 사건 15건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "서울 중구 여인숙 화재",
+      "summary": "서울 중구의 한 여인숙에서 불이 나 70대 남성 1명이 숨졌습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-11-27T09:51:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "JTBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrTm5ncTB5eXJ5QUhfSGhWbHRVOGtWdVItMUx0dWJoVWx0VEpQWHoyVE9OWnJIVmpWenJTYk8zRUFwS3R3ZzlPTURwSXNySnpkc3ZpMA?oc=5",
+          "published_at": "2026-11-27T09:51:00+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "전남광주 고속도로 5중 추돌 사고",
+      "summary": "전남광주 고속도로에서 5중 추돌 사고가 발생해 1명이 사망했습니다.",
+      "region": [
+        "전남",
+        "광주"
+      ],
+      "started_at": "2026-11-27T20:52:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "무등일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SdEpqRDRWUENfUklWTnE5cDdZUkJObUtrX0NMdlhpM0Z4V1FBY1BDZDZrUHJiblNtVi1zaEVIQXh1NVJmSjNNWWRWcjk?oc=5",
+          "published_at": "2026-11-27T20:52:00+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "인천 남동공단 공장 화재",
+      "summary": "인천 남동공단 내 공장에서 화재가 발생해 1명이 숨졌습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-11-27T22:06:25+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "NSP통신",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VcWQ5RTdhTEVuMURPSXdiTk9uc0FmSWl4X3ppR2pYNmU5a0syR05vcDc0N2xMTFI4VzhmNXpoN1Q1aElpZ3RmZ2lwbHJLZ3pfQ1A1eUNSaHlmVUxfY3JzMw?oc=5",
+          "published_at": "2026-11-27T22:06:25+09:00"
+        },
+        {
+          "name": "데일리NGO뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEYmxXU0dweUs0b2pGVkRVMk9WV0czaHJCYmh0ck5qZV81WHpOTTZraGtVSkI2Mnl4VHFhellOUy16LTQ0c2cwSTNaRVhRRXJod3g4V05GWi1kdXVvYTRERg?oc=5",
+          "published_at": "2026-11-27T23:03:37+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "서해안고속도로 5중 추돌 사고",
+      "summary": "서해안고속도로에서 5중 추돌 사고가 발생해 1명이 사망했습니다.",
+      "region": [],
+      "started_at": "2026-11-27T22:16:45+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzOU9fdU9EeC1mVjFGdWFmMlF3cjhzMlBYQ0JuV1FKc0dHRmVDUVl6a0Q5T1FmQm9YVWpWc2poZGlhb29kakN0NWN6MVUxY0NUQThHT2IzYnpiejNjVnc?oc=5",
+          "published_at": "2026-11-27T22:16:45+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0004"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "양산시 하프마라톤 대회 도로 통제 예고",
+      "summary": "양산 도심 마라톤 대회 개최로 주요 도로 차량 통행이 제한될 예정입니다.",
+      "region": [
+        "경남"
+      ],
+      "started_at": "2026-11-27T07:41:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "양산신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56WXJBaEYyY0k3QVN4ekUyd3dnbGphV0ZZQWhkNzJiUlo5Q2pfcVA3QUJwYWhTVEtnaGFJVHl3cFhuT0lxRnJUcmthZmIzOWRiLUtYVTdpYmJZOXhyUjdQTUVuS0czVFZnbW1OdW1adw?oc=5",
+          "published_at": "2026-11-27T07:41:00+09:00"
+        }
+      ],
+      "id": "2026-11-28-traffic-0005"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "인천 서구 도로 땅꺼짐으로 인한 차량 통제",
+      "summary": "인천 서구 도로에 싱크홀이 발생하여 일부 구간 차량 통제가 이어지고 있습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-11-27T08:51:35+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "진일보 | 전남일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85YjU0ZHpvLVpaRGdCQ2ZXLWJIRHNkQmQ1VGJZTm4wSHVPcTE4Y2lEaFlxUjVJejdMaVdKVnJZTFMtN2RBLTR2OUhlMmtzdGQwM1BNamp3RHctcUxILTFhU043aHpyT0hNVTBOeklVMA?oc=5",
+          "published_at": "2026-11-27T08:51:35+09:00"
+        },
+        {
+          "name": "NSP통신",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VcWQ5RTdhTEVuMURPSXdiTk9uc0FmSWl4X3ppR2pYNmU5a0syR05vcDc0N2xMTFI4VzhmNXpoN1Q1aElpZ3RmZ2lwbHJLZ3pfQ1A1eUNSaHlmVUxfY3JzMw?oc=5",
+          "published_at": "2026-11-27T22:06:25+09:00"
+        }
+      ],
+      "id": "2026-11-28-traffic-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강원 일부 지역 강풍주의보 발령",
+      "summary": "강원 태백과 양양 등 일부 지역에 강풍주의보가 발령되었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-11-27T10:04:08+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WcUZ1b2xycFBWVTN6NlZHbEE1SnpNY1JsRi1mNGRpTjZiVThhMVE3TVFYZjFBUm5CWFRJSTNEMlAyNDdKTmwyLWxJNFdqZzFiemQtMXd6MkV6alpQWnZfatIBYEFVX3lxTE5WcUZ1b2xycFBWVTN6NlZHbEE1SnpNY1JsRi1mNGRpTjZiVThhMVE3TVFYZjFBUm5CWFRJSTNEMlAyNDdKTmwyLWxJNFdqZzFiemQtMXd6MkV6alpQWnZfag?oc=5",
+          "published_at": "2026-11-27T10:04:08+09:00"
+        },
+        {
+          "name": "강원도민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idVhpNFdmRWRIaldaTlJuSFZlaF9BZ0t2ZXFGMVFZdFRRTnJsQ200LW81WWNkZDNhRmpjTVZpRFNtbnZJcU01RXZpTWZWcDE1N1hYSjlwcm9XZ2pxMG03VEdXeWNqOEk?oc=5",
+          "published_at": "2026-11-27T10:08:43+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0eXh2cy04Mk5teURELV9HWUdIU3pFQUFfZGRxcmdmYVV2VmdKQ1V3dzNITUVHeUpuT1J5clljc09SajUwaGVWa1FlbTg1ei1BODJyZWhVTWJHbGPSAWBBVV95cUxQQWpXQkJMQ2RGQkdqTl9Mc1dWWGozV2FaeU8yZkhxQkdRNHJPZkUzQlRweFoxQWpHSVB1allKVWlNd2pTMUl0c2pIRTcyNklXR25JZkhkSmhCcGZUeDFITjc?oc=5",
+          "published_at": "2026-11-27T18:42:42+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0007"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "철도노조 준법투쟁으로 인한 열차 및 전철 지연",
+      "summary": "철도노조의 준법투쟁으로 수도권 전철과 전국 주요 열차 수백 대가 지연 운행되거나 일부 중단되었습니다.",
+      "region": [
+        "전국"
+      ],
+      "started_at": "2026-11-27T10:04:21+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기독일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnNExwb21CblcwRDhuZEVFZGcyVEg1N2M2VkxpM1lVRGZGRHBXZ0U0eG4xLThabl83V2VycWNoX1dXcG1DQjk4ay1aVTB2RXR5aFpKeFhTZ9IBXEFVX3lxTE1qYTRuN0ZVQjZhaS1lSVZsTFY3bzBqMnh0MV9XbFhPVFV6eENoQUhjcDJjMzRiaHBhWWhXNHliMVBNZFBxYXhENGxOSzNua3IwTTNJZDVYeVVVQjQw?oc=5",
+          "published_at": "2026-11-27T10:04:21+09:00"
+        },
+        {
+          "name": "아시아투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYS1pYnBLcGxXbkZ6TnlrbU95Z1dzdFFjU2xEdHVPa1poVF9EaGJtYWphZ1JkUlRwX0FRaHVHM0N0VGhlY3RoQVNoQVl5RkVfbmd1bi1faEl2eG8wQ3dMZ0dNb1otMW5fbExMc0Rn?oc=5",
+          "published_at": "2026-11-27T11:33:05+09:00"
+        },
+        {
+          "name": "뉴스웍스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nWEpQc19HSENaTVU1UVNFZ01lbmkwTjZjM0VIU2lhaGVtVjltTG9sVU85azFSN3NYTHctT1ZlRDlwYk9XcExwZ1pvRlZVRURLc1hEcHdvcmRiaXkwZ09PQjJ2QWdsMDFma1k3TGtWUdIBc0FVX3lxTE8wRW9rOGJ4cnFTdHNtT01ScTRsYW11UzQ0R3NqZUgzNXZEQTE0bkt6ZjMtV1JZVkZKVHBXUy1qMURXZGJROWRoT3luejF5SW9MS1VzX3RCT0Y4RzZOM19IMkdJb1FOY2hyWUZhZ0x6eUR5U3M?oc=5",
+          "published_at": "2026-11-27T14:15:53+09:00"
+        },
+        {
+          "name": "OBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNOWhLWWNnSkd6cXA0WUx1a2pFczdKR0VKS3pUblNkd1BoR0gxblJONjVuUkJJMVZJVUY2YzgzYkd1dVlYSnVsam9kOHRlTGFJdWVIdy1ZWk80QURJSmxLNDV6Q3RDeEhidFE?oc=5",
+          "published_at": "2026-11-27T17:00:26+09:00"
+        },
+        {
+          "name": "한국부동산뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TbHBNUUZ1cHZZNkhKOVptZmVyMVc3QXJEWEVyb1RTbV93bnFSX2Q4dzE3cF9lVXNmSWNsLXJrMWt2NXU3Q2JfUFg1cVhFbDVtbTVDQWhpOUUzXzVYc21MdGVhNVROdDdWM05F?oc=5",
+          "published_at": "2026-11-27T17:03:53+09:00"
+        },
+        {
+          "name": "KBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuU3UwdzNFdnJTMlFmVTljOThpT0tucmVubG9NNjRFT0JuZ3JEZnZzcy1nX2hhYVB1VjRnTTRFQm5TdUNDRkswSnN1Q2tXMmY4QTgwUzhlVkVrUmc?oc=5",
+          "published_at": "2026-11-27T18:31:00+09:00"
+        },
+        {
+          "name": "투데이코리아",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsOGtpVE1jeU56TDAyalZ4aEgzZTBsUE05S19BWjNvVEltS1lfVjUtVDI3MjRsYTRFTFJhdEpFb2xxVUEzdGQwMXktdlFTR3BzRGg0QmhSbjVCenhwal9FUzNlWWI3T3g3akh4cFZfS3U?oc=5",
+          "published_at": "2026-11-27T18:41:40+09:00"
+        },
+        {
+          "name": "이데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTktWR2FDbGtUSFJ2S0ZjXzg5ekpfOW4ySzN0XzJma2dKOFFtQktpVGV1eDV5T1hyUjg3cV9TbEJWOVN1RjJoVGNBT3FRZUNnZmxlQlU5TURpajJudnZ2dFM2aFF1c3pxbzVBRGo5TUFTMUNvUjVmbzMtc0FlZGZjQQ?oc=5",
+          "published_at": "2026-11-27T19:07:26+09:00"
+        },
+        {
+          "name": "헤럴드경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92UGFSY3psZFUzRFhPN3VUdUVnMWU0bTRFeXVab0lIYmZqNGVBV2FHeHk0dTliYlJWdnYzeTdvVUF6QWJCaWNDY05hWmhjcmZJbUVnbDdn?oc=5",
+          "published_at": "2026-11-27T19:11:01+09:00"
+        },
+        {
+          "name": "서울경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjR0dZSUNDSnJKOTQtSGdjZ2RqV2F2cjk5SkNNb0xCdFNmeTV2VGtLQ2dvanBLSnFtcXVuZkhrMHdjbDZ0Z1BaOFl2SE04MVRITVHSAVNBVV95cUxPX3RkSXQzUDZLRm53V05SMHE0bE1SZFBPRVZnVVlpOHBpRWFLVWdQV3lnWUwyMl9pM05fTUNrdlFQTndDMzBydk9HT29tbTJkdFJjbw?oc=5",
+          "published_at": "2026-11-27T19:55:37+09:00"
+        },
+        {
+          "name": "톱스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aclE5MThuWGRsd3lHMExuMHZDNDNtY0hNSkZiR01ZbFl5eDFOUjAxXzZXVFN2V0NlaEpVc3dqWDhNbkwtYWRpZ1cwUUpocUc1QXB4THVTUHpWRUpvV0UxRGtzNXFkYUdiaEVyNTBsX1dlZw?oc=5",
+          "published_at": "2026-11-27T19:57:57+09:00"
+        },
+        {
+          "name": "머니투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sbVdjNVNUS0Q1YnlaaXNjUHJMN2NXLWxTQ3JETHp2dFlGa2QwWUx6YWZhVDhnSHFzYUJrZFJpdS1KZEtvQlNhTWtla2EwUW82c2V4c3hMTDFmdVRONk9RZ1BGN0ttR21McnE3UEFKb2LSAXBBVV95cUxPbG1XYzVTVEtENWJ5WmlzY1ByTDdjVy1sU0NyREx6dnRZRmtkMFlMemFmYVQ4Z0hxc2FCa2RSaXUtSmRLb0JTYU1rZWthMFFvNnNleHN4TEwxZnVUTjZPUWdQRjdLbUdtTHJxN1BBSm9i?oc=5",
+          "published_at": "2026-11-27T20:07:30+09:00"
+        },
+        {
+          "name": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb1VQVElTdUk4WDdmOUpORWpuZlI0VkVQX21CdTJ3WHU0Ny10ajhvRnktZHBYTWZESVdBU1JfWDhRcktFN2p1X1ZLZ2dvTFFwdThhazYzeWhBc29wYi1SWFRObVNDT3JDSTN4WVNKbktOUkMyWGt3Vm5pWDZwcVFHWXN5QmZaX2tWM0HSAZ4BQVVfeXFMTnVqSExLSmJCRHptNUR3UEh0ZEEzQ2Z2LXRyUE1pYk9tTTFxeFVLbGo5bENxakM0WTBtcTNIb242MXUwOGpiXzN2UDFVT0s3Uk1kWFExSk1lNURrNlMxVW9GZWhFSmNRLXljTkg1MFpLWXBCcFNTRjhZdFhRZEZkTEVrZ3F6d0dub1FUdlFsUkdDc2pUM0pjZGFDaGkzUHc?oc=5",
+          "published_at": "2026-11-27T20:31:00+09:00"
+        }
+      ],
+      "id": "2026-11-28-traffic-0008"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "대구 삼성 라이온즈 우승 퍼레이드 도심 교통 통제 예고",
+      "summary": "삼성 라이온즈 우승 퍼레이드로 인해 대구 도심 일부 도로 통행이 일시 통제됩니다.",
+      "region": [
+        "대구"
+      ],
+      "started_at": "2026-11-27T10:50:42+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "영남일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53ZFJzWjJOV1JNeHJzeV9rTHVQTGxKWnplU0dsbE9VcVExLWttZWs4bnQ4bkJnQ1ltSDFjWjJER1YtQW5RM3FfQUt1N0NVV3ZSU29URm1wSVVaV1hkTDRZZ1c3c0JTanQ3YmRZ?oc=5",
+          "published_at": "2026-11-27T10:50:42+09:00"
+        },
+        {
+          "name": "JTBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvTjdYVGRERVNvbG44TlFOMWVaY21YbW5HSmlrODJvaDVkckVxWHVNanpmT3V6MVdvUTZ1SHVYaVpzclBHdi1LMXpCMFJoeDRVd0k4Qg?oc=5",
+          "published_at": "2026-11-27T10:57:00+09:00"
+        }
+      ],
+      "id": "2026-11-28-traffic-0009"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강릉해경 연안 안전사고 위험예보 '주의보' 발령",
+      "summary": "강릉해양경찰서가 연안 해역 안전사고 예방을 위해 위험예보 '주의보'를 발령했습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-11-27T17:08:25+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "아주경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVkgyNU4ycF9BQk93b18wZk03WmN4NXBVeDhIQUpodmpJb1FCdGVkaEdrWmJ6WEdpcVF6X0tHT0hJZzBqT010aWxjazJWMEozUDZKNmVLNFZ3Z9IBWEFVX3lxTE5QYmR3X2pFVjQ5OXY4OXNpN2IycGhaQlRFN0lEWmdjNWgzeFR4blFySll4T05pMHMzb2NlbElpemhlSzNhcHp0em1RY3RIMU5NYjlkRHV1emE?oc=5",
+          "published_at": "2026-11-27T17:08:25+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0010"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "원주시 주말 마라톤 행사 도로 통제 예고",
+      "summary": "주말 원주시에서 열리는 마라톤 대회로 인해 일부 도로 구간이 통제될 예정입니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-11-27T17:29:40+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "G1방송",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpS3R4a1FYN0NRRHJBQnEyWWtBaE1xLXNWb05kODJwUURZc00xMzlQMTNkajQzOGYzbThEV2hRSlRZX3pPV0o3WXE3d09rUnZsekpRRVNNR2M3T1p6MlRTQXFQUlY?oc=5",
+          "published_at": "2026-11-27T17:29:40+09:00"
+        }
+      ],
+      "id": "2026-11-28-traffic-0011"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "완도해경 연안 안전사고 위험예보 '주의보' 발령",
+      "summary": "완도해양경찰서가 기상 악화에 대비해 연안 안전사고 위험예보 '주의보'를 발령했습니다.",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-11-27T18:25:05+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "파이낸셜경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEMEkwaEVxZnBuN1hwSl8wYU00cW53OVpuRklUZk9UMDRjTDNWNkJ2YjBuNVdVSFZvWUNEQ2duaTVtZVpEblFSWHFxeW9GWFpmVEl6bTFhS0dKYUtUdTVOSVg4Ry1TazRkci1mVzRrWGM?oc=5",
+          "published_at": "2026-11-27T18:25:05+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0012"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "서울 주말 마라톤 행사 도로 통제 예고",
+      "summary": "주말 서울 도심 마라톤 대회 개최로 주요 도로 통제가 예정되어 있습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-11-28T05:00:03+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "이데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVJ0MDc2WE1xLWU1LWpGdm5sYXlnd1ZFZzZYRkVlUUprQ19sS2RHSFd5QjJCSkVsMFluZ19ENmkxM19aOEtDSG54SWxiTF9ZbFR2QUNRUWRLZ3FVYjhLUFhwdl9ZWUI1RkNxVXZpZmlLVENEd1VRSnNUdTJRRXFVcQ?oc=5",
+          "published_at": "2026-11-28T05:00:03+09:00"
+        }
+      ],
+      "id": "2026-11-28-traffic-0013"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "부산 사하구 아파트 김치냉장고 화재",
+      "summary": "부산 사하구 아파트의 김치냉장고에서 불이 나 주민 2명이 대피했습니다.",
+      "region": [
+        "부산"
+      ],
+      "started_at": "2026-11-27T11:00:31+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWcE94a1lma0I2QWh2NDFnaVN4dzVMMmQ3ZlhicE82bDVtb0xrYzVnOURTZU1xSEdhOGNzellNbjdJV2Rac2lpOXJ0MURoTHdTQ2R5WWZSNHhDbWZ6eEE4?oc=5",
+          "published_at": "2026-11-27T11:00:31+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1udTJZTGs1YVBzUnUtVDJqUTlseXpDNFJXNW05NmtwQTdoUlFCT016RF9iVkJUbG94WU1RNE55TjdXNHZya0hwRm9RUmVSeHFvMlUwSk92Q3Z3d0HSAWBBVV95cUxNVTdJMmYwaE1udFkyek9KcE9qVmRIdDIwM1Ewc0tiY3VrSjlfZmR1TzRRMTNOMEJ0aEJWZlQ1NHBDS3UzY0VfYy1vUWx2T1p6Z2xERzlrek10em1wQlZLSEk?oc=5",
+          "published_at": "2026-11-27T15:37:58+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0014"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "해상 풍랑주의보 해제",
+      "summary": "해상에 발령되었던 풍랑주의보가 해제되어 수색 및 구조 작업이 재개되었습니다.",
+      "region": [],
+      "started_at": "2026-11-27T09:37:26+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "노컷뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmpIMXVaTC1qV015Zmp3aGtMN180TmgxVzlqNDQ5M1JmRXhBNk93U3FpYmh5OU82UlR4a2U3MDMwbFRRNldKeDFtMTJPQ1ZGai1OdmFHRy1RVFl6QkYzdWw3dmZXQ0pCaVRzTVlWUVlLb1BMZ3lSeDBqblVOLUg3U2R0VW1aZ3JpNm9mM3lTV3Y5MWJjVG84Q3h5UHRMYXY0LVJLLXp6ck9DWDVJMjUzaA?oc=5",
+          "published_at": "2026-11-27T09:37:26+09:00"
+        },
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QdDFjRUFOUndXaENnTE5BSnNFcDI4U2gzaXlZWVgwOU5UVlU3QkVLOGUxZ19PUVJuc1AxdF9XYjVnYU9EcVRSc01keDNLU0FHWmNBWW1ES1hmYWw5VkZZaC1hMHRJWTNTQ1dZd0EyMA?oc=5",
+          "published_at": "2026-11-27T12:27:00+09:00"
+        },
+        {
+          "name": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JTDdDZzFfZUM1VDRvQmQ5NEltVThaMm1VaDNsN0dJRl8zZ3dscGF1QU40ZEFFSXlWTnhyLTNhdUNyblN2V2hoTmpRZlA0b3lIMFBNdWs0Vm9tcm5zbm91Vl9mbXFlUQ?oc=5",
+          "published_at": "2026-11-27T13:52:00+09:00"
+        }
+      ],
+      "id": "2026-11-28-disaster-0015"
+    }
+  ]
+}
