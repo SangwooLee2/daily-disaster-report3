@@ -1,0 +1,352 @@
+{
+  "report_date": "2026-11-30",
+  "generated_at": "2026-11-30T12:10:28+09:00",
+  "window": {
+    "start": "2026-11-29T07:00:00+09:00",
+    "end": "2026-11-30T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 4건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 67건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 3건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 32건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 102건 → 사건 5건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "제주 강풍 피해 및 항공기 대거 결항",
+      "summary": "제주 지역에 분 강풍으로 구조물 낙하 등 1명이 중상을 입고 결항편이 대거 발생하여 교통 차질을 빚었습니다.",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-11-29T07:29:09+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "콜뉴스24",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQ05RQ1o1MjdfME1NSVY0X1BId1phNHF2d1phVlNscC1MYUdOSzUwbHRYWWV1ZW5OLUJDeElEd292WXhsRWlxbXQ1SE04c1JWMG1BN2RMNXFGZGtIR281c3FhczdsU2tJamJ0SA?oc=5",
+          "published_at": "2026-11-29T07:29:09+09:00"
+        },
+        {
+          "name": "KBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IaXZGZmkwWlE4Yk1tVS15Xy05NFZaWE5uTi1xNFFBeFpqMmZneTNNOGNzdnlQUEU5alczUlNLVmFveDl0WlZYazAyWW84N0RxNFktY2Ric3FXQWc?oc=5",
+          "published_at": "2026-11-29T10:11:00+09:00"
+        },
+        {
+          "name": "삼다일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Gd004el9GOVVxM3VRbmY1eW5nUDJNaFpoUmFNa3FmcGt4SmUxc184cnl5ME11UVdCMExWamw3QzZTRGFhWVF1MG1sbHc3MVA3S1BNRHdVX1dKTzdfWmliaHZhb1VCZGUwc1B3UQ?oc=5",
+          "published_at": "2026-11-29T15:40:21+09:00"
+        },
+        {
+          "name": "데일리NGO뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91b1F5VzkzcVpUcFkydnlTVEFLcTFfdV9PVHRORjlpRFBIaFFJLVRodjg3dHVMQTRqLTlNWHptcE05NVJQeVV5U0RzZGRUXzdENkJwOXZjRnFZTlh5SjY5OA?oc=5",
+          "published_at": "2026-11-29T19:12:01+09:00"
+        }
+      ],
+      "id": "2026-11-30-traffic-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "서울 대치동 아파트 화재로 일가족 사상",
+      "summary": "서울 강남구 대치동의 한 아파트 1층에서 불이 나 70대 노부부가 숨지고 자녀 2명이 다치는 사고가 발생했습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-11-29T15:50:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "미래경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hUkpHMHJsTUIyMXRWTHFySEJ2S0ZodG9pUGFjeXhreDJTNDUzVF9COFdIV3ZOM01QSDVyX2Z1QzFldDBwS1Z5SENCMGVhMkNHOVU4UlZuMDdCMkNnVmFWQm13WFJKdkUxRUNVNw?oc=5",
+          "published_at": "2026-11-29T15:50:00+09:00"
+        },
+        {
+          "name": "패트론타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKTktlMzdxY2xCYzFsbE9Da0IwU0duX19HODhqTVUzMUppeHlCb1FyY0lRamh6eUhZZnpMNUYxQy00U3BheEQ3UVphY1FDbHJCank4?oc=5",
+          "published_at": "2026-11-29T21:46:59+09:00"
+        },
+        {
+          "name": "뉴스코리아",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PZnN2YW5SSlhxSUtoellveTlBUldWRmNjYzVnbENybWZoV1JUUnkyeFBRNHZGei1qeXBsYVY0czJPQTdOcnRtY1FMYW5abjNqMHhEckhKTkNEdTBPWllvSDZkUTJ6ejlZNWhzYXpn?oc=5",
+          "published_at": "2026-11-29T22:45:51+09:00"
+        },
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vVGtlcDg0Q0N2Yy1YMWdKZ2xUeE90WUY1VTdFdUJUaVBWNm1JRGZIUG1QZE1lV2prZ2hKUVU3ZlN6QTJScEJ6TTR0MTdKbGUxOEhHa0RBbDZoUDZPMWc?oc=5",
+          "published_at": "2026-11-29T22:57:54+09:00"
+        },
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QbU1aT0d0UnRaZlNCR0NrQWtHZWEwMTZLVEpqN3NXdFp6TnhqQjlEMC1tdl9OSFJGeFBRZzJQS0N6WXU3NDhqaVZ5VFdJaHZxYkNZMjBOekp5bTVP?oc=5",
+          "published_at": "2026-11-29T23:40:11+09:00"
+        }
+      ],
+      "id": "2026-11-30-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "강원 지역 건물 지하 화재 발생",
+      "summary": "강원 지역의 한 건물 지하에서 화재가 발생해 50대 1명이 숨졌습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-11-30T00:32:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "강원일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RYkh1ZFhMVkQ4TExodE8tNlFVT1hZbGJmaGRtdnQ4RGNheWRBZDRIbkNDbEFfdmxIRVpDMXJNbjFkSk5QU2huNmRoVk9jU3dBMFc3Z2RHcHFySVE?oc=5",
+          "published_at": "2026-11-30T00:32:00+09:00"
+        }
+      ],
+      "id": "2026-11-30-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "서해중부남쪽안쪽먼바다, 서해중부남쪽바깥먼바다, 서해남부북쪽안쪽먼바다, 서해남부북쪽바깥먼바다, 동해중부안쪽먼바다, 동해남부북쪽안쪽먼바다 등 10개 구역에 풍랑주의보가 발효 중입니다. 보고 기간 중 전남북부서해앞바다, 제주도남부앞바다, 남해동부안쪽먼바다, 강원남부앞바다, 제주도동부앞바다, 경북남부앞바다 등 23개 구역에서는 해제되었습니다. (기상청 발표 11-29 08:30 ~ 11-30 04:00)",
+      "region": [],
+      "started_at": "2026-11-29T08:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-30T04:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-30-disaster-0004"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "철도노조 준법투쟁으로 인한 수도권 전철 운행 지연",
+      "summary": "전국철도노동조합의 태업(준법투쟁) 영향으로 수도권 광역전철과 KTX 등 100여 대 이상의 열차가 지연 운행되고 있습니다.",
+      "region": [
+        "서울",
+        "경기",
+        "인천"
+      ],
+      "started_at": "2026-11-29T09:47:21+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "국제뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53RnFoNDlrQWpRR2pZUEZoTGtKR2ZfdVA3emhWcnJlb3JGRzZ6cmQ5c2VEdGpucDR5bEEweFhxZllDc3VqOE9jdlE1UlhrVzE3Vm1JcU1Tcl9OcDhXTnZYWC1JeHhvVlY2M0ZKcGxn?oc=5",
+          "published_at": "2026-11-29T09:47:21+09:00"
+        },
+        {
+          "name": "뉴닉",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12Sl9neEJJVVJpb05fdGxfZUgxQjh5X09ncklFSnFjMjYzb01pR2NFQjIzNHBRTkFKT3hEZkhqR1c0ZXVJeXVlUlphYlI2cy1RSHcw?oc=5",
+          "published_at": "2026-11-29T11:40:58+09:00"
+        },
+        {
+          "name": "경북매일",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40UGZ4V3RyTzlKTUFWU1JTY2toM3otQ3hmSzdja3BZQXJTekh0MVROc0V5d3BQU0pPN1d6YnBXbFdYMXc5UVctVWluel9DZXAtTXQwLUlNZmYxQQ?oc=5",
+          "published_at": "2026-11-29T12:04:00+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ycEp3NTZudkUzZXFQTzBUd0l0U3ZhZ3BMWlNsWG9YeGxqdXptNHBSVHhwZV9vemNMQURXVzNWNkxTbEFxbWxzaG9Maw?oc=5",
+          "published_at": "2026-11-29T12:07:00+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KTFQ3N3pzVkxSQ05IUmJTem9DSzh3UldzZjgtQy1KR2FRaHRjOW9sSURWNWNUdWxOX1U2d3lfV3FJWHlsZmZKS3NybVVqZ0JhaDFhVGNwTndxZDQ3MHBxbNIBeEFVX3lxTE9IbXhOSDNCWW1UaVZ0bG9FT2hyNGp5TXpqMEx6N2VUNUNJcXZPeFh4ckc1T3JjS29YSDZHSUlER1VaZU0taVNQM0pMR1NFRmt6VWJ6SE5FQnpzYzlNdTNYQmxhejg4ZVNMNzVOYzNlWUd4RjFzNGVwcg?oc=5",
+          "published_at": "2026-11-29T15:12:47+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZVjNnWU5GVGRNLTZva3VFTm1NOFpyT2NkUXNpNXRZc1FuV0FFZ19zcDBFb1pCbVJfTmtsOWxTZVRFZk44UjF4aFlMeGR2R2pzdndYdUFZeDBpclRBUElUNtIBeEFVX3lxTFBVS21hWE9Bb2toWUR6RzBERVV0Nk1BbzdGVE5HM3pZazVWd3VrYnk2U2pJWTNkekxNNG1xSGpSbkVTdTBORTRwWmdTYWNJTUtpMFdlS09pZVJOUDhRcFRRZUFSQ2gtaGN2SFN5OUZYYkZJUlpvU2ltSw?oc=5",
+          "published_at": "2026-11-29T18:21:10+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZG9lYmxuTE15LXgtWUNaMEFjR1RHNmJYQ1BCd1cwWWNZN3lCaXM4aFI0bmtxMjFtaFlLZ0gxWVl4MTFBcEwxc3hROA?oc=5",
+          "published_at": "2026-11-29T19:01:20+09:00"
+        }
+      ],
+      "id": "2026-11-30-traffic-0005"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "울릉도.독도, 평창군산지, 동해시산지, 속초시산지, 홍천군산지, 정선군산지 등 13개 구역에 강풍주의보가 발효 중입니다. 보고 기간 중 흑산도.홍도, 완도군여서도, 거문도.초도에서는 해제되었습니다. (기상청 발표 11-29 12:00 ~ 11-30 01:00)",
+      "region": [
+        "인천",
+        "강원",
+        "경북"
+      ],
+      "started_at": "2026-11-29T12:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-30T01:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-30-disaster-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "독도 인근 해상 풍랑 속 응급환자 긴급 구조",
+      "summary": "풍랑주의보가 내린 독도 인근 해상에서 해경이 응급환자인 외국인 선원을 사투 끝에 긴급 이송했습니다.",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-11-29T09:26:08+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "해사신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Tl91LU5DaXh1VzAweHl6cDh1bHVWSkxMd1M2YVpRSkRvV0hBbDZlYWM1dDZ2R3hxMHZ3aDJFSElLTkJnQUJySkluOU0wY3I4dEVKQ0t0TFhEQm1LT0NPejg5QXNjaVFKNWlN?oc=5",
+          "published_at": "2026-11-29T09:26:08+09:00"
+        },
+        {
+          "name": "경북신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oRk5GdF9jQzNGTlRYZzNFa3ZwSnFVWnNRbWxQc0dHbkt6bUZ3Rm9HSjFidWtCdHUyY2ZHbTJpWmtXV3JOMU1GQlhSTzMycUc0ZGNTYW5QTmY?oc=5",
+          "published_at": "2026-11-29T13:06:19+09:00"
+        },
+        {
+          "name": "뉴스데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WUmF6a1oxVk5xdllCVDJfdXJLZDVtMXBfWE1QVldVQnlPdXQ5cUVSOUFFTlZJZXJkRTF6VWR5aWd4Y216XzBRakFWXzYweHBpb1c3elVYTk1RdHlZVUgtdkh6ZXowdVZROTRZ?oc=5",
+          "published_at": "2026-11-29T14:15:49+09:00"
+        }
+      ],
+      "id": "2026-11-30-disaster-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "ongoing",
+      "title": "건조주의보 발효 중",
+      "summary": "영덕군, 포항시에 건조주의보가 발효 중입니다. (기상청 발표 11-29 16:00)",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-11-29T16:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-29T16:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-30-disaster-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "한파주의보 해제",
+      "summary": "보고 기간 중 속초시평지, 홍천군산지, 태백시, 춘천시, 삼척시산지, 양구군산지 등 14개 구역의 한파주의보가 해제되었습니다. (기상청 발표 11-29 09:00)",
+      "region": [
+        "경기",
+        "강원",
+        "충북"
+      ],
+      "started_at": "2026-11-29T09:00:00+09:00",
+      "ended_at": "2026-11-29T09:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-11-29T09:00:00+09:00"
+        }
+      ],
+      "id": "2026-11-30-disaster-0009"
+    }
+  ]
+}
