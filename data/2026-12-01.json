@@ -1,0 +1,395 @@
+{
+  "report_date": "2026-12-01",
+  "generated_at": "2026-12-01T19:28:18+09:00",
+  "window": {
+    "start": "2026-11-30T07:00:00+09:00",
+    "end": "2026-12-01T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 3건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 90건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 5건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 2/3개 성공, 기사 13건 · HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.1-flash-lite: 기사 108건 → 사건 6건 · 재시도 2회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강풍경보 발효 중",
+      "summary": "속초시평지, 고성군평지, 강릉시평지, 양양군평지에 강풍경보가 발효 중입니다. (기상청 발표 12-01 03:40)",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-01T03:40:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-01T03:40:00+09:00"
+        }
+      ],
+      "id": "2026-12-01-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강원 강릉시 산불 발생 및 확산",
+      "summary": "강릉시 일대에서 산불이 발생하여 강풍을 타고 확산 중이며, 주민 대피령이 내려지고 소방 대응 2단계가 발령되었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-01T04:29:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44UGJqT2kyczNQNHJQVGdsV3FyYUhqZ3FUeEdNSThyeU5nZlVDell5S2JvYW9FZURoN1FiR1FtczdTSUY2azcyaXFQRjlsQTdQZ1N3Rw?oc=5",
+          "published_at": "2026-12-01T04:29:41+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1ZnJ1dmh0ekZFaEg0NC1HSUNpTXB1SmdPLXQzZFl3UVZPeVRrWGFqOTdtUXlwUnNpdWdwbGw0NmtOUWNPZ3JDbGVPT01PTWl0eDYtYQ?oc=5",
+          "published_at": "2026-12-01T04:59:58+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jaWZDdFBPemc3a0FhUG9yVVNkLVVtaEZJdVlEc1hscHpVWDJtbVc1Q1c3d0s4YUpRSzBvVUhUUDhMOHhMTmR6alJUYmVkSl9fOEJyYkF6OU1xN3ktV0NhLdIBYEFVX3lxTE9jaWZDdFBPemc3a0FhUG9yVVNkLVVtaEZJdVlEc1hscHpVWDJtbVc1Q1c3d0s4YUpRSzBvVUhUUDhMOHhMTmR6alJUYmVkSl9fOEJyYkF6OU1xN3ktV0NhLQ?oc=5",
+          "published_at": "2026-12-01T05:20:09+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HOEduYnZSZXdQMllvdm94Qm9nSFB1ckczcEhYRUdBYkdVNHdnS0k2RmhCZGhGdm1NRkZBRVM4QVpyWlVxZ3JKY1lwMA?oc=5",
+          "published_at": "2026-12-01T05:20:20+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jeUxpQmJrZloyc0pnNW0tYXoxRXp5b2JCVzAwQWxNT3hrWkFRTHJmN0xsbGpPY1YtRUJyOXM2ci1zX2tTRFNBdnRzaw?oc=5",
+          "published_at": "2026-12-01T05:20:22+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LWkNIZVhIMEg1WkxiQVlna2xJNWo3aXhVeGFaMDNJNk5sNk9ZSTBya3JBVUFiMWJrek5FU203dEkyTGRYd0ZUaTE5UkYwSkxQc2NsTQ?oc=5",
+          "published_at": "2026-12-01T05:36:03+09:00"
+        },
+        {
+          "name": "한국경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ZUhYOUNXdm1LUmxuc3NPSnR4T2V1My1ueHEwaENfZEs2d1QzenE4SmlWQUNNUTBVUjRPTEZqeUhTVXJwcjZ6V3RvaDlodFFGaU8tSGtkSHBtQQ?oc=5",
+          "published_at": "2026-12-01T05:36:25+09:00"
+        },
+        {
+          "name": "동아일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xLUFEc3pPalBTaDhYVVIyeS1VS21fS3dlcV9idjBLcXlpY2RIRTdtaWlpTmswWlpxZkFvYkk1VHctemhGLVpLVWVqMUlBRkF5TEMzMzFSY0ZQWGhOTTlXbGV6el9kaFFQbUxsdzVhaGJIODd2d1HSAWZBVV95cUxPQXVYc1o5cnR1NzZVYWZRckcyNWg2eEdCamJWSXotRnRUbHNNdE9qTnN4TWJkUWdfWEhHb2hGZjRJSlNNRVpOZTlYWFBUYkxyWUFmSlpsTHFReDJfMXAtaFV2R2N4WkE?oc=5",
+          "published_at": "2026-12-01T06:08:00+09:00"
+        },
+        {
+          "name": "MBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SZFl5REVjeEdGRFIwek4wYnJ3OHIzZmxla3VBVzUtT1IzZE1MdWdCQkdUcWxOaGdwTVd4MFhld3JCbXpjN2dGTm9PUEw4ajJKMDVEUHJScWt3NXNiN2RNMVNvVzd4VHpxZ1NVOUd3NUU0a1BvSXByRk5R0gF6QVVfeXFMT1JkWXlERWN4R0ZEUjB6TjBicnc4cjNmbGVrdUFXNS1PUjNkTUx1Z0JCR1RxbE5oZ3BNV3gwWGV3ckJtemM3Z0ZOb09QTDhqMkowNURQclJxa3c1c2I3ZE0xU29XN3hUenFnU1U5R3c1RTRrUG9JcHJGTlE?oc=5",
+          "published_at": "2026-12-01T06:08:39+09:00"
+        },
+        {
+          "name": "강원도민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBQjBuMjVIY1FWcHZ4cGZhRkVDamg5Tkh3azU0dWVuZnY1SXR5XzMtMWZ0TVZINXFyYk5IbVNLelR3SHBwODJJa3FKWUl4NmVJUUY4dEtDbXBWcW9mSFdVX1lnZmNNZzA?oc=5",
+          "published_at": "2026-12-01T06:10:29+09:00"
+        },
+        {
+          "name": "진일보 | 전남일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5na2JGNnFvWXdKSFhpX3h5QXVEaXlOYTNvNFo0U25iVnpOQzhGNmI0VW9xQkMwSjVqdktqVWZQUkh3Z3otdHdGU0pGZEFiNkYzdzdtZ2NQNWNCREZwM0FVZ3IycV9zMXFlLTd1NlZOSQ?oc=5",
+          "published_at": "2026-12-01T06:18:29+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1icDF3d3Ixb2dueTFYaFdPaXlPN1hBeHZZakdISDFPcmxPWlJTZ3I3NTlwVUNSV0ppRFZnMmhnOFE0cFJuSUM2NFVCMA?oc=5",
+          "published_at": "2026-12-01T06:23:15+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rNWMyRVpfOXUxYThleGx1UXZscUVPMk9BQjBJcVVpVkw0aVJxOC1aNTYyQ1c5UjZDdTFETHNLLWE3b0c1VjBfN3lpZHJXeTZ1MTdac08zVjItUVlkLV96M9IBYEFVX3lxTE9rNWMyRVpfOXUxYThleGx1UXZscUVPMk9BQjBJcVVpVkw0aVJxOC1aNTYyQ1c5UjZDdTFETHNLLWE3b0c1VjBfN3lpZHJXeTZ1MTdac08zVjItUVlkLV96Mw?oc=5",
+          "published_at": "2026-12-01T06:49:38+09:00"
+        },
+        {
+          "name": "SBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KX0J0TFRNT1lIU2tkbHo1YlNkT0V4eEpQSTBZUENVaVJ1eTFVZW9Sa2xjQ2tzR3B1R005b3NGSFVyeGNQMmJjcVo3SXZqb3VncC1FMnZqcXlkNFQ1X3lFeXcwcE9hZUd4cnc?oc=5",
+          "published_at": "2026-12-01T06:49:46+09:00"
+        }
+      ],
+      "id": "2026-12-01-disaster-0002"
+    },
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강릉 산불로 인한 동해고속도로 통제",
+      "summary": "강릉 산불 확산으로 인해 동해고속도로 강릉 톨게이트 진출입로가 전면 통제되었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-01T05:10:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13VU1fNDg2RTR5VU1KZzZSODFCZVVIQzNVRUs0cDFoRUFCakJYUF8ydmxhTUxWMEJFcmp2U2pDaFhhbzdqMFF4M1BPeG5oTDJCRjRqcUl5WUVmOTBsbm04V1hkNGxhZVBGQkxkcGljbFpJc1k?oc=5",
+          "published_at": "2026-12-01T05:06:12+09:00"
+        },
+        {
+          "name": "강원일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQ1dWbWhrZENhTm1NcE1zQ2dEdWRkTkRhc19FOVI1cHhtYnZVdjVyZUJUa050UHNkSUJOb2kxZU1kc3hPS0hiUnRna1NLRWRmUml2YThRQmdLM1E?oc=5",
+          "published_at": "2026-12-01T05:10:51+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ub1lsYTNJUF9nSUQyTHZkdndjTWh5RkVCakNyZDdIWEswWEVyR3VDazJxbHZDUWNLa3ZqWmhzUENOS0Q1MUpuYWNJc1NUWFpjOEF2eg?oc=5",
+          "published_at": "2026-12-01T05:17:06+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jaWZDdFBPemc3a0FhUG9yVVNkLVVtaEZJdVlEc1hscHpVWDJtbVc1Q1c3d0s4YUpRSzBvVUhUUDhMOHhMTmR6alJUYmVkSl9fOEJyYkF6OU1xN3ktV0NhLdIBYEFVX3lxTE9jaWZDdFBPemc3a0FhUG9yVVNkLVVtaEZJdVlEc1hscHpVWDJtbVc1Q1c3d0s4YUpRSzBvVUhUUDhMOHhMTmR6alJUYmVkSl9fOEJyYkF6OU1xN3ktV0NhLQ?oc=5",
+          "published_at": "2026-12-01T05:20:09+09:00"
+        },
+        {
+          "name": "문화일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95czhpOGJRc1l1MFBfSUxzZWp1eURkNXdDMGtzczEtNlFZcHZYSldZZUZIZUdrWllyNjV5LURFU1FtUTNsY0RseEt6ZzFVUXc5?oc=5",
+          "published_at": "2026-12-01T05:28:06+09:00"
+        },
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNbDc5cXFLa3VXU0h1bmM4TnRpTWFJZUs0MHRCNktpcDRTOVNVcHJ4MWRteW1JREd6V0F1YkxsWG4yZWNUNjZxU3VnMGFVRWo2WUtHZlQ5M3M1VzAyelhlX1Z2MUtHQUpoZ3ZVc2hIYWFxdEE?oc=5",
+          "published_at": "2026-12-01T05:28:53+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LWkNIZVhIMEg1WkxiQVlna2xJNWo3aXhVeGFaMDNJNk5sNk9ZSTBya3JBVUFiMWJrek5FU203dEkyTGRYd0ZUaTE5UkYwSkxQc2NsTQ?oc=5",
+          "published_at": "2026-12-01T05:36:03+09:00"
+        },
+        {
+          "name": "한국경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ZUhYOUNXdm1LUmxuc3NPSnR4T2V1My1ueHEwaENfZEs2d1QzenE4SmlWQUNNUTBVUjRPTEZqeUhTVXJwcjZ6V3RvaDlodFFGaU8tSGtkSHBtQQ?oc=5",
+          "published_at": "2026-12-01T05:36:25+09:00"
+        },
+        {
+          "name": "동아일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xLUFEc3pPalBTaDhYVVIyeS1VS21fS3dlcV9idjBLcXlpY2RIRTdtaWlpTmswWlpxZkFvYkk1VHctemhGLVpLVWVqMUlBRkF5TEMzMzFSY0ZQWGhOTTlXbGV6el9kaFFQbUxsdzVhaGJIODd2d1HSAWZBVV95cUxPQXVYc1o5cnR1NzZVYWZRckcyNWg2eEdCamJWSXotRnRUbHNNdE9qTnN4TWJkUWdfWEhHb2hGZjRJSlNNRVpOZTlYWFBUYkxyWUFmSlpsTHFReDJfMXAtaFV2R2N4WkE?oc=5",
+          "published_at": "2026-12-01T06:08:00+09:00"
+        },
+        {
+          "name": "MBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SZFl5REVjeEdGRFIwek4wYnJ3OHIzZmxla3VBVzUtT1IzZE1MdWdCQkdUcWxOaGdwTVd4MFhld3JCbXpjN2dGTm9PUEw4ajJKMDVEUHJScWt3NXNiN2RNMVNvVzd4VHpxZ1NVOUd3NUU0a1BvSXByRk5R0gF6QVVfeXFMT1JkWXlERWN4R0ZEUjB6TjBicnc4cjNmbGVrdUFXNS1PUjNkTUx1Z0JCR1RxbE5oZ3BNV3gwWGV3ckJtemM3Z0ZOb09QTDhqMkowNURQclJxa3c1c2I3ZE0xU29XN3hUenFnU1U5R3c1RTRrUG9JcHJGTlE?oc=5",
+          "published_at": "2026-12-01T06:08:39+09:00"
+        },
+        {
+          "name": "SBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KX0J0TFRNT1lIU2tkbHo1YlNkT0V4eEpQSTBZUENVaVJ1eTFVZW9Sa2xjQ2tzR3B1R005b3NGSFVyeGNQMmJjcVo3SXZqb3VncC1FMnZqcXlkNFQ1X3lFeXcwcE9hZUd4cnc?oc=5",
+          "published_at": "2026-12-01T06:49:46+09:00"
+        }
+      ],
+      "id": "2026-12-01-traffic-0003"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "장성군 고갯길 동절기 차량 통제",
+      "summary": "겨울철 강설 시 장성군 방장산과 문암리 고갯길의 차량 통행이 제한됩니다.",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-11-30T10:25:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "장성투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04WWdPX2R4RjZhcC1lQ2xqVU16T3VVN3BVeHo4VmdqRDVldEJhN0RQUEFsTFQyYW9FdmMxa2JJdXM2VmZZNk12aTYtODdxZGo1aXlyVjhFZ1dKWUEwd1dSZjlXVEp6UQ?oc=5",
+          "published_at": "2026-11-30T10:25:18+09:00"
+        }
+      ],
+      "id": "2026-12-01-traffic-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "고성군평지, 정선군평지, 속초시평지, 삼척시평지, 동해시평지, 강릉시평지 등 20개 구역에 강풍주의보가 발효 중입니다. 보고 기간 중 백령도.대청도에서는 해제되었습니다. (기상청 발표 11-30 11:00 ~ 12-01 07:00)",
+      "region": [
+        "강원",
+        "경북"
+      ],
+      "started_at": "2026-11-30T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-01T07:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-01-disaster-0005"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "동해남부남쪽안쪽먼바다, 동해남부남쪽바깥먼바다에 풍랑주의보가 발효 중입니다. 보고 기간 중 서해중부남쪽바깥먼바다, 서해중부북쪽안쪽먼바다, 서해중부북쪽바깥먼바다, 서해중부남쪽안쪽먼바다, 서해남부북쪽안쪽먼바다, 서해남부북쪽바깥먼바다 등 9개 구역에서는 해제되었습니다. (기상청 발표 11-30 11:00 ~ 12-01 05:00)",
+      "region": [],
+      "started_at": "2026-11-30T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-01T05:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-01-disaster-0006"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "인천 원창동 도로 싱크홀 복구 지연",
+      "summary": "인천 서구 원창동 도로에서 발생한 싱크홀 복구 작업이 닷새째 지연되고 있습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-11-30T11:12:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YTzFsMV9ZbHdDSnhEWHh0M3hyNTNvTEo2YVB2YjFTNC14Z0VlZWZBMzhuOVFRMGpLMUF2bl9GNUJRYm00QmtMZk54RjlPVjN5d1U0RDRZcWI1NngxbHJNMnFyaDRud2hWTXJXLTRXT1N6dw?oc=5",
+          "published_at": "2026-11-30T11:12:54+09:00"
+        }
+      ],
+      "id": "2026-12-01-traffic-0007"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "진주마라톤대회 개최에 따른 교통통제",
+      "summary": "2026 진주마라톤대회 개최로 인해 일부 구간에서 교통통제가 시행됩니다.",
+      "region": [
+        "경남"
+      ],
+      "started_at": "2026-11-30T13:40:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "위클리오늘",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54YVZfSWI3UVR5VmpvakNicG9NdGxPd1VfUDhUanREck0yby1QZGRPa2RyVzJTRUtvWjBpYWZ2T09FcFE0bEhxSmJCdTZVNTFPRWRRVE9SN0U0cDR4RXBVYjlzR2NIdkFmdmJ3eXpyTQ?oc=5",
+          "published_at": "2026-11-30T13:40:22+09:00"
+        }
+      ],
+      "id": "2026-12-01-traffic-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "서울 강남구 아파트 화재",
+      "summary": "강남구의 한 아파트에서 화재가 발생하여 70대 부부가 사망하고 40대 아들 2명이 부상을 입었습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-11-30T11:51:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "내외뉴스통신",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nQjlWU2ZrcF9Senh6by00ZDh4Z3k4QmtndzhmYjY0UGJjcndqUmNtX1I0MFpUaXNKMFFSZklVMGZBazNwTEhDYW5XYmF5djRoSEJGLXh4TlowTEltMlB6anNnMVNxemZBTUNwedIBcEFVX3lxTE9oZzktamNyZkpaa1c5S0lReW5oS2RucUUzdmZYaUlLcGxSYXpHeTZrQnZuWkttSF9BNl9Kd3JvV1RnYjRNRVE1QlQ0V21uZTZWOHJVUUozWW9hRFB6MG1rNGE3ZGd3WU1QY0Jod2tmTk4?oc=5",
+          "published_at": "2026-11-30T11:51:29+09:00"
+        }
+      ],
+      "id": "2026-12-01-disaster-0009"
+    }
+  ]
+}
