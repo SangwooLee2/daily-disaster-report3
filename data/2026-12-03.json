@@ -1,0 +1,291 @@
+{
+  "report_date": "2026-12-03",
+  "generated_at": "2026-12-03T02:17:30+09:00",
+  "window": {
+    "start": "2026-12-02T07:00:00+09:00",
+    "end": "2026-12-03T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 67건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 4건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 45건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 116건 → 사건 10건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "경남 통영 단독주택 화재 사망 사고",
+      "summary": "경남 통영시의 한 단독주택에서 불이 나 80대 주민 1명이 숨졌습니다.",
+      "region": [
+        "경남"
+      ],
+      "started_at": "2026-12-02T09:57:08+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "LG헬로비전",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yLVJWZVczTlZ6LW5YZUpaQUtLZnBfbkViU1BkeGdaQTZTQkhoWmt1VDRHcHh5OThNU3N6dDEtYmtfX3RHR2llMURKLWJsU2dxTVBZVkRYX2NRc2pkNnV0MHBkNmUteUM3dmZLZWxIdzlHd9IBdkFVX3lxTE1ldkxDNFNVWW1faWVhS2ZHR3FaaEcwdVFFTXJhYWtwRi0xR2pIOTI4UFAyN3J3ODgtZUpkeUhydFZQcmJDUHlwdnJRVml1eU02V0xnMENBcndFeHdGenVtU25NWU1DOTJrTlNXRDVLQkJ6ZFhndHc?oc=5",
+          "published_at": "2026-12-02T09:57:08+09:00"
+        }
+      ],
+      "id": "2026-12-03-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "유치원버스 충돌 사고 및 군 헬기 부품 추락",
+      "summary": "유치원버스가 충돌해 22명이 부상을 입고, 고속도로로 군 헬기 부품이 추락하는 사고가 발생했습니다.",
+      "region": [],
+      "started_at": "2026-12-02T23:40:44+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tM2NRcjYwTkcwal82dFR1UF81ZGZRZjRjVWRCeE8wN1hFMUxQWTlOOGVSTXRvaGg2UnVrNE5xU2pnWWpqX1RGbTc3bVhsTDlhVXdZZm5UQ3p5LTVYLUE?oc=5",
+          "published_at": "2026-12-02T23:40:44+09:00"
+        }
+      ],
+      "id": "2026-12-03-disaster-0002"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "부산 온천5호교 하부 산책로 심야 통제",
+      "summary": "부산 온천5호교 아래 산책로에 대해 12월 2일부터 21일까지 심야 시간대 통제가 실시됩니다.",
+      "region": [
+        "부산"
+      ],
+      "started_at": "2026-12-02T10:40:36+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "직썰",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94WlNpSlZjaFNNVXdOTkF3Ump2VEF3ZGwyM21NamRzTDZGSDYwLVFyc2c2WHRyc252SktZN01TUUlYVm9tVldXNDFZUGtzQ0NtWnkyMm9aRWt4TGNLV1BKVkhJTVE0NHk5Q29tYtIBbEFVX3lxTE94WlNpSlZjaFNNVXdOTkF3Ump2VEF3ZGwyM21NamRzTDZGSDYwLVFyc2c2WHRyc252SktZN01TUUlYVm9tVldXNDFZUGtzQ0NtWnkyMm9aRWt4TGNLV1BKVkhJTVE0NHk5Q29tYg?oc=5",
+          "published_at": "2026-12-02T10:40:36+09:00"
+        }
+      ],
+      "id": "2026-12-03-traffic-0003"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "철도노조 준법투쟁으로 인한 광역전철 운행 지연",
+      "summary": "전국철도노동조합의 준법투쟁이 이어지면서 광역전철 200여 대의 운행이 지연되는 차질이 발생하고 있습니다.",
+      "region": [
+        "전국"
+      ],
+      "started_at": "2026-12-02T10:56:57+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "교통일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YZjhNcllPcnYzZnpQbmIyV3lRc0w5bElCZFlpT0pudUZJMG1NZ1Zmdms4WS1tNXVGTk1YcmRReGswZnFqU0Q4RXNwNzBYNjEwSVFoUlJjSmpLNzBI?oc=5",
+          "published_at": "2026-12-02T10:56:57+09:00"
+        },
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rMnlJYUNPOVVvbjdMQUZQWkVZWXlmcElJNGpOVlQ4eXFTZUk0UkRPVDlHVkhWV2hiZll5d2tCc1JJMnV3bjliNGhOTHBiT2l0eWQ4?oc=5",
+          "published_at": "2026-12-02T18:40:02+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCei1GNDV4VU1qd09xTlh3bmI2ZHN0QVRqdDVLMEhxQ1ZrYVhwUnI3SHlUSFpWaWtMUzZidk9kdW5NblFkSlpBTUhjMW5keTBzc1NMZFFOckxPNHc?oc=5",
+          "published_at": "2026-12-02T19:38:55+09:00"
+        },
+        {
+          "name": "아주경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03Y1FYSTNreHEweEFiS1B2M3N6eU94dDlGaEdJWXdrZTF2Sk8yVENGeko5OEJTT3RJTzlETHNiRWFMMGNvY204N0FsOWNGem1pdmluVHVycjdQZ9IBWEFVX3lxTE95NjFHLUVNVWZNNFZwY1B2bTNMQVZoSFB4QVpIUl9sMi1zODRaLTNTN3Z3SE9kZDgzLXV0UXB5bk00ZVNnTGNsTC00d05hRzE4Z2FZNUlqQkM?oc=5",
+          "published_at": "2026-12-02T20:10:22+09:00"
+        }
+      ],
+      "id": "2026-12-03-traffic-0004"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "서해안고속도로 콘크리트 구조물 낙하로 정체",
+      "summary": "서해안고속도로 서울 방향 도로에 콘크리트 구조물이 떨어져 후방 3km 구간에서 정체가 발생했습니다.",
+      "region": [],
+      "started_at": "2026-12-02T11:58:14+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "경기일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pN2g0aFc2TkhYbDVoTEViRDN4a3pobnEta3FMU0lZemFFUWw4QlRyZzVMVWNzeW9sWUlodkE4YkRybW16N1RERm5DTEN4RGlHUGNaWXJZYWdvWDA?oc=5",
+          "published_at": "2026-12-02T11:58:14+09:00"
+        }
+      ],
+      "id": "2026-12-03-traffic-0005"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "호남고속도로 화물차 화재 사고 처리로 정체",
+      "summary": "호남고속도로에서 소형 화물차 단독 화재 사고가 발생해 사고 수습 작업이 진행 중입니다.",
+      "region": [],
+      "started_at": "2026-12-02T14:58:25+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LM3NHTU11YWVSRjJ2Z1dyU2gtdlY3LUxyNWUzVjQ5eEl0Vno1UjdhejdsUnJvU3Y3Q1ZqaTV6NHhWX2xUSVQyYUxjYWhwRUx0Tk1Ca2dnOVUzdHNWRTFFdDFtRGRFTHYxeGN2aGJvNllmQQ?oc=5",
+          "published_at": "2026-12-02T14:58:25+09:00"
+        }
+      ],
+      "id": "2026-12-03-traffic-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "경기 김포 금속가구 제조 공장 화재",
+      "summary": "경기 김포시의 한 금속가구 제조 공장에서 불이 났으나 인명피해 없이 진화되었습니다.",
+      "region": [
+        "경기"
+      ],
+      "started_at": "2026-12-02T18:04:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "인천일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWaUt4Rm1GUG1vLUt4WThLdHQ5VGZsajNCS09oNzBVbXlPUTR4dktzOU53cHVaWGZtazFHVFhsR0JkdHNORUU0MkpaSGNfX2UyYlZtOWpqOE5LQkp4LUhEMm1fQWtEWG55Z2pRMkRIWlc?oc=5",
+          "published_at": "2026-12-02T18:04:00+09:00"
+        }
+      ],
+      "id": "2026-12-03-disaster-0007"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "서울 지하철 5호선 난투극으로 인한 열차 운행 지연",
+      "summary": "퇴근길 서울 지하철 5호선 열차 내부에서 난투극이 발생해 열차 운행이 지연되었습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-12-02T21:37:43+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "글로벌이코노믹",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON092cW5ic3l2RFAxSHZveDV3YzZQYTNqUXh2aTZEZ1JRbXUxOTJoZ1VsX2FlTUlYQTh1Y0NqN0JFNVk3TmJUb25TN1UyNmFRNWVBZ0dHYmxIMmUxX0JTaGYzdDJzNkxwd2pjVW9rcHplZ0tMNk9hWDN6TDVsQXVZenh6enZtZm5aVk93?oc=5",
+          "published_at": "2026-12-02T21:37:43+09:00"
+        }
+      ],
+      "id": "2026-12-03-traffic-0008"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "강릉 산불 여파로 동해고속도로 강릉IC 양방향 통제",
+      "summary": "강원 강릉시 산불 여파로 동해고속도로 강릉IC 양방향 구간이 5시간 동안 전면 통제되었다가 해제되었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-02T21:55:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "강원일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbTFYSmtHcjdhZWdzQnJocEhrX3hFcnlTb044ZFItdEdubzd6ZE5iREVNSDBWZXFJQi1pRW0yc1BfSTEwTGxvVm12NnlCM1NtdEZINGs3YUZMSXc?oc=5",
+          "published_at": "2026-12-02T21:55:00+09:00"
+        }
+      ],
+      "id": "2026-12-03-traffic-0009"
+    },
+    {
+      "category": "traffic",
+      "severity": "info",
+      "status": "resolved",
+      "title": "인천 원창동 싱크홀 복구 완료 및 통행 재개",
+      "summary": "인천 서구 원창동 도로에 발생했던 싱크홀 복구 작업이 완료되어 통행이 다시 재개되었습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-12-02T17:30:08+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5saldxRW5SQ2x5NExzbXFmVzA2eGMtVDM4M1dHellfanBudEJ1VElTdHRQbmh4TmxZam54NHlfMXRmYVRKNnV2YWFWdw?oc=5",
+          "published_at": "2026-12-02T17:30:08+09:00"
+        }
+      ],
+      "id": "2026-12-03-traffic-0010"
+    }
+  ]
+}
