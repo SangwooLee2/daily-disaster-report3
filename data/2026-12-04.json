@@ -1,0 +1,195 @@
+{
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-04T06:23:47+09:00",
+  "window": {
+    "start": "2026-12-03T07:00:00+09:00",
+    "end": "2026-12-04T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": false,
+      "message": "TimeoutError: The read operation timed out"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 86건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 0건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 29건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 115건 → 사건 4건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "여수산단 석탄 저장시설 붕괴 사고",
+      "summary": "여수 국가산업단지 내 석탄 저장시설에서 석탄 더미가 붕괴해 작업자 1명이 숨지고 1명이 중상을 입었습니다.",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-03T10:24:08+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "매일안전신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PVGdtanB2ZzJ4U0ZYRkdwaHVPQ3VZSTRsY18zNmJiN21jeEhMTnBBSDRRN1QwM2dFdFAzb2FRQ3NoWWZxdjl2QVZGYmVCOXp1aGJwZWVScXnSAWhBVV95cUxNSV9iZGhaRjZ4b2JudjlmcVhWaEd4R25fS01BRE5Wa3VhVFlsWFBJbFh0Z3FoN0M5QXlVQnBFTGJ3ZTY3ODFHUFhaemkycmd5cm5Xa3otWVUwRXVta0oyemRweTRBTzZwaA?oc=5",
+          "published_at": "2026-12-03T10:24:08+09:00"
+        },
+        {
+          "name": "남도일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44ZjItRmEyVDRxaF96YUhucGp3bkdYdERQMzN6OEN3X1Q2MzhkZjVNbGszeE5mMllHNV9FcFBzQWtmSEtFR2R5ZnBrM3JmQVg5YlphaG5OZDh5T0gzaXhJcmxYdFhVSkh1akhWY0JZTlbSAXBBVV95cUxOOGYyLUZhMlQ0cWhfemFIbnBqd25HWHREUDMzejhDd19UNjM4ZGY1TWxrM3hOZjJZRzVfRXBQc0FrZkhLRUdkeWZwazNyZkFYOWJaYWhuTmQ4eU9IM2l4SXJsWHRYVUpIdWpIVmNCWU5W?oc=5",
+          "published_at": "2026-12-03T15:00:00+09:00"
+        },
+        {
+          "name": "뉴스핌",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mSjlKUE9tV0huUEdvdVl2eDNURm1vWkVhNVhEVzMwY2JTRTRrUnRJdGQ4X2RTaVFZV3hBWG5GcTlSYlZPRFVfdlQ0SDFuLVQzd2h4eEN3aU45STBC?oc=5",
+          "published_at": "2026-12-03T16:09:00+09:00"
+        }
+      ],
+      "id": "2026-12-04-disaster-0001"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "대구 달서구 상수도관 파열로 도로 통제",
+      "summary": "대구 달서구 성당동에서 상수도관이 파열되어 인근 도로 통제와 함께 130여 가구에 단수가 발생했습니다.",
+      "region": [
+        "대구"
+      ],
+      "started_at": "2026-12-03T10:21:50+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "경북일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXUVc0b1FwRlBpdGJzQ3NHRHFsSnQyWWp5aFFBeUI2SnM3Z3BFYXMzSmduYWpJZllvSVl6b1pjUDJRT3hmb1Z3TnB3eTVwNXhxclZKM0UwalNXYVlJRVRDNjR0MmxyZkJSZUp4MU5VVQ?oc=5",
+          "published_at": "2026-12-03T10:21:50+09:00"
+        }
+      ],
+      "id": "2026-12-04-traffic-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "동해 해역 풍랑주의보 및 연안 위험예보 발령",
+      "summary": "동해 해역에 풍랑주의보가 발효되고 해양경찰의 연안 안전사고 위험예보 '주의보'가 발령되어 안전관리가 강화되었습니다.",
+      "region": [
+        "강원",
+        "경북",
+        "울산"
+      ],
+      "started_at": "2026-12-03T13:46:45+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueU9aMGdLNjVDbHVvelM3NFpyWWw4SVdSMVBESWd5R0szc2FTNUtlQk9Mblg5Nnp3OFB6ZDNOZDVxWXc1czVOZUhiTUJZZnZwYmRoOVVUYnc1d1nSAWBBVV95cUxNdC1HMzA0UklqUm9pVTRMODVPY2tQYzRzSlRGTHNLLTBwZlBEWlV4c1djVndTMVYzYmRuRUFabTN1SmQ1aWNieENzNzNaSDlxV2I1TG82R3Z0TkhOeGZObUU?oc=5",
+          "published_at": "2026-12-03T13:46:45+09:00"
+        },
+        {
+          "name": "www.hidomin.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52eGN4a2RWWE1DRFl0YTBJNVpuRnM2dkRTQzlqb0NEdmtqVmVSNngzY0pqYzJaRVhXb1MxLXEyWDFoUEtPOWN3RXprcUlHMGk3aFo1d2Z5YklyM2U2bDRQTFoycUsxSE92aHc?oc=5",
+          "published_at": "2026-12-03T13:51:57+09:00"
+        },
+        {
+          "name": "내외뉴스통신",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaRUFFc2ktd25kLUxZZHhPT25FeE9GZ1F3dWJvS0FkMmUwdnNnS3c1NFgtOFlOV2t2WGZRd3hVQ0Q4VXZxSUZxSjFlNldlWlJFZWNMNHJZUkJYU2ljWkFzZUhpdy04QlhleG5qQw?oc=5",
+          "published_at": "2026-12-03T14:42:39+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vRlYwblNxNGEwZktqSGthWllLOHJiZ1hfbk1mSEE3QWNxWE5YMGwyX29XYW5jQlFOQkJRMUFYUUlIMnBORkhUNFFvakxTcWhBWFlHTGlFR3dVeEZ3TVFZRdIBYEFVX3lxTE5vRlYwblNxNGEwZktqSGthWllLOHJiZ1hfbk1mSEE3QWNxWE5YMGwyX29XYW5jQlFOQkJRMUFYUUlIMnBORkhUNFFvakxTcWhBWFlHTGlFR3dVeEZ3TVFZRQ?oc=5",
+          "published_at": "2026-12-03T15:16:42+09:00"
+        },
+        {
+          "name": "시사일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UZkR1SlIyXzlpV3lYYXJkdGg5UTMxZ05ZV184Yk54VXVHSE9wUWllN2FQeXp0c3RPc3I4VFloeXRQUjUzVkZsZl9GNDc?oc=5",
+          "published_at": "2026-12-03T17:31:00+09:00"
+        },
+        {
+          "name": "뉴스데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81UmNVbW5Lck1ZU1NMSVBueTI0UnRDazFFU1R5Tkcxd1BPb3IxZVBGTVFVMDZMcFNoSnVyLTA5QlVFQndJdXp2MTRFckdWUXFuYXdEa1RmWXh4UHNYT0lvNEN3U0tiSE5NZlRR?oc=5",
+          "published_at": "2026-12-04T00:23:08+09:00"
+        }
+      ],
+      "id": "2026-12-04-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "샤니 공장 화재 발생",
+      "summary": "샤니 공장에서 화재가 발생하여 근로자 330여 명이 대피했으며 관계 당국이 사고 원인을 조사 중입니다.",
+      "region": [],
+      "started_at": "2026-12-03T16:44:32+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRY29idHd6T09laVkyMFRyRDVOMDBNNmpzZ3VsTUNXaHZDS3JUQVZRU1NHYS14TEUtVGxJdm1fTHJjMk9VcXM3bVhsNA?oc=5",
+          "published_at": "2026-12-03T16:44:32+09:00"
+        }
+      ],
+      "id": "2026-12-04-disaster-0004"
+    }
+  ]
+}
