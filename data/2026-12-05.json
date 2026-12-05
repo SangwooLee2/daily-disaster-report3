@@ -1,0 +1,332 @@
+{
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05T12:22:47+09:00",
+  "window": {
+    "start": "2026-12-04T07:00:00+09:00",
+    "end": "2026-12-05T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": false,
+      "message": "TimeoutError: The read operation timed out"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 54건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 2건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 29건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 85건 → 사건 9건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "짙은 안개로 광주공항 항공기 결항 및 지연",
+      "summary": "광주 지역에 발생한 짙은 안개와 저시정경보로 인해 광주공항에서 항공기 결항과 지연이 잇따랐습니다.",
+      "region": [
+        "광주"
+      ],
+      "started_at": "2026-12-04T09:27:22+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "KBC광주방송",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pamJjNEhncXdOUmVMcUVXQ0xReUdrOTJISG1FdXAtckxwcnJsSFp2Z003RFpLa0Jtd21qWEV3VDcyWGdGQzI3Y1pkME5OVVVBOVBLMFhkMlBCQzA3YzJNQw?oc=5",
+          "published_at": "2026-12-04T09:27:22+09:00"
+        }
+      ],
+      "id": "2026-12-05-traffic-0001"
+    },
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "순천완주고속도로 용암4터널 인근 차량 화재로 도로 전면 통제",
+      "summary": "순천완주고속도로 용암4터널 인근에서 폐기물 운반차에 화재가 발생하여 상관IC부터 임실IC 구간 완주 방향 도로가 전면 통제되었습니다.",
+      "region": [
+        "전북"
+      ],
+      "started_at": "2026-12-04T12:22:17+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "SK브로드밴드 회사소개",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93dm9xZ1RCbGx3ZnNsR1l1anE4dkJjZi04dXlEWHVjYW1JcEJwZWVGSXo4SGZxVVhmdEktUXd0YzZsNkRJdmlSaXpJV3laczNDbC01bGpSRGlxVGZTaEExbUNTaFFzdnlpemM5NS05VW8?oc=5",
+          "published_at": "2026-12-04T12:22:17+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuRWViUE0ybU5BdnA5Y3NINnVpc0tvQVo3MTRuMXMzR1BRTnFlUmg4bFZITjQ0anRiTmNiUkJsbEZRbUQzcVNZYVNIMHZOYzRXWTctVV9xWmRHZFk1eDFpctIBeEFVX3lxTE9BZTFkUWtTSVViRzNjWWlfcWE5bnlUeW9WQ0RMLUxwcmVvckN1aUxqNGNqaC1vNklwWm1jZGJISWxBOE5acnJhQUNKMThKTU94Z1VPUnJzTUg5U1ZSSkhXU0hLajZZWTBCLWEwTGgwWGExNlBnenlNUQ?oc=5",
+          "published_at": "2026-12-04T12:29:13+09:00"
+        },
+        {
+          "name": "국제뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IQzMzUG9Zc0VxRFhrRUN3cko1RXExRjJkakJCR2txQkhGcm5mR29iUzVFZThENVJVVmM2LTdpd3BfTzRxN01mTHFnSl8xaDhoSF8yaXFjVUE1WGZIR3hjLWVaWW1oYVZ4R0wtVFR3?oc=5",
+          "published_at": "2026-12-04T12:33:29+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wRGduLVpYbEFrVE1FSmg0UUVPZTR6VzlVYzhuTEYzQWJyVWYwOGpUVHVyTkNnR0tuemVaOGhPTzZjU2Q2bU1PX0g4OA?oc=5",
+          "published_at": "2026-12-04T12:51:18+09:00"
+        },
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8waFlubXBydUY5enVVVm9KY0JkLTVid2xCTUNPLXFxM3Z6SUVkdm9wT0ZXTTk0b2F2d0dqWWJCeEFmZm9vYlpDcGhSNTVMN2Q5TVlv?oc=5",
+          "published_at": "2026-12-04T13:19:02+09:00"
+        },
+        {
+          "name": "노컷뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aT2VseGNVNktxSlkwOVMydzhiczN6eWc5OEpJMWZOVGFtODVtM0hzdURfZXlDV1pBbFZaZGR0SVdYUDBoU3Ewd19nYnhmY2lGamc?oc=5",
+          "published_at": "2026-12-04T13:29:30+09:00"
+        }
+      ],
+      "id": "2026-12-05-traffic-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "천안 및 의정부 작업·교통사고로 인명피해 발생",
+      "summary": "충남 천안에서 작업자가 화물차에 치여 사망하고, 경기 의정부에서 차량 충돌 사고로 1명이 숨졌습니다.",
+      "region": [
+        "경기",
+        "충남"
+      ],
+      "started_at": "2026-12-04T22:20:16+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FekVCSzl6UU80X1lJWmlYa1BMNFk4T0d0Qm1GdFpZX2kxN1E3YVNUT2VZVzUwb2pva2FJeHVfZlBoeXdlX1FxV202aUw2U1pmWWlzcXVhVEpqLW9VekE?oc=5",
+          "published_at": "2026-12-04T22:20:16+09:00"
+        }
+      ],
+      "id": "2026-12-05-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "동해 해역 풍랑주의보 발효",
+      "summary": "동해중부 전해상 및 경북 북부 앞바다 등 동해 해역에 풍랑주의보가 발효되었습니다.",
+      "region": [
+        "강원",
+        "경북"
+      ],
+      "started_at": "2026-12-04T07:19:04+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "공감신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBUzZxWEpKbTgxLVFVUnJDMl9NU052Zmpfc0h6Ty1zLTAyN0RHeW8zaGR4TVVfTmpTNkpZQXpEcGtBc25fV3l3eHZpUTl1akVkdzNtblo5bWg5ZnNNLXhyVjRuVkw1UlNT?oc=5",
+          "published_at": "2026-12-04T07:19:04+09:00"
+        }
+      ],
+      "id": "2026-12-05-disaster-0004"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "철도노조 준법투쟁으로 광역전철 운행 지연",
+      "summary": "전국철도노동조합의 준법투쟁 영향으로 수도권 광역전철 등 열차 운행 지연이 발생하고 있습니다.",
+      "region": [
+        "전국"
+      ],
+      "started_at": "2026-12-04T12:50:23+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "쿠키뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LYnhKS2MyR0sxSThfOUtUcHNkTXhwZm95MElSUVJFMGlYX21KUGRGUFRtTnpzRS10ODlRaUs1d1pVbU9qb0hwbGFLZjdySVI3bndIbDRCbldlQnI5VlpqSDBGOA?oc=5",
+          "published_at": "2026-12-04T12:50:23+09:00"
+        },
+        {
+          "name": "쿠키뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdG8zeElvYlNwNm4xVlNIb1pOQzVtNWhzSGFUSE05SXhydmtnYklnWFZBNFpwOWJWQk9UbGtKVUZhSU9fYXpkcjJ3S0FoRjBlemowazJ3akhyUnZmTVhZU3Z1aw?oc=5",
+          "published_at": "2026-12-04T17:36:09+09:00"
+        },
+        {
+          "name": "세계일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjUDUxVU1sX3l0NV90ZzFCOTZoR1VjOWtFY1c4TE9STGpTQnBZT05WSDVvWUYwSmNzMHdaMmMtLXczZUQzN00xT012NDRYSlc0?oc=5",
+          "published_at": "2026-12-04T17:40:01+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HRjFZSExseFJ5Mk9YamNQV1NrUzJDZ250SzZ0alhZU0stbUVvODY4dnlXUElMOE5Bc2w2STU3OEpKRlEwNk9vMV82WHVjaDNtVGxLVVBSNXp2eXM?oc=5",
+          "published_at": "2026-12-04T17:49:23+09:00"
+        },
+        {
+          "name": "뉴데일리 경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWRyS2hEZVI0bnNvSDR2dUl4Q3hvcUlpVmkyaEl4ZXpnQU4xd2hPNjN3Z2dmZXlmX1YwaHhJM1hMVVQ2NVVVWTd6QWJ5dFUtUXhYMmFWQXlvZnFaeTNtcXdKbWZvOG9BWHd0cWJ1dnVkc1V6VU5sMFliNTE4YmRyYdIBgAFBVV95cUxObWRyS2hEZVI0bnNvSDR2dUl4Q3hvcUlpVmkyaEl4ZXpnQU4xd2hPNjN3Z2dmZXlmX1YwaHhJM1hMVVQ2NVVVWTd6QWJ5dFUtUXhYMmFWQXlvZnFaeTNtcXdKbWZvOG9BWHd0cWJ1dnVkc1V6VU5sMFliNTE4YmRyYQ?oc=5",
+          "published_at": "2026-12-04T18:01:00+09:00"
+        }
+      ],
+      "id": "2026-12-05-traffic-0005"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "울진 해역 연안사고 위험예보 주의보 발령",
+      "summary": "울진해양경찰서는 높은 파도와 강풍으로 인한 사고를 예방하기 위해 연안사고 위험예보 '주의보'를 발령했습니다.",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-12-04T13:04:04+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "울진21",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96QmtFOHFUSWNJQWJHMHU4X0dhY3NfQ2pEcVZINXZxUFlhQ19DaXhQSDlfbXYwREI1aWk0b0Q5U0RzM09nX0Z4MXJHWXRWV3FvVVlBbjI2RC1uckhxZjNmNlNkUmRQOGc?oc=5",
+          "published_at": "2026-12-04T13:04:04+09:00"
+        }
+      ],
+      "id": "2026-12-05-disaster-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "ongoing",
+      "title": "부산 연안 안전사고 위험예보 관심 발령",
+      "summary": "부산 연안에 높은 파도가 예상됨에 따라 연안 안전사고 위험예보 '관심' 단계가 발령되었습니다.",
+      "region": [
+        "부산"
+      ],
+      "started_at": "2026-12-04T16:01:09+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LVS1iemx0TzJvakw2a1g1T1hnS3R3c1hzVUNCWE5CNGRRMnJfZy1KNk5wNkN2SmVQdzl2eGI0TGlVZFZMVmhKVmtxNTZmQlpTZGdscER3QTQxTVHSAWBBVV95cUxNTHY4WmoxRFFRSUZxQnZpNElHWkM4TzFWSFdEZnBadV9Vc2ZmcGZNLVIxaHkwSnJuZ05FTkozNU1scUFYMjc2Z2tTMHUwV3FfcHZ2RWlVS2Z4TVdJUHQxSzk?oc=5",
+          "published_at": "2026-12-04T16:01:09+09:00"
+        }
+      ],
+      "id": "2026-12-05-disaster-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "동해남부 및 경북 앞바다 풍랑주의보 해제",
+      "summary": "동해남부 먼바다와 경북 앞바다 등에 내려졌던 풍랑주의보가 해제되었습니다.",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-12-04T07:02:09+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzWkl6d3cyTllqRVNuWmhWZWo5RVFhWEVYc01KV0RnY1diSTB2aWJDMmxqd0lfWXVTRWcyVHFiUWhheVZMY2x2X3VIWWlqMG5CYlpNX3htV0ZGRXPSAWBBVV95cUxPRHJTalprYThJcWlRY2xtT29md0w5ei0yLVFLcjgxS3J5b3JZdlpJbG9Sdnp2cnZpWHhxakdkbEZha3lZODQyUWMwdzFhbDViY1RJZlBwOXptcm81b0kzQ1k?oc=5",
+          "published_at": "2026-12-04T07:02:09+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56emFqQ0lPSnFSb3BxSGxJTlBRLUhGeEJwbEhKYzl4T1NEN3dWOUhFUDd4Sm5pdW11V04yS2pCRjc2dHlweHNfalp5c05wTmRNYmNNUHdxSUtDLWlVcnJCVdIBYEFVX3lxTE56emFqQ0lPSnFSb3BxSGxJTlBRLUhGeEJwbEhKYzl4T1NEN3dWOUhFUDd4Sm5pdW11V04yS2pCRjc2dHlweHNfalp5c05wTmRNYmNNUHdxSUtDLWlVcnJCVQ?oc=5",
+          "published_at": "2026-12-04T09:05:38+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42dTVFYjBKYXA5MTJ4WDRKb1RqWXh2REtRa0J2MGl5SWNNem8xOFZNWlNjYUNoNk5Dam1wZmJTaF85OTVOdnZIeVFpYWtuYjNqVHRnRVRlejNUSXpiMnBNbNIBYEFVX3lxTE42dTVFYjBKYXA5MTJ4WDRKb1RqWXh2REtRa0J2MGl5SWNNem8xOFZNWlNjYUNoNk5Dam1wZmJTaF85OTVOdnZIeVFpYWtuYjNqVHRnRVRlejNUSXpiMnBNbA?oc=5",
+          "published_at": "2026-12-04T10:05:36+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45eEM4aXNKa2pNRS1sODVsY09sTGg2ZGFFQ21INWdMZVhiM3VBQ0hVYUd3N3IxaUNBWGs2cjNMRGl0V25qbl83c2R0b2JQc2E4UkRNb0RWSFNpRmvSAWBBVV95cUxQU19GclhObTFadjR6T1J6MmVMc3gxaEtNN2k0MFdKeUlFc0ttbkhXS2g1RVVFbHlFdno4YzdJcWpqbU1DSFhFYU9yVXUtMF9mSDA1TDNmU3BSUU5rS2lEUGE?oc=5",
+          "published_at": "2026-12-04T11:04:47+09:00"
+        }
+      ],
+      "id": "2026-12-05-disaster-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "대구 북구 규모 1.8 지진 발생",
+      "summary": "대구 북구 지역에서 규모 1.8의 지진이 발생했으며, 별다른 피해는 보고되지 않았습니다.",
+      "region": [
+        "대구"
+      ],
+      "started_at": "2026-12-04T08:35:03+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "매일신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sakhGYzg1aU1PQ0ctd1dyWEJnMkZWbUJ4dXlzS201OVBKMm9QNzRVUllpU25RVUtOQnd3WmJKcTNVN2x6OEFydnFlNGlCOWlHVWF5bDJoSGJ5SS1vTm4tMjFn?oc=5",
+          "published_at": "2026-12-04T08:35:03+09:00"
+        }
+      ],
+      "id": "2026-12-05-disaster-0009"
+    }
+  ]
+}
