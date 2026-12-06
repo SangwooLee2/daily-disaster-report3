@@ -1,0 +1,320 @@
+{
+  "report_date": "2026-12-06",
+  "generated_at": "2026-12-06T12:00:50+09:00",
+  "window": {
+    "start": "2026-12-05T07:00:00+09:00",
+    "end": "2026-12-06T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 5건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 140건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 1건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 30건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.8-flash: 기사 171건 → 사건 4건"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강풍경보 발효 중",
+      "summary": "6개 특보구역에 강풍경보가 발효 중입니다. (기상청 발표 12-05 09:30 ~ 12-05 22:35)",
+      "region": [],
+      "started_at": "2026-12-05T09:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-05T22:35:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "호우경보 발효 중",
+      "summary": "1개 특보구역에 호우경보가 발효 중입니다. (기상청 발표 12-05 21:05)",
+      "region": [],
+      "started_at": "2026-12-05T21:05:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-05T21:05:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "충북 증평 다가구주택 가스 폭발 화재",
+      "summary": "충북 증평군의 한 다가구주택에서 가스 폭발로 추정되는 화재가 발생해 거주자와 검침원 등 2명이 다쳤습니다.",
+      "region": [
+        "충북"
+      ],
+      "started_at": "2026-12-05T16:04:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hcllrOTlieHZUNExZbWo0WkZJVjU4dDdPVFhldU1IWlRNTVF6aXZSQmZLbWN4OERuMWFsR2xwMFdhOVFWb2NwcDBnYUxKbDRwVlU5aU81S1dyU3hhMktB?oc=5",
+          "published_at": "2026-12-05T16:04:00+09:00"
+        },
+        {
+          "name": "매일안전신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1reFBsQ2RNQW5MWnAxR29Id1FERTU4ZWtjOVVJSXl4N3BHRHNSWk1LMHg3dGhxaUUzdzJzalJsa1k3VEpqMmt4SUtNS3BDSXQ0aldoa3dJS0bSAWhBVV95cUxOSTV0NVh3SUQtTlJ1ZlRYSHIzXzh0Tl81QTk4RmItUkZhTmd3VjJvSDVROGtrR29wRXkzRG5qXzVsZWItU3JQeGhpLUh1MTBMaE1oc3YyNGMyOHlXTlAtRWdrZUJ1X2ZucQ?oc=5",
+          "published_at": "2026-12-05T21:51:05+09:00"
+        },
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nYThCUFFKTnV0TUx0d1dOYkxMSVJVcTZEaFg4X1pJU1JhVFE3UHRWdTVPMk1CcWRYTjJycmJkS0lPenVuZ2ZYNVBsWjNBNFAyeklURHpnR2NqdGtUUVE?oc=5",
+          "published_at": "2026-12-05T22:11:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "2개 특보구역에 강풍주의보가 발효 중입니다. 보고 기간 중 54개 특보구역에서는 해제되었습니다. (기상청 발표 12-05 07:30 ~ 12-06 06:00)",
+      "region": [],
+      "started_at": "2026-12-05T07:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-06T06:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-disaster-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "25개 특보구역에 풍랑주의보가 발효 중입니다. 보고 기간 중 21개 특보구역에서는 해제되었습니다. (기상청 발표 12-05 08:00 ~ 12-06 06:00)",
+      "region": [],
+      "started_at": "2026-12-05T08:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-06T06:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-disaster-0005"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "평택시흥고속도로 시화대교 사고 처리로 1차로 부분 통제",
+      "summary": "평택시흥고속도로 시화대교 인근에서 교통사고가 발생해 1개 차로 통행이 부분 통제되었습니다.",
+      "region": [
+        "경기"
+      ],
+      "started_at": "2026-12-05T09:02:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IdHdvVjg4dEZKQU9rVm9jaVlBdDNHUmloQ2VScHBldTZaYU9uX0JremZsaE9OcllyQ3FrdXNMWVdvOU9UNlZUMGxtM280dDZfX2pLcWlKaDVnMnVEZXlueWd1Wko2QXduSEJ5cHpjdjJwS0NPaEE?oc=5",
+          "published_at": "2026-12-05T09:02:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-traffic-0006"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "제주 강풍으로 항공편 결항 및 여객선 운항 통제",
+      "summary": "제주 전역에 분 강풍으로 항공기 40여 편이 결항되고 여객선 운항이 일부 통제되었으며 지붕 파손 등 시설 피해가 잇따랐습니다.",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-05T15:44:47+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96WHFtbDE5RUthUDVySE1OZ0RzdkZhck5wZHYybGtRNGN3UVdETVJEUmZvdjIzR3hYejZkTHVYYlRET0xuNlpBcTFkOGlzOXJP?oc=5",
+          "published_at": "2026-12-05T15:44:47+09:00"
+        },
+        {
+          "name": "지데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwWkFtcjhxbV9OQmd0RWFSTU94WVJKUHYydFJtX2NRbzBOY2MzbExUazZROWMtNHgtZlZRSWM2YVRQeGw2NkZIeVRuMUVuQ3FUQ1ZPVy03VDBBVmd0elQ5TGlTNlBIWW03MnMwVQ?oc=5",
+          "published_at": "2026-12-05T17:50:00+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NU2dnMFNfcW1wcTRQSmlKdG9peTRxNUVnWWgwME9SeTM4eHY2bGFRcVVYVWVUQ3dfYXhNRTlTWVB2X2dBSDRPVjZhMmFTakNj?oc=5",
+          "published_at": "2026-12-05T17:52:49+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2bmR0NUh4VHp5dHBqdFR6YWRTZWI0UXRnYzNoRzJfOUlBeloydFk4OUhCTEpOajBEUnZvWW9oQUd4VU9lSlFMYjRyVnhtdmlHNnh1ZjNFZHYya1hubjhxWnZfNW1DcmxKY0NJZFE3YjZGbTFFWkE2b9IBeEFVX3lxTFA2bmR0NUh4VHp5dHBqdFR6YWRTZWI0UXRnYzNoRzJfOUlBeloydFk4OUhCTEpOajBEUnZvWW9oQUd4VU9lSlFMYjRyVnhtdmlHNnh1ZjNFZHYya1hubjhxWnZfNW1DcmxKY0NJZFE3YjZGbTFFWkE2bw?oc=5",
+          "published_at": "2026-12-05T17:54:24+09:00"
+        },
+        {
+          "name": "MBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05a0FQZ08xdV8zSUl4WUVrUVRYMHNoTTlPdDB3VHVEUklvTVhhWGFoa3pqUTcyUk0yMUdyOWRnTlQyMkctYVdjcGhzYmxmN0d1eHhWeDNiM2VTM3VSbVE2RXJFWXZtOS1BQ3NRcFlueWJjQWFVQURMU9IBeEFVX3lxTFAxZmxUZEJzaFZYVTJjZlpMeUZERDNXdkNtZ0Q4SVJrR1FlUUFkUmFiV0NJZ3NjRDJ0R3NtTVM0NkNsMzgzY3ZueHlnY3hHdXZGdzBDSkVMOTNXSE5yWlE4LTNaX2xsN1NmV1FDOGpxcHlKZ3BldWtObQ?oc=5",
+          "published_at": "2026-12-05T20:05:36+09:00"
+        },
+        {
+          "name": "문화일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OVmNNaXRDc0Q1d3V2azBxTmRiRzZfWFhDWEVHSGlwNHJVYlZUQWM1d2tTT0JqaUdFZXd0LUFiNnRFTTE0YXV5ZXFpNG90SWVU?oc=5",
+          "published_at": "2026-12-05T20:26:00+09:00"
+        },
+        {
+          "name": "천지일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fLUhieF9CaWpYcWZDMEpaRWhnXzJYbEluWUlZOC1tM3prNW1GRjNCUkY2Q1U5azBfSVBxblF1X2ZhemlGMzdyTmQ2Z3diVWlLQ1lHdTNROXJEZWtIQmE2WFd4ajhHdFc2UGc?oc=5",
+          "published_at": "2026-12-05T21:00:00+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rMWJGd0hvQ3I4U0psdnBfc3otSnNCWDl5MXdCLVd4OEM5bThxcjg0SDhfbkpPWkpSRktzSDZvSkhlRWpEOF9BS3lRblE2cmVl?oc=5",
+          "published_at": "2026-12-05T21:33:06+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhcXZySFFLMlRERDQ2d0w4bzdoUHRreHdRZmN3Ym9yNnhPSUhqc1JCeFN4ZjU5YkROUUF4bWozMkxRRm9tdG51LWdhd29wN2E0V3hZOV9NWThiMk40QVFoZUZlNXFpXzRjWGRIcWROWUpRRDVfbFJ1WNIBeEFVX3lxTFBhcXZySFFLMlRERDQ2d0w4bzdoUHRreHdRZmN3Ym9yNnhPSUhqc1JCeFN4ZjU5YkROUUF4bWozMkxRRm9tdG51LWdhd29wN2E0V3hZOV9NWThiMk40QVFoZUZlNXFpXzRjWGRIcWROWUpRRDVfbFJ1WA?oc=5",
+          "published_at": "2026-12-05T22:37:29+09:00"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05QTZmdF81LWN0TEhyOE1UYUt5amg0WDV4NUhaZGlPWldCQklzdEhjVFItdXJnX2xKdXJZOE1ld3c4U1E5eU5peTJuTVRCOEZtTjJDUTNtYTg0QQ?oc=5",
+          "published_at": "2026-12-05T22:51:24+09:00"
+        },
+        {
+          "name": "뉴스N제주",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90WjQ0RVd3Z2RycUhRLW5hN2xkbFkzeHRqM2l6emR6TllsTThJS0hIYllmM0pyV3IydVFkNDYycVZPa0ZyUEdhWlpfVEd4QWFTRnFXdzBkbUxDUG1mdkVoT0R0T0c2V0psTnpWNw?oc=5",
+          "published_at": "2026-12-05T22:53:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-traffic-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "순천완주고속도로 용암4터널 인근 화물차 화재",
+      "summary": "순천완주고속도로 용암4터널 인근을 달리던 해양쓰레기 수거 차량에서 불이 났으나 인명피해 없이 진화되었습니다.",
+      "region": [
+        "전북"
+      ],
+      "started_at": "2026-12-05T13:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "전북도민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sM0dtaFRYUXk3aTNsN2JXN0h4dXVlVmRHWEh0dHhsMXdHY0U5M0tZd1FoRlU3UlRhRmNTdzlnWEUybklHaTJiNW9LLUx4U1E2MkNValNkTGdhNldqbjEwMkV0M1NWcEJxdmc?oc=5",
+          "published_at": "2026-12-05T13:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-disaster-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "호우주의보 해제",
+      "summary": "보고 기간 중 10개 특보구역의 호우주의보가 해제되었습니다. (기상청 발표 12-05 12:25 ~ 12-06 02:20)",
+      "region": [],
+      "started_at": "2026-12-05T12:25:00+09:00",
+      "ended_at": "2026-12-06T02:20:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-06T02:20:00+09:00"
+        }
+      ],
+      "id": "2026-12-06-disaster-0009"
+    }
+  ]
+}
