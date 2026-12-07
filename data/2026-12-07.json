@@ -1,0 +1,562 @@
+{
+  "report_date": "2026-12-07",
+  "generated_at": "2026-12-07T12:05:05+09:00",
+  "window": {
+    "start": "2026-12-06T07:00:00+09:00",
+    "end": "2026-12-07T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 2건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 2건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 74건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 0건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 35건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.1-flash-lite: 기사 109건 → 사건 9건 · 재시도 2회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "서해남부남쪽안쪽먼바다에 풍랑주의보가 발효 중입니다. 보고 기간 중 제주도서부앞바다, 제주도남서쪽바깥먼바다, 제주도동부앞바다, 제주도남서쪽안쪽먼바다, 남해서부동쪽먼바다, 제주도남부앞바다에서는 해제되었습니다. (기상청 발표 12-06 09:00 ~ 12-07 07:00)",
+      "region": [],
+      "started_at": "2026-12-06T09:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-07T07:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "흑산도.홍도에 강풍주의보가 발효 중입니다. 보고 기간 중 거문도.초도에서는 해제되었습니다. (기상청 발표 12-06 15:00 ~ 12-07 07:00)",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-06T15:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-07T07:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0002"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "서해안고속도로 4중 추돌 사고",
+      "summary": "전북 김제 서해안고속도로에서 차량 4대가 추돌하는 사고가 발생하여 4명이 부상을 입고 한때 도로가 통제되었습니다.",
+      "region": [
+        "전북"
+      ],
+      "started_at": "2026-12-06T07:37:04+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xLTY1X01tRGZxTFY2NnV3RG1xVVo3dk5WcU5fbnVLOGxvbE9xUnYyeVFZX050TGhXSGppdmJWSmJTZXd1eGF4RWVOZXRJdHJ0M3BIQg?oc=5",
+          "published_at": "2026-12-06T07:37:04+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oa0hyd09LRmxMZjJzNkNBUHFFdHFsVDFVQTlGSEhiYm4zY0tranFRZkotNmplM08weFc3SEd4TW14ZXNLYV9vRHpEMjk1dFRZTkRzaWxqUVpFLWo5NU91RlRGQ0tYbFo2QUZ1aURZZkUwcGFCcVhLUtIBeEFVX3lxTE9oa0hyd09LRmxMZjJzNkNBUHFFdHFsVDFVQTlGSEhiYm4zY0tranFRZkotNmplM08weFc3SEd4TW14ZXNLYV9vRHpEMjk1dFRZTkRzaWxqUVpFLWo5NU91RlRGQ0tYbFo2QUZ1aURZZkUwcGFCcVhLUg?oc=5",
+          "published_at": "2026-12-06T08:24:03+09:00"
+        },
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFZFh3T0JxSVBvajlzWU5PdGJubzByaTJnYjNYcjdNYXc0SXlQZVJBajZFYVVFYWF2RzUyZHZQdmZXWnBlVDdoTllxVzRYeXNtZzBJVXNWbl81LUhzTnc?oc=5",
+          "published_at": "2026-12-06T09:54:00+09:00"
+        }
+      ],
+      "id": "2026-12-07-traffic-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "제주 강풍 피해 및 항공기 결항",
+      "summary": "제주 전역에 강풍주의보가 발효되어 항공기 52편이 결항하고 시설물 피해가 잇따랐습니다.",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-06T07:44:06+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "서울신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TazZHaFN1S1ZieVBYUThwUU0zQWRpcHEyMEJSZzlTaGtSeXVQaXpvenZKenhqVWZpRWswdkZ5RVJad1d3MnBkVkdTWFR2UDlfSXA1N2Z1RQ?oc=5",
+          "published_at": "2026-12-06T07:44:06+09:00"
+        },
+        {
+          "name": "제주뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nMEEwVkxnNkE1djBqMnNodGZMVHVLeHE2cDFubWtpc2sxalA0QzZWOEx0UFFRUzhWYVdfVElaT0FfYjN4OVJMSU5kZ1c4Tkw4WV9sQTh6a05MWHJKYUJNeS1FOEl0QVpQTThr0gFuQVVfeXFMT0NONU9JZ1U4c2YtZkpKZm56S3g2NHk5c3ROZkJfRWVnemRLWVhULWZxY1ltR2F4X2tQQk1zMnp5a3U1TTVsVTBEOGJiN3EwRFlGQ1VjQ1Bqdm5MV3U4N2dYZDNkSWR2RlZVbUJtbGc?oc=5",
+          "published_at": "2026-12-06T08:20:30+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoaDk4OE9saE9KZmhzWnpUNnIzcF9QM3R3bmVpeWpPN1JiY0NrenYwZTg0d0FxdDRUSTFxeGNuaWd4NDZjcndkanpQdFhFcnA3LVJjRVd2STBJcHhmZVVfZzZ0eDZLRmhGMm5CdGNhcTZFdm9xYlRwN9IBeEFVX3lxTFBoaDk4OE9saE9KZmhzWnpUNnIzcF9QM3R3bmVpeWpPN1JiY0NrenYwZTg0d0FxdDRUSTFxeGNuaWd4NDZjcndkanpQdFhFcnA3LVJjRVd2STBJcHhmZVVfZzZ0eDZLRmhGMm5CdGNhcTZFdm9xYlRwNw?oc=5",
+          "published_at": "2026-12-06T08:25:26+09:00"
+        },
+        {
+          "name": "제민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yZXNSOVRZQVhvREt3bFRCU2tvR3B3Q2FCUnNoVGdKNzQ3R1J1cm5zck8wazdFTkY0SFB0ejNmTHFHZGpTRmNEZXBEMjJfMENxa3REai1lc0Z4bG1ubFhQMVdBOF9FRmM?oc=5",
+          "published_at": "2026-12-06T11:07:17+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03RE5nV3VvU1ZxM0xoTXl5clJwSTc5WnNiSDM3NVRjQ1RWYW5Xb0JES0tPS3BLLWJvamM4b0N4Z2FKNzJ2STlTZlgydHozQWFlMzR3MlhnSjlPekdwRWIxMtIBYEFVX3lxTE03RE5nV3VvU1ZxM0xoTXl5clJwSTc5WnNiSDM3NVRjQ1RWYW5Xb0JES0tPS3BLLWJvamM4b0N4Z2FKNzJ2STlTZlgydHozQWFlMzR3MlhnSjlPekdwRWIxMg?oc=5",
+          "published_at": "2026-12-06T11:17:21+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "부산 강풍으로 인한 간판 추락 사고",
+      "summary": "부산 지역에 강풍경보가 내려진 가운데 대형 간판이 추락하여 10대 행인이 팔을 다쳤습니다.",
+      "region": [
+        "부산"
+      ],
+      "started_at": "2026-12-06T07:45:34+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyYjR3X2NNTlRFWUpDRE1lRnI4N0xobGVNaU1sOFhMNm5LWXFsS1BYeGFyZ1V1a1JzeHNwcnlhWmV1VmZDT1ZoSjBGcXJWVlotcWd1RVF5WmJVZDDSAWBBVV95cUxPR1hFZGVkTl84Y0E1aTNIaXNLeGwxNVRENndQVWtFLUdwV19OZkxDVnVvVkdHa3B5T1EtRFJpUTdoNzRSdUlranRRckJWSmtuY3BIb0Q4UFp6Y1RpZjYzTTM?oc=5",
+          "published_at": "2026-12-06T07:45:34+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qanVrYWY0c3M5UV9kOUdrWXREQnlSV3o2Tm5PZmRlcXZ2SUZJS3gycmhNck1EeXJaQkY0ek5sMl9MbXF3dmhKWXh0aw?oc=5",
+          "published_at": "2026-12-06T08:05:00+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCX3hOS2dKWjZadU40d25TaXRIWTczQlZ3ZmxYR1R5RTF1cXZmVnc5UExlUGpfMFZyM3BJcnQ3WEVsTEVmWGZ0TDhkMUpYTXFPTFRQUTdxRE1aMGItRFZQLdIBeEFVX3lxTE56R0ZYYTFLN3FCazN3dTVlYXZHTmhQWjZTTmcxU0IwNkJKWHVqNGRZQkd4cUxhZUNvRUdVb0NncnFGTHJqU0V4dGJBODJlbXdtU2ZodjZiS0JTcHJXRUEteUF6SDNjVU12ci1QdHR3MTg2SV9VSkZyRw?oc=5",
+          "published_at": "2026-12-06T08:24:26+09:00"
+        },
+        {
+          "name": "경향신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM014VlpickU2cDRJWGwyQkwzeERQZGZuQnROZE1aUnd5WXZKZlpua3V2UlQzU1llUTRYeEVUSUh5Nmd1bUlzTDgzZjQ0ZUtwbm9GWVNUY2ctYmZRdEljZUF1SHExZ2N0QnM3TDhaYnByekU3OUNvZlU3N3FqWEdvNm9UMVlpenpjQVNmMXlDVXFnUEV4dVQ3VHRYMzJuaF9Ld1NCcHU2WGFiUdIBX0FVX3lxTE92MmtBWk5kRC1VTzhxTnU3ampOMEg1NzFvMWpXeVFJMFdfNHNsbUo1M2ZQWHZHN09VV3RMU1h0N0JLcmI1N1RWbzhvZVpXZUF4RDVkQUdqaVJ1Q3UyeGxj?oc=5",
+          "published_at": "2026-12-06T08:52:00+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0005"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "청주 무심천 도로 통제",
+      "summary": "역대 최대 일강수량을 기록한 청주 지역에서 무심천 도로가 침수 우려로 통제되었습니다.",
+      "region": [
+        "충북"
+      ],
+      "started_at": "2026-12-06T08:02:58+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "OBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ITWdsNHBBRVYySHdTcGNGdENYejg3NEZWNjF5czFJQy1SV1J6MGtuVmVCdTMwZTVZUkFOQ1pnazhrZGxtVEZWMmFwRk5kLXFzZVdaeklYOFItaEhBa2dzSHJ3NU0zbXFtSGc?oc=5",
+          "published_at": "2026-12-06T08:02:58+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3LWRBb1pDQlZfVDNXN3kxVEJJbXRJLXkxZko4TEhaY1BiY3JFbzdvaWxHWU45Z3dIdl9UeWtmaVJXV2J5SEhuNDJsaWZHSWgtNlExTktJY25UMzFIeXRV?oc=5",
+          "published_at": "2026-12-06T08:16:09+09:00"
+        },
+        {
+          "name": "https://www.2news.co.kr/",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVMjNfcG11Qm5TbGFUc1ZPMkFMTlczdW5oMWd5dl9iVkFWWmQ4cDJYcFRIb0xrek9RUHBkWk01ZWpabUZEWUhaZHp0cTh3Ym1iTXZTMjNISE9iNUxsTXdZWEdZRnZKQ0hw?oc=5",
+          "published_at": "2026-12-06T08:44:00+09:00"
+        }
+      ],
+      "id": "2026-12-07-traffic-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "전남 해남 축사 화재",
+      "summary": "전남 해남의 한 축사에서 화재가 발생하여 염소 350마리가 폐사하고 건물 2동이 전소되었습니다.",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-06T11:18:02+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CMnRZVExKM2tDNi1hWl9RSnZRbjZUVVczSW10VUF6ZHg5OTQzOUEydXZ4ZnhILV9DOHhIUXZvZm0tc1JCU3BXM3N2aE42MFp3UVcwNGtiZEItTnJ6TmdjZdIBYEFVX3lxTE1CMnRZVExKM2tDNi1hWl9RSnZRbjZUVVczSW10VUF6ZHg5OTQzOUEydXZ4ZnhILV9DOHhIUXZvZm0tc1JCU3BXM3N2aE42MFp3UVcwNGtiZEItTnJ6TmdjZQ?oc=5",
+          "published_at": "2026-12-06T11:18:02+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSSEpvWUNKWFNEZTdIRWtfdUVMNjBfNmRjN05aRWdyc1FudF9icVZCRjd1c19tS3FuT195akNsZGVoZVJFNUJzcTRwQ0x3MThZUy1Kd1BKLTIwanU5eUp2UtIBYEFVX3lxTFBSSEpvWUNKWFNEZTdIRWtfdUVMNjBfNmRjN05aRWdyc1FudF9icVZCRjd1c19tS3FuT195akNsZGVoZVJFNUJzcTRwQ0x3MThZUy1Kd1BKLTIwanU5eUp2Ug?oc=5",
+          "published_at": "2026-12-06T12:25:12+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "인천 주안동 빌라 배터리 폭발 화재",
+      "summary": "인천 미추홀구 주안동의 한 빌라에서 배터리 폭발로 인한 화재가 발생하여 60대 남성이 화상을 입었습니다.",
+      "region": [
+        "인천"
+      ],
+      "started_at": "2026-12-06T11:32:20+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "일간경기",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PVzV6blhWOEtVMVZfcEZrcWdtNHdwU1Q2dWZlWGRUUmtMbnhTeVJpcGlYWFVlbm5oclRwd0Y4RlhqYUVRN2o4c3hLOVBzR2tPcHYtOW94SXFYQTVaVDBaa3VlTjRFdi1P?oc=5",
+          "published_at": "2026-12-06T11:32:20+09:00"
+        },
+        {
+          "name": "기호일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12Z1hOSE5LLUdnMWc1N3ljaXhmYmRpMXNGd2RScE4xZ3JXYnRqdHVITnFPLWd5Z0hnaE9KdzVNLVlZcmEyMW93UEdpNU5UcC1WZ1ZhU1FTMV9PMi1wWHhZbzZiR2ZIYV9MU28wZ3czZw?oc=5",
+          "published_at": "2026-12-06T11:39:01+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "제주 서쪽 해역 지진 발생",
+      "summary": "제주 서쪽 해역에서 규모 2.3의 지진이 발생했으나 인명 및 재산 피해는 없는 것으로 확인되었습니다.",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-06T17:08:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zYWdnNG1TRmZkQ0w3bUxoRXRZS3VUd2l1b3VNOHRmYTVRNzhwNWF4cjhndjI5QUFxbTVpdGRXX0xXd2RCYkFnNGk5THlsM1VsaDRJOFduWnV1WURTZWZoRWdFZmZNa2NJclVjSnVSNUdSakE?oc=5",
+          "published_at": "2026-12-06T17:14:26+09:00"
+        },
+        {
+          "name": "인벤",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55cHZmTTZOcEtnTWMyM19MOU9jd1N2R0pwQXZyYUlnSUw1UERuTWFIcGtFSzk0TnJTTDBOQzJlNnJYU3FReUo4ZUtGT3pLT3pxZi1KczZnUEF3cFc0RWVB?oc=5",
+          "published_at": "2026-12-06T17:16:24+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkV2N6OC1UMDFYWnZrS3dNeXUxLWNoYnVPZWFLYVJMUTZzOGxzUHlyTmM4amdJT2pObVhHcmVMeVpzTnp3SFlQWTJaQWd3ZGN5SHV2Q3cwNndVaHVUX2lxd9IBeEFVX3lxTE5jM2hGNEV0MGJ3dFhWZUoyT19lZmdtVW9wcVZGQ1lQN1ROd2I2RFkwYWJZMEhMOTcyMkdXdkd2SEg1cHo5dmQ4WlRBUFlmbzhUTUhsYkNhX1cyYm9RYTBJY0pVSHk5YjZZY0pkZnIzRXJ5ZWdITHc5Tg?oc=5",
+          "published_at": "2026-12-06T17:20:59+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ob01ydDVNZkR3QTBBc1I5bmF1b183NDRiWE1RX3FTbGNsb21NOUs2dUdyYU1EM3FvMS1HZ3k5MUVJTkxaMno4eTA1cVR0Yi1pWVNYcHZHYkhzOGRwY1dJbjFSTQ?oc=5",
+          "published_at": "2026-12-06T17:21:41+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlYVl6Wk4yR2hISzMtT19GVkNmWnhic2RIV3pNUFhZMnJfWnVpaVgzbWNQNHZwcWxaME1ST3o4TWFjM3BIMkgxM041cFREbFJNZTdwdVFSY25lckR3a2NLTtIBeEFVX3lxTE5Tb0IteTZ2ZjZ1TkFXUk1PYXFWcE1EbDhLMWx6U3R4ZktXVm94M2xEVFlDR0toakZTU2EwUHZxOWoyeUM4LWRNZGNpM09jbnVrWHk5cWhVRU1LUG9GSEhFUHJJVk82NUQ4Z0dlUG1ZWmF0QVJKQVA5WA?oc=5",
+          "published_at": "2026-12-06T17:22:05+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53NllYU3J4cVNjMDdOM2ZnLTU0Q3c3RzBETmFRZW1melN0SU9rNjc3NUZUMXFBQVRBMkk4WXh4TWlPXzlnRmlBOHh3OA?oc=5",
+          "published_at": "2026-12-06T17:28:02+09:00"
+        },
+        {
+          "name": "강원도민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pMDNOc2FTSUZXWHNFWndBSF9lVEFJVl9ZM1ZUQXRCZy1vTjlpMlIzTVllOHVtUk9SeFdMUjNWallyMWhFUFNKektLZUxnVUZRQVBGN1ljYUlmWVNiMW5nYlRQcEFKWVNM?oc=5",
+          "published_at": "2026-12-06T17:29:28+09:00"
+        },
+        {
+          "name": "쿠키뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80REw5RDJqTlhhTGZHMG02Zk5BREpOUkprWWFXWFNuSjNHb0lfb2QtalZ6Q1ZVc0ppQzB6YjM0SnpWRzZwX2dlalV4TEttdzZsZldPQk1XTXhlb0tOcVVVejQ1RQ?oc=5",
+          "published_at": "2026-12-06T17:33:12+09:00"
+        },
+        {
+          "name": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUc0VlFXcUhDVlhxQTJZV2gzZ0Q1MDNndjhzN1J0bXEtV3ZvNmpjUnRZekNjNjZlQ2cwNEx5NmRoS1p2RDhXV1QwZkxXZHlxUHowbzJIRUtGc0NhMGdjcFhJMEZodDZGWXV5ZHE5UDRQd1dNbUdORjR5N3Yyc2g4ajFYWkdTYnBwYWfSAZ4BQVVfeXFMTnc5aEJwX2hMZnVEekQzQngwOVZnQ2RmeV84aTRRdDVZelZyR3lpX0xUbjNVNkpvX1NJMVlJdHJZMVhaT0JGckthR1BsWTdkRlJQeEs1Ynk4dm1ZbUNDcDdPT0VScnRfVlotV2NLQzk4MFk2OXNnWlpRcmhKTFNJQ0JtNm9kNmN1S1pqbnF6ZGwzVWVDM0VIcGlQWjR1Qmc?oc=5",
+          "published_at": "2026-12-06T17:38:00+09:00"
+        },
+        {
+          "name": "SBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWDFlS0FOWmoxY200cTNfNWs0M3RHZmV0VVozakktSEE3LXQ3VnF5YlZERFA0ZHRwLVBqZW9nVjNsUlFVSU5zOTZZLW5ReENreC1UZnpIeVBCOVZZcThlN2ZXSWtuYWpJTlE?oc=5",
+          "published_at": "2026-12-06T17:45:59+09:00"
+        },
+        {
+          "name": "KBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TcGI5bklPbmJsSkZWTTRvUWlSVzhZTGpELXFzdFFuY251cHAwb3FXZ3daRGxwajZjNC1kLUZuRk1qTUFaa3NPeXRXTURfOEdwYVV4Rk1lMkdvdlU?oc=5",
+          "published_at": "2026-12-06T19:01:00+09:00"
+        },
+        {
+          "name": "국제뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Jd195R3JKMHI2eS1jcGduM2pGWDJfODNDQ2VlSVcyMkk5TmpJTUlPOTVESzl3cUtpMDRGbkxCRnZQMXhNRlljOEUwX1Bwbi01NmVWN0hvSGFnU3g2NThJY3lzWWhWQm4xNWZxakF3?oc=5",
+          "published_at": "2026-12-06T19:17:28+09:00"
+        },
+        {
+          "name": "뉴스앤북",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10MzZVOE94d3luUFhSTDQ2SndnU3ZQVkxFZjFjN2pBN0hBYWtkaE9YUUhGQU9qWUx1NkpncnNXR3lsZm9BZ25EOGNZYnNTRV9oVDNsRFVRLVdtYmR5eTktd1R6cHE4eTdZaDdB0gFvQVVfeXFMT2VrdjhpSl9DYWQyYkt6bHdtRVhmT2dweXdNWkhtWm1GMnFKNVlENEVFbXpRTGllbk9OY01aY2NnOTRtM0Z6dzc5VUh0QXdJWW5ZMml2RjdJNHhreHRoTERCTmxob2d3YVp6TUltbVE0?oc=5",
+          "published_at": "2026-12-06T19:18:53+09:00"
+        },
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZTGhBZXF4TU1wVzQ2elM5NTNKS0tNZDNncFlNdjg1UXZZdW1Jc0VJQ2NOeXFIWXNXck9VR0tEbzlpd29lYmVpVUE4OFo5VHpzbUU5MGszWWY1VmFfcDBGZmJ1bDZ3WkhCU0lSelFZa3BzbURsWVE?oc=5",
+          "published_at": "2026-12-06T22:51:00+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0009"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "대구 가천잠수교 통행 제한",
+      "summary": "기록적인 폭우로 인해 대구 가천잠수교의 통행이 5시간 20분 동안 제한되었다가 해제되었습니다.",
+      "region": [
+        "대구"
+      ],
+      "started_at": "2026-12-06T18:02:12+09:00",
+      "ended_at": "2026-12-06T18:13:00+09:00",
+      "sources": [
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxYWVJMDFLOG9Vc2w1dWRVdVBVcU91UzlzOVJxZTRDcmtRRFBodUNjRDZzZ1phaUZYOUVhVF95dUNYNGhTMl9RZGx5VVY4ZG5TbWd3Q0NuRTNVeDRFT3R3?oc=5",
+          "published_at": "2026-12-06T18:02:12+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBINHFkMk9MdHFNdzJSbWZJdEdFVGppZUJZRUJsTUhrSXNhXzRsUTJCVF9XRng2ZXF4QlQzbmRSVFNpVGNXaFBLdXlVa3ktNzFDM2NjejMzRmVLTEU?oc=5",
+          "published_at": "2026-12-06T18:03:21+09:00"
+        },
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91cHdMZUNfTXF4N2U4SHl0RFRsb2FseTl3X3VJby1nOXJWcjc2NXNhaW9qM290bktGTVdadFk3Z01JMWYzOVpNZVo4UDh0Ql9Rc0t3bFNZaFBxNlZYc3BoS2ljWXRDblVVeHJHeWFiN00xbDg?oc=5",
+          "published_at": "2026-12-06T18:13:47+09:00"
+        },
+        {
+          "name": "머니투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaSFF4c3hjUU03YW5wWW9ia216SlFkQ2pLazZ2cmQ0Q21Fc0x5QlBteGJab3RFTVRDT3paa1FWZHNndl93SWY5TmtPN1dOcFVncGdScm40OHZaY2RsNTBETU9CVVY0bkcwclBR0gFwQVVfeXFMUHZ3Yy1ZemZHallUQWdFUU9pNmh5Mlg2bHB5Qk5oSGhNOGFUZENPdjBGUmRWeVhrMm5MN2NzaDB5ZGJlTXF1bktJVWg1bU9EbURiQkhNNThiRElwNGdxS25iQnJzd3NWdm9Dd05FZnBhZg?oc=5",
+          "published_at": "2026-12-06T19:15:16+09:00"
+        },
+        {
+          "name": "경북매일",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUelllV3JWV2V0NW9YNXBncko3Zzg1TmdxRU9TZ3paYU41LUNUc1hsVUNzRWZPNk01XzcxcWlnRTJsZllYNGxLbzFxTlV3Y0RWdl9memJsM1NFdw?oc=5",
+          "published_at": "2026-12-06T19:47:00+09:00"
+        }
+      ],
+      "id": "2026-12-07-traffic-0010"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "전남 신안 흑산도 해역 지진 발생",
+      "summary": "전남 신안군 흑산도 인근 해역에서 규모 2.1의 지진이 발생했으나 별다른 피해는 보고되지 않았습니다.",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-07T00:42:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qU3dBS3E0b09GZ2Y1aEM3a3NIVFlLUjZKNnVfZ3N1S3pOUzZzTzY4dEpnSzdhd0lIS0hYdWNQSUhzZ0xlMF9Yei1VTWxjU0NqWi1YLUh1dy14NzY1RlZZTUdxcjNndUZfXzhhQnNKZUE3cnM?oc=5",
+          "published_at": "2026-12-07T00:46:57+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZdmpuNVA4MXprRWhZVzZ4Wno1VXByZkhMNTVvWmhIQWVXX0IxRVRkWDRLTktkT3hBNlJQMGoxN1J4aGZsbkxJU0lSWjJiUHJMb2h6bndya0Z5R03SAWBBVV95cUxQaGw2cE45N05HdUdUNDNMc0lvSHg4VV9rbmh6VjZSS3RDMS0zQm45ZTJ1N2M0X2dzb2VtWFh1TUV5Zmd1Nm4xVkFOVnA4VXZtNnpMcWh2UzJLVVJ6dzR4Tms?oc=5",
+          "published_at": "2026-12-07T00:47:58+09:00"
+        },
+        {
+          "name": "KBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wbDAtUWs5eFhYY3VKN29GYnBGVXRZMmx4UUpmclhnaWpFRTRvVjlQNU5MTDZuQ1ppdW1xTlZSdzZNX01UOHdqVVhBLVpaMTVycXBFUll3eTFFWDQ?oc=5",
+          "published_at": "2026-12-07T00:48:00+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WaGo4UENmNUVNZWxFSEF0dk1YVEN6RmhtbUw2LU1OdTM3OTdMakowVnhFeHI3ZGN0OFZaR1dXcUppeTFUTkt1elgtWQ?oc=5",
+          "published_at": "2026-12-07T00:54:00+09:00"
+        },
+        {
+          "name": "연합뉴스TV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KSkVrNEMySDZqc0tkb0NtLXl3LVU5QUZLTm43QjVweS1UdDRxdlUxdktfZTRxUXh6ZjZoRXpoY2tpQVFBVC1lUkdkYkU0UE5SUTdwV3Y0cFVHdFVjWnROMmVDUERmaGs?oc=5",
+          "published_at": "2026-12-07T00:57:00+09:00"
+        },
+        {
+          "name": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcGpnSktiYlJQalVnLW8tOEt2NWRfbDhCM0Nfdmo2VktyM1NKUVlzZnp2NGVfVGpnTTVUNEl5ZWt3SklCQUpHdGdKNEJMV05IMUkxdWZUVWd5WkpnN1J2MnJpX2luR3hGVUs4V2hhbkRQT2hDdlRobGV4ajhLeUw1NFpFN2lLbF9YclHSAZ4BQVVfeXFMT1Z0S0VOem43X0NISUI0QXpCQURTVDZXbnNQWkFRaGtfRU4zdGlnX1doR0RTQ2tLVDFRYVB0RS1fTnNlWkFKQU5wUmpaZzJtTEplX2dxZVFDRS1VWWdKZzl3QV94bEpTd0ZXUzN0TkM2UkItOUlUR0JmM055bkNEU1NrZ1RaaGEyX3JPbHFyRGotNWF4T3Q2SDBaNVJ1eEE?oc=5",
+          "published_at": "2026-12-07T01:05:00+09:00"
+        },
+        {
+          "name": "www.dt.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41VGhVME42dzU0R2V3R3BqTXk5dXp5YW1vc3BuOFdxd3JGcV8tckdJamFZTlZFZFZfYWhVcHZZQzhRbXN0eUdQYUkxQlItUQ?oc=5",
+          "published_at": "2026-12-07T02:20:49+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IU2F6RU5hQTNHYUZ3Ry1la2ZaREtEOVlnbDZKWUs0Wkt6dFZzRlhPMkItNlk2aXV5YkctbUktdEN2cGkxdzNrYUpXQQ?oc=5",
+          "published_at": "2026-12-07T02:36:00+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0011"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "제주 제주시 서쪽 135km 해역 규모 2.3 지진",
+      "summary": "기상청 발표: 제주 제주시 서쪽 135km 해역에서 규모 2.3 지진이 발생했습니다. (최대 진도 Ⅰ)",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-06T17:08:53+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/eqk-vol/search/korea.do",
+          "published_at": "2026-12-06T17:08:53+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0012"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "전남광주 신안군 흑산도 남남동쪽 13km 해역 규모 2.1 지진",
+      "summary": "기상청 발표: 전남광주 신안군 흑산도 남남동쪽 13km 해역에서 규모 2.1 지진이 발생했습니다. (깊이 14km, 최대 진도 Ⅰ)",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-07T00:42:18+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/eqk-vol/search/korea.do",
+          "published_at": "2026-12-07T00:42:18+09:00"
+        }
+      ],
+      "id": "2026-12-07-disaster-0013"
+    }
+  ]
+}
