@@ -1,0 +1,320 @@
+{
+  "report_date": "2026-12-09",
+  "generated_at": "2026-12-09T15:27:40+09:00",
+  "window": {
+    "start": "2026-12-08T07:00:00+09:00",
+    "end": "2026-12-09T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 6건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 1건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 95건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 1건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 31건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.8-flash: 기사 127건 → 사건 4건"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "경북 겨울 폭우로 제방 유실·인명 구조 및 대구 잠수교 통행 재개",
+      "summary": "겨울 폭우로 경북 영덕에서 제방 10m가 유실되고 포항에서 주민 6명이 구조되었으며, 통제되었던 대구 가천잠수교는 통행이 재개되었습니다.",
+      "region": [
+        "경북",
+        "대구"
+      ],
+      "started_at": "2026-12-08T14:41:36+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rdFFTa0lmb0dRc0pBSFJPcEdhX2lQTk1oS1k0aGREUF9URVpybWNPTmFPVkdzMG1jQkVIcUpvSU9XbF9ybUN5a2h1UnRaNk5iU25mMUxyREF4VjdvcEpNZtIBeEFVX3lxTE1wOFlNZVV6U1I3UWtNd1Vra25GMVo0aGxFSTg2a1FKY0E2UDVYV2dXMUswaGViZHRQNE5mT1BUbDJxY1pzMnVzTUN4czc0ZHgwbDhaa24xM2oyeHJPQ3hiN3hrTWhjb1ZjMGtKMjRiVUR6WnRDMFdaVg?oc=5",
+          "published_at": "2026-12-08T14:41:36+09:00"
+        },
+        {
+          "name": "nbn 시사경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaUU5mZmNfaEJ1dlYxQ0hBZmZrRGV3NVlpMWFGZUxJc2FtajBVXzlaN2hIQ0t4Wm9HYlFhYWpCQ0F4ay03dHBKVU1zX2k5RmRhZk5BSzVTYjRsejhLUi01T3Jxc0VrOU1XU0E?oc=5",
+          "published_at": "2026-12-08T15:37:43+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "대설경보 발효 중",
+      "summary": "인제군산지, 고성군산지, 홍천군산지에 대설경보가 발효 중입니다. (기상청 발표 12-08 18:00 ~ 12-09 02:10)",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-08T18:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-09T02:10:00+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "풍랑경보 발효 중",
+      "summary": "경북북부앞바다, 경북남부앞바다, 동해중부바깥먼바다, 동해남부북쪽바깥먼바다, 동해남부북쪽안쪽먼바다, 동해중부안쪽먼바다 등 8개 구역에 풍랑경보가 발효 중입니다. (기상청 발표 12-08 18:00 ~ 12-08 21:00)",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-12-08T18:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-08T21:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강풍경보 발효 중",
+      "summary": "울릉도.독도에 강풍경보가 발효 중입니다. (기상청 발표 12-08 18:10)",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-12-08T18:10:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-08T18:10:00+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강원 산간 대설경보 확대 및 국립공원 탐방로 전면 통제",
+      "summary": "강원 산지에 대설경보가 확대 발효되면서 설악산과 오대산 등 국립공원 탐방로가 전면 통제되었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-09T05:41:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HN2NhVXhsZzdsTm1xek1TYjBUaEdBekFVdnNhVjAxajRueGhjMWJGWl8wbTFLV1E3Yi1sdndkcmRnNHZFbUxaTkRIenJnWmllM2FKOXJ5Nk1iN2QxaVVtT2s1VDRFMmhBQ0doLUtGVUVIaEowRHc?oc=5",
+          "published_at": "2026-12-09T05:41:00+09:00"
+        },
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUkdMeXczdU45T3FET1JsZjhQZ0hYMTJoV3YyZDRqRVRuM3kyblVzak5lOVVZNVIxZEt4YXRwSXo5ZjFVcDZtYnhzUWdReFFDSGVORVNVWFVCZlUxTGc?oc=5",
+          "published_at": "2026-12-09T06:51:00+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0005"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "충북 음성 공사장 화재로 작업자 사망",
+      "summary": "충북 음성의 한 공사 현장에서 화재가 발생해 작업자 1명이 숨졌습니다.",
+      "region": [
+        "충북"
+      ],
+      "started_at": "2026-12-08T22:28:26+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1veHQ5cWE0SGRjLUJFNk1PVG5udUpwUl9HcURILWZKU3F1SGNSYmNOZktlV2d1bVBVYTgwWHRIWWt0bUM5eEJUakpFdWZSYXBwQVNtZ1BGazZISWNLQUE?oc=5",
+          "published_at": "2026-12-08T22:28:26+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "대설주의보 발효 중",
+      "summary": "인제군산지, 고성군산지, 양양군산지, 속초시산지, 양구군산지, 홍천군산지 등 12개 구역에 대설주의보가 발효 중입니다. (기상청 발표 12-08 10:00 ~ 12-09 04:00)",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-08T10:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-09T04:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "남해동부안쪽먼바다, 남해동부중간먼바다, 거제시동부앞바다, 부산앞바다, 동해중부안쪽먼바다, 동해중부바깥먼바다 등 10개 구역에 풍랑주의보가 발효 중입니다. 보고 기간 중 제주도동부앞바다, 남해서부서쪽먼바다, 제주도남동쪽안쪽먼바다, 남해동부바깥먼바다, 제주도서부앞바다, 제주도남동쪽바깥먼바다 등 13개 구역에서는 해제되었습니다. (기상청 발표 12-08 10:00 ~ 12-09 07:00)",
+      "region": [
+        "부산",
+        "경북"
+      ],
+      "started_at": "2026-12-08T10:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-09T07:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "울릉도.독도에 강풍주의보가 발효 중입니다. 보고 기간 중 영덕군, 울진군평지, 경주시동부, 포항시, 백령도.대청도, 흑산도.홍도에서는 해제되었습니다. (기상청 발표 12-08 16:20 ~ 12-09 07:00)",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-12-08T16:20:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-09T07:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0009"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "창원 정병터널 트럭 충돌 사고로 전면 통제 후 통행 재개",
+      "summary": "창원 정병터널에서 5t 트럭이 벽면에 충돌해 도로가 일시 전면 통제되었으나 55분 만에 통행이 정상화되었습니다.",
+      "region": [
+        "경남"
+      ],
+      "started_at": "2026-12-08T18:59:28+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45UThPUlZzcTNrOUxJWVFrOTdiS09KTTFaQUdVVUJBc3BILVhoVW5kVW1MX25OX2kwanBVS0FOSmY2V1pKUEhXMHJqUQ?oc=5",
+          "published_at": "2026-12-08T18:59:28+09:00"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84eHlnX0hMNE1DMkt6Y2NIc3RBQW1kZnk5dGx4RS11Z0R3WkhNMnk5RE1mMk41TmFnWElhQ0xVbUVUQTFnaXhsTTYzMVBVN3Q1bUNnd3pEWm5NUQ?oc=5",
+          "published_at": "2026-12-08T23:31:33+09:00"
+        }
+      ],
+      "id": "2026-12-09-traffic-0010"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "제주 서귀포시 남남서쪽 40km 해역 규모 2.2 지진",
+      "summary": "기상청 발표: 제주 서귀포시 남남서쪽 40km 해역에서 규모 2.2 지진이 발생했습니다. (깊이 17km, 최대 진도 Ⅰ)",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-08T11:03:10+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/eqk-vol/search/korea.do",
+          "published_at": "2026-12-08T11:03:10+09:00"
+        }
+      ],
+      "id": "2026-12-09-disaster-0011"
+    }
+  ]
+}
