@@ -1,0 +1,285 @@
+{
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-10T19:11:39+09:00",
+  "window": {
+    "start": "2026-12-09T07:00:00+09:00",
+    "end": "2026-12-10T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 5건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 1건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 3/4개 성공, 기사 69건 · HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 16건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 2/3개 성공, 기사 7건 · HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 92건 → 사건 4건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강원 국립공원 탐방로 입산 통제",
+      "summary": "강원 산지 대설특보에 따라 설악산과 오대산 국립공원 탐방로 진입이 전면 통제되었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-08T18:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "bnt뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xbVdQajZJV2VOUlNUS0txS3NiRkV5YVhDU3ZtT1NldnFwMWs2NDR4TGxaX3BlWWMxNkVYWWJqVmhBSldMcnNZQ1h3cDFMbmJZbFlRWmlBNVVwaldOWDRLQ01BcFA?oc=5",
+          "published_at": "2026-12-09T07:25:54+09:00"
+        },
+        {
+          "name": "비건뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1Z29pSlFOLWlpdFdRR0dCTEJ3QU9zZnN3MTJnVGo5al91S2o1YmlNT093Um5mQlFqYXU1aVprY0xqT2RNSDhTWkJmYUI4eHN2OVBjM0hrclYwX3ZPSW9jZFRmRkZZZw?oc=5",
+          "published_at": "2026-12-09T12:12:24+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "대설경보 발효 중",
+      "summary": "평창군산지, 삼척시산지에 대설경보가 발효 중입니다. (기상청 발표 12-09 11:00 ~ 12-09 20:00)",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-09T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-09T20:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "풍랑경보 발효 중",
+      "summary": "남해동부중간먼바다, 남해동부안쪽먼바다에 풍랑경보가 발효 중입니다. (기상청 발표 12-09 17:30)",
+      "region": [],
+      "started_at": "2026-12-09T17:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-09T17:30:00+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "resolved",
+      "title": "경북 성주 차량 전복 사고",
+      "summary": "경북 성주군에서 차량 전복 사고가 발생해 운전자가 심정지 상태로 이송되었습니다.",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-12-09T23:42:28+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5SGNnQXh1RV96WW9VY21wc3hiM3RUMDhvaVpVcEJVaS1IVWd2SkM4UTVLZUlVSnlWZmlTYUpudmVxOVZPQVU1SlBGSFlLQmpNWWxldTFjalZLNkVn?oc=5",
+          "published_at": "2026-12-09T23:42:28+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "경북북부앞바다, 경북남부앞바다, 동해남부북쪽바깥먼바다, 동해남부북쪽안쪽먼바다, 제주도남동쪽안쪽먼바다, 제주도남동쪽바깥먼바다 등 14개 구역에 풍랑주의보가 발효 중입니다. 보고 기간 중 서해남부북쪽안쪽먼바다, 서해남부남쪽안쪽먼바다, 서해남부북쪽바깥먼바다, 서해남부남쪽바깥먼바다, 제주도남서쪽안쪽먼바다, 제주도남서쪽바깥먼바다에서는 해제되었습니다. (기상청 발표 12-09 07:00 ~ 12-09 22:00)",
+      "region": [
+        "경북",
+        "제주"
+      ],
+      "started_at": "2026-12-09T07:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-09T22:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0005"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "거문도.초도에 강풍주의보가 발효 중입니다. 보고 기간 중 흑산도.홍도, 영덕군, 울진군평지, 경주시동부, 포항시에서는 해제되었습니다. (기상청 발표 12-09 07:00 ~ 12-09 17:00)",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-09T07:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-09T17:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "대설주의보 발효 중",
+      "summary": "양구군산지, 홍천군평지, 봉화군산지, 화천군, 인제군평지에 대설주의보가 발효 중입니다. (기상청 발표 12-09 11:00 ~ 12-10 05:00)",
+      "region": [
+        "강원",
+        "경북"
+      ],
+      "started_at": "2026-12-09T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-10T05:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "서울 구로구 공장 화재",
+      "summary": "서울 구로구의 한 공장에서 화재가 발생해 50여 명이 대피했으며, 인명피해 없이 약 1시간 만에 완진되었습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-12-09T19:51:40+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrTjB5cWVpRFNydTh0cEdlUjltcnZQZTBzNVBLZWVFcF83aEd0c2dDZlV5bDlQeDg2Rm9GaWFOSzN2bEhyUnlIc2xSUkptMDBmZm1jZnNYSmlpd3dZaW9uekNxdHM?oc=5",
+          "published_at": "2026-12-09T19:51:40+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0008"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "강원 동해 묵호항 어판장 화재",
+      "summary": "강원 동해시 묵호항 어판장에서 불이 나 점포 20곳이 소실되는 피해가 발생했습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-09T23:42:28+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5SGNnQXh1RV96WW9VY21wc3hiM3RUMDhvaVpVcEJVaS1IVWd2SkM4UTVLZUlVSnlWZmlTYUpudmVxOVZPQVU1SlBGSFlLQmpNWWxldTFjalZLNkVn?oc=5",
+          "published_at": "2026-12-09T23:42:28+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0009"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "전남광주 여수시 거문도 남동쪽 94km 해역 규모 2.4 지진",
+      "summary": "기상청 발표: 전남광주 여수시 거문도 남동쪽 94km 해역에서 규모 2.4 지진이 발생했습니다. (최대 진도 Ⅰ)",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-09T15:51:30+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/eqk-vol/search/korea.do",
+          "published_at": "2026-12-09T15:51:30+09:00"
+        }
+      ],
+      "id": "2026-12-10-disaster-0010"
+    }
+  ]
+}
