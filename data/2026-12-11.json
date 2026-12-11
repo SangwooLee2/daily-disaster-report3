@@ -1,0 +1,882 @@
+{
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-11T20:25:53+09:00",
+  "window": {
+    "start": "2026-12-10T07:00:00+09:00",
+    "end": "2026-12-11T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 3건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 1건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 76건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 2건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 114건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.5-flash: 기사 192건 → 사건 8건 · 재시도 1회"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강원 미시령옛길 폭설·결빙으로 전면 통제",
+      "summary": "강원지역 폭설과 결빙에 대비해 미시령옛길 6.6km 구간의 차량 통행이 전면 통제되었습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-10T08:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "브릿지경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rbFRXNEJldExPb3JvV0FBcm4tLU9lYTZ2V2VMYllGOG8wRUV3UlBjSVhLVlJYMUM3LVRpNnNVMFZIaHYzRmpfaWttZ2RBRThlZlhxcjYwaFRjdw?oc=5",
+          "published_at": "2026-12-10T08:30:00+09:00"
+        },
+        {
+          "name": "신아일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16Y29EWnY2MmZOY1RENS1STzFVOTc4YTBrNHpjYWNwNF9WUDVMS18xT05sOXRxLUZHaENwNDY5ZFRxX0pLNGZ5R0doRGl2aTgxS2tWUjJ3VV9UMmhxQmo2aEpCWkgtSzQ5dWdtYmRMRUQ?oc=5",
+          "published_at": "2026-12-10T08:51:08+09:00"
+        },
+        {
+          "name": "MBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56Z2hMOEowZ2MtTUFHNlJ3SnJ4UXg4alJuekltOHE0ZUdIell0bFB5QzJuRkxrcF9rcWRJbFNDeUpBSU5RX3FlNmJrYXhSS1FzLVVHcHlwNGZpMVBjb2tqMVFpR2FTWngzV290c2hseGhEX1RXTjZhN9IBeEFVX3lxTFAtNmFOalhVSUtObmU4WmJPUjNRSDZsVVNVZEtOZVhiQWRZeG0wVUlQQzhOa1F5aFdWSU54S2F1X3BRWDJySmh4RERTSXN6NmdUWlN6N1Q0WnZWNWR0ZFhWamVZcUZfTkliQ002WURFZlNWMnhPX2JQVg?oc=5",
+          "published_at": "2026-12-10T12:10:35+09:00"
+        },
+        {
+          "name": "경남포스트",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxaEFIbTF3WDFOdjFBZzh0TEt6VGFxdWhiSlFUSHBhUVpzRGNIWEFtSU1FQWU5aXZhaEl5MjNEMUV6aDA1V0R2QmFGX3pwVlM5?oc=5",
+          "published_at": "2026-12-10T18:08:00+09:00"
+        }
+      ],
+      "id": "2026-12-11-traffic-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "서울 국회 앞 차량 화재 발생",
+      "summary": "서울 국회 인근 도로에서 차량 화재가 발생해 50대 운전자가 중상을 입고 인근 병원으로 이송되었습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-12-10T21:23:46+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국재난안전뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IVkoxQmFSTk4zUkpPTkJXUU0tRnpWVWlGQlNmVXMyME91Z20xeC1STlJ5T21lRTNjTlg2RE1QQmFiS25pczltWjltRkdpdFRpcWMyUHRRQW1IcFc0VWc?oc=5",
+          "published_at": "2026-12-10T21:23:46+09:00"
+        }
+      ],
+      "id": "2026-12-11-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "강원중부앞바다, 강원북부앞바다, 강원남부앞바다, 동해중부안쪽먼바다, 동해중부바깥먼바다, 동해남부북쪽바깥먼바다 등 11개 구역에 풍랑주의보가 발효 중입니다. 보고 기간 중 거제시동부앞바다, 부산앞바다, 서해중부북쪽바깥먼바다, 제주도남부앞바다, 제주도동부앞바다, 남해서부동쪽먼바다 등 17개 구역에서는 해제되었습니다. (기상청 발표 12-10 09:00 ~ 12-11 06:00)",
+      "region": [
+        "강원",
+        "경북"
+      ],
+      "started_at": "2026-12-10T09:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-11T06:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-11-disaster-0003"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "김해 지방도 1020호선 대청휴게소 인근 야간 부분 통제",
+      "summary": "경남 김해시 지방도 1020호선 대청휴게소 인근 구간에서 작업에 따른 야간 시간대 부분 교통 통제가 실시됩니다.",
+      "region": [
+        "경남"
+      ],
+      "started_at": "2026-12-10T17:04:50+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "영남매일",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHSkl2aXNLYWlxZ05PWHhnT2ZGc05EcURQczU3b0J1bGtjNU5uSU1fUnNfQTdEQTFFTjgtXzVwYUd3TlN5bVJ4LUhTUm5jdDJHZm5SdHRYNV9DeDJHNlpiTzluZDFiQWs?oc=5",
+          "published_at": "2026-12-10T17:04:50+09:00"
+        }
+      ],
+      "id": "2026-12-11-traffic-0004"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "제주 제2한천교 공사로 인한 교량 교차 통제",
+      "summary": "제2한천교 재가설 공사 시행으로 교차로 및 주변 도로의 교통 통제가 진행 중입니다.",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-10T20:18:30+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "일간제주",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YYjN5RFE4SG03UXV5d2ZaaW42dFJ6MVByYjNaamdRZkp4VWIyYWFGUnluN2huTmVZdTBkLVdIY0xhanh2LU9Eand3emNlNzdQaXBway10eEdmbnhMSUVnS28taFF2WGdTOElJRQ?oc=5",
+          "published_at": "2026-12-10T20:18:30+09:00"
+        }
+      ],
+      "id": "2026-12-11-traffic-0005"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "서울 지하철 5호선 광나루역 선로 연기로 열차 운행 한때 중단",
+      "summary": "서울 지하철 5호선 광나루역 선로에서 연기가 발생하여 군자역부터 강동역 구간의 열차 운행이 약 1시간 동안 중단되었다가 정상화되었습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-12-10T08:33:14+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "머니투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GMTZVYy0zaUcwNm5XSXZVdVphRDhneHZIZE1OcjNPaDlTMk42bmlyUUJVQ1RVaGphZ1Z1aFJXYmhHOFdCc0k2T2dLRThCU21iLV83N3FmMnRnTndTRGJwSjF3Qmt1X2ZDQ3fSAW9BVV95cUxPZkVoQmNlZElTcFJBQTAxY1pmM1dBRXJhWldQQy10bHBHX2EyQUxmQnBzT2cwdHptdmJkMVk5emgyeDluY0d2Z3FISERJX3J3OVViRHpiZWlYWXJjc2R5aGoxdVBHUlpfeTRfWDFsa2s?oc=5",
+          "published_at": "2026-12-10T08:33:14+09:00"
+        },
+        {
+          "name": "공감신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GMGNSMEktWC05VVVGQVREaDc5cG5JVGN5eVVmTXJrZzd1OERTR2hrVGh1eExiOWMyMEtzUDdsa2xKVWxOY3pmNndpN0V0VVA3SkFJSTN2Zmtsbmc1QnM2RXNKc0hYN2JJ?oc=5",
+          "published_at": "2026-12-10T08:41:39+09:00"
+        },
+        {
+          "name": "한국사회복지저널",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdFBJWG54eWpDbVg1NzBWeVVNcFZvNV8tWGlJck1EZmM2MTZqaDdtX19Ta055Y1R2OWtwZGx6VW1GSmtHZlFyUlVSZm9sT2k0bzVPNHlIblZzNmdCMzFHUkFSU1p0Nkpmb3lR?oc=5",
+          "published_at": "2026-12-10T08:43:50+09:00"
+        },
+        {
+          "name": "경향신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MFQ4QUNrQnlBaHdYSHhoS21yN0ZncDBYZ09XM3pTYU1HOTNIMWxJaG9MWFM2MDItdFdkcXFibGRzaGNlLTloYWxxZFFnSkxjY01iRHFOVHVvdw?oc=5",
+          "published_at": "2026-12-10T08:44:00+09:00"
+        },
+        {
+          "name": "데일리안",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNamFDWklsWUxjQ3lfaDdBdm5Fck5NT2NQOTJpbTV4TXpGMWRhczVNTHZEd2NVUkJFdUdMdFVLUVIxM2dYRlFzaURPdE83V25rb1lza3Jtd3NwbTNFeGVlVHZXdlFiU1hXZTUweHByamw4Um5UNTJ0VjdPaEc5Z0hjNFlhakhpUGxoZy1qZXpIa0pFSW1nQTB0cXZ5ZnRDY3g0cERLajhER1ZhWUR6RHhNbmwxai1DTWxOZ1NJNG5nbVprRmhjUWkzTWZRM3I2bGlGQnhFdTNQcGpHeHFiMkpzZGE1TnB0TGNZSHR0NTA3aUpXaWJDQzJIdEJNSXg4NS1xaGUzY3pZVWY1YlZ6Q01NYnpyZ0g3OWlk?oc=5",
+          "published_at": "2026-12-10T08:46:00+09:00"
+        },
+        {
+          "name": "중앙일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNHo4anFwb1JLcnZRWmJZZXpmSU5QOTFrLWQyNEZybllNdTJDV0dBMmpoREFXYzZweDlhVDU5ZTNrNGRESE8wQldScU90V2hDelh3bFZn?oc=5",
+          "published_at": "2026-12-10T08:46:30+09:00"
+        },
+        {
+          "name": "경기일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVaWZIMGE0SlV1Yi1VQnYxNmNkSjVyTUJLLUFQdzF2NC1qNW9YUlE2TUN2YU1LOHdLVkxyUmZrQkxCcUN4RTNtVTdUci1HMFdQRUNQVWQxZkEwVVU?oc=5",
+          "published_at": "2026-12-10T08:49:25+09:00"
+        },
+        {
+          "name": "서울신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PTW9FYTUtZ3ZZZ05RLWJ2WDN6RlN1MUVsNzZza3pocFl4QnB4UjVsci1NY0ZwbGV4NVFyNFVxR3FpNWI0MldwNkJyOHlpd01OdWxnREZWT3F4LWdKWEdVdl9MTWg4eUZoX2lHRFN1MA?oc=5",
+          "published_at": "2026-12-10T08:49:42+09:00"
+        },
+        {
+          "name": "경향신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LMU1nS0VnYjdTbWRhZjh2R25Lc1NobXZ6MEFXMnhLX0tuME5fZEFldFd3Zk5ENHVVUUlLT3llNWxZWlRYQlUzejgwTTRoNTg1WUFnZ2luMy1YZw?oc=5",
+          "published_at": "2026-12-10T08:50:00+09:00"
+        },
+        {
+          "name": "CBC뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DYTZwRkZSZnF5VDJJamlLUmNfQmV0eWdKQ1JWLU0wWEMyajduQU9GY1dTcG9LMVZBM0JqREQ5V19fLU9uQnBHNjh1SU9vT2JvcjZzUHRxZXhSRVkxZ1FQRWRBTDZCMVBJ?oc=5",
+          "published_at": "2026-12-10T08:50:00+09:00"
+        },
+        {
+          "name": "ER 이코노믹리뷰",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJYWxPdWdkOGNFUV9pcnpuVmd3dW1EUlFiTlJ6Z2FmYWhBOXNONVBGWnR4SGNnOVlzWW0tRWtjWTFROGdPUEpWZkp0eUlzTE9xcWhYbjN6d1g0MkxTNG5IMWpiR0xDU05HbVlNLQ?oc=5",
+          "published_at": "2026-12-10T08:50:00+09:00"
+        },
+        {
+          "name": "한국경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiQWNTU0xXQlFVa190dVBrS29SemIxT0RBTEJVV0hFRV9id05WeWpzQkNmNS1Nc2F4eHBSa1JVQWozTm5HUF9xOFdWUl8yNGF5ZlJWcW5fbm5OZw?oc=5",
+          "published_at": "2026-12-10T08:50:14+09:00"
+        },
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPckM1cldwaXRDeWp0d2FRYmpGQ0RsdzFRMldiM05KSDRQX1IwdjIwX1JwSXNDdmk0d2hPUVpqeUJVYTZXU2F3ZEdPYnpScGg2cjVkenZndU5pbWtoMFdlc2x6SmpfTWJwZU1LejNFTWVPeU0?oc=5",
+          "published_at": "2026-12-10T08:51:27+09:00"
+        },
+        {
+          "name": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pdmJyYnhxVTdDRTd1T01kZmFQWlVXWkhGNmdxcVJjR3FwM2o4LU5mYjdWbGpITTc5OGQ2anBRd254OVVuMnpPTXJteFpYb1JqdEhmYg?oc=5",
+          "published_at": "2026-12-10T08:51:29+09:00"
+        },
+        {
+          "name": "머니투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBycGJoZG5ySzJDQ1c2ZkNXQjZmQ2JhU1pkUnFRVnhRSDkyR21QWUpFTjBVT2JXaG9jT3dYa0VENGRqQXB1UlpGdjJ0MHMyOHpBLW81NU5HZW05dzFLRUV0cE85eVlqYjBFYlHSAW9BVV95cUxPQjBZSmZyLWZycUdueXRzeWR5cUp4TjRMbVc1NE5ZQzladVNENHc0Yk1EckU3VEsyaUlkQUJiSlV0Q2dTN3dhcDVYTUxjMksyektuR1VXMlczOWVtYXdEbnVUcTFfaFVRR0ppZGhSV3c?oc=5",
+          "published_at": "2026-12-10T08:51:37+09:00"
+        },
+        {
+          "name": "JTBC",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40Vmt3emZuVVVCZlU1WjBWVjFERzhCRURsSzE4RnFLU05HZUZwZ1JmS0FaVHpYdXJXaWNOOFlsU1p1WmdZRnVvd1MzYXl0UTJIel91dw?oc=5",
+          "published_at": "2026-12-10T08:52:00+09:00"
+        },
+        {
+          "name": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOGRUcjdrX2JEZDhMVWFsbzFqN1ZKelNVb2FLVkNaVHpua2NSRkpZZnJWSlNsRHN5X3NhVS0zLWhGdVVseVhjM2dWUGN2dUV6TjNwcjhHMHNONURJNWN4QS1HZDJUb1JWZXY0SVZ0TklTMEt0UFJueC1fMHdaMW5yRnBibE1MbFAyM1HSAZ4BQVVfeXFMTTZ6dlhIRnVzbXdwUUNTa0JER3E2b19qZTBYb2lTem03TFpCQXdaTGRHRlpQMF80X3B2V1U4ZU5YZlBveDlXMXFGUHhnZUFtUjZhYTJkZTNyaUMtSVd0eGJZZENCMzlVdDdqX3RxeWxxeXNxWmpxc2l2cWtDeVFNdm5JTGo4czhtTEc0cGtCMnQ1WFRreDRhejNpODBDV0E?oc=5",
+          "published_at": "2026-12-10T08:52:00+09:00"
+        },
+        {
+          "name": "한국경제TV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUM3ZBQWw5ZjdxcUtURkJUanBFSm9ERTlVRkEyeGRraHRDUnJTRjFMcFVxUkVxZXVkYnEtVEVaWGd4TWZSVWEydlM1T0l4eXNoRXVJVU85M21Hc1h5c2ZNbzVSMk50RlVWbGNuT2ZhTkpNUVpSSThr?oc=5",
+          "published_at": "2026-12-10T08:52:00+09:00"
+        },
+        {
+          "name": "포커스타임즈",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EcUlTSmJrSTFsV25kRV8tQzNqOXJWSDl6U3RybzV3QVhwWGxsVlhOWF9jTzlQRnhLcUhrWUx0Z05SMmo4NW5KS1BteDJRUjdxMkRyNWlxV2Q?oc=5",
+          "published_at": "2026-12-10T08:52:22+09:00"
+        },
+        {
+          "name": "더페어",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fLWJ2OEI3czFEajB1ZVBZUVJrV1YzQ0t1OGstbjdSZkxua0dRamh1aGVlSXZDZTVTekdDQ0ExOXRQemRTaVNSc2NSMkdlVHFTTU11aUpMSHp3S2QyQTJkTE9qMkNtdVViOU5BVG5LOTXSAXRBVV95cUxQM3Vfbnp5cUxfMENIRFozbzJoblVINFZ4RGtSNlZFbW9PVmpHNlc0SlBKQnN0QVgyaDhhSUwyLXIwbEtMVzVTRVlDdHRPUzMwVzYtZUtBQzloWFBXSDhBaWowZGhVeWdhYzN2QnVBd3FOaTJ3bw?oc=5",
+          "published_at": "2026-12-10T08:52:49+09:00"
+        },
+        {
+          "name": "국민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43QVgyUWx5dnFaRHdmbjhXSzBoT0FZXzZfUHY4U3dYelVXVHlGM1FENmw3MUNlVkRrdVgzLUllWGJuZzRjOFA0LUJiY09vNG1mWnJ6WUtSRjc?oc=5",
+          "published_at": "2026-12-10T08:52:52+09:00"
+        },
+        {
+          "name": "문화일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IV2E0djN1S295LVpZZXNYSjlYYWxkWUZNeVcyNk04NllGdGdkLWU4OVJtdWdBS0lYVE9iWnhCcTZwZXBSby1oUGFxRERnd2dL?oc=5",
+          "published_at": "2026-12-10T08:52:58+09:00"
+        },
+        {
+          "name": "뉴스핌",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XN0F3QWI3UGgyQTVzcHlWUGt2bElxeEROaDktWTdlY3A2aVh4dG5RUEJ3cmdld0o4czhpQ1FZNXdiTTh0aFhKSGpnVFB5UzMtS2tEanNCU2R5QWtP?oc=5",
+          "published_at": "2026-12-10T08:54:00+09:00"
+        },
+        {
+          "name": "매일신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GUzZRenBXUVQtNktuY0hCNjhJdUR1ckNYaXNiU3FpZzQ1Qk5ZTzJiUFRFRDZMS1liMEhwRnd1cDdOR0R2dEtkc0hyNDYwdlEwd3N5WVdtNFJXdG5CTG9PUWl3?oc=5",
+          "published_at": "2026-12-10T08:54:16+09:00"
+        },
+        {
+          "name": "데일리중앙",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrOE52X25NSGxZZGp2Tkx6eE9WWjIzUmxlQ3g2YWVCUm91TUN2MWVGMEpGVFB3YmRabUt5YjRtNVdueVhhd2tfcGZOZlpzb1MzZmFMQWIyNmcxZXF2ak5obkxDcEZ4NHVsVkdxaXdB?oc=5",
+          "published_at": "2026-12-10T08:54:30+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzWjhvdHVCbF8tZTY5UXhFUGN0T3JrM3RwM2RzajFKTzI5eVBTRjBCSDdIbExZU0UxTzdHd2RxcnBNelE3SzBIVVNqWExCRWNXUVpwWnpRUkkxbmtDSFpZN21jMUE?oc=5",
+          "published_at": "2026-12-10T08:54:49+09:00"
+        },
+        {
+          "name": "아주경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03VkxWZWY5SEtmRU1hWGhLa2RkRzl0bHBBYnZJcnBzWF93OHMzeUtsSlF1Y2d4VUZiLWtXajFhZGNjMWxlNjRwTXBIYWhERlF6TGZQZXlFTFNjd9IBWEFVX3lxTE5HRUVwZVhrWkZKdUYyTnlzZEFtTXVjdU9aWlVOa0xOSVpoby1qa0ZQb1ljRVcwbGtkQ2JWZlkyemtZZS14N2dkS2VxZDFiZUtmLWZ3bEp0Rks?oc=5",
+          "published_at": "2026-12-10T08:54:55+09:00"
+        },
+        {
+          "name": "동아일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qWXNYY3lLSFJybVhXNGlaZ3oyNUViUW5mdEEwSXJSZFQySERqakZnWERqSU9RWGNwNk85eThCaTIteEgtVkxHS1ZKZEtSeGNlMndIbDJiTVp3TUZBYUZQZnFnalhBUllKNUxnVzg3dTFGU29kbUHSAWZBVV95cUxNbE1kNm9Ib3F5YXQtQ1Z6blJGa0hqYm95SUZ4ZFZVWVhacVFvZjlZTTNDdVBUZkdUZjZMNGpjWndVYm1yOEFxb2MxTWhUVjBGWTAyNFRtTjV1QkVrQkUtRmFEMkdTR3c?oc=5",
+          "published_at": "2026-12-10T08:55:00+09:00"
+        },
+        {
+          "name": "MBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85U2hlVDhuYlFhdXdEQ3Utc0ViUE5HVjE5dnBmUGhmWENfZWs2QWxxcEJVVHRINlZtN0RkYkdoNDBDZUNLU19oQmFneExCblJfWEItUTVWVDVrbW5QOU9JRVowbHZKTE5MUFFBSk1BTlFwSndWZTFj0gF3QVVfeXFMT3JPQkdNN0RsUWFISW1SdHhzV20xdnJ6NWhWQ1lJUHZaUXkteWhNenhYUV9jYkF5R095cGFRT3RyZG54TUVob2t0d3M5TF9oSEs5clBlS092X3NTY2lab1J1bTRpdThONTV1OUdDZl9lMXFzR0JoMzg?oc=5",
+          "published_at": "2026-12-10T08:57:26+09:00"
+        },
+        {
+          "name": "문화일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04UlhUWEpNOGtNdzZsMXJwMVRBN184alNNMkhWV3JhbHdPeHNqQU9qMTBQLUhHSkk3VHdUN3k1WGlLa2hUMmNSck5UQzlmNWhp?oc=5",
+          "published_at": "2026-12-10T09:00:03+09:00"
+        },
+        {
+          "name": "더팩트",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rTU4yRkFESWJJSUdDT05VQXotSWNjWnlkbUxvRjFOWkhselREMUt6M1FjVDNTcEo3R21nUEVab1NkYnV0NGFISDBYeDhia3Y0dWRKT0lB0gFQQVVfeXFMUHBsNW91SWZjV1VSUl9oTW9iLXYxSDh5VDlyWVZuRnlhQXYxLUFyNHkzQTVKeUpXYWZ3MXl5SVVndnZTNFRmVWhXVDdRX2h4QjQ?oc=5",
+          "published_at": "2026-12-10T09:01:08+09:00"
+        },
+        {
+          "name": "서울경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2WlhiMldGdUx4T1I3R1FpeVlfRXRodURETERkdGhzUXFaTkJyRnVYQTVyZWdsSnNMUXF5bDhjUlJZNlBKSTJWOUJFdV9BVFdYTmfSAVNBVV95cUxOZUdNUXBUUHBhc2NIWFprb2hqQ3NoUDZOQ2s1bTlyMWE3VVBDZlc4ME5MUzI3b0pZN1hlLTRIV3BmLUxtbW5maTRDVHBVb0NKQlNuSQ?oc=5",
+          "published_at": "2026-12-10T09:02:14+09:00"
+        },
+        {
+          "name": "연합뉴스TV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyLWxadHE0bmtjVjNhMjQxbG9SUGxjR1hhRWZpMmQzQzU3NGJmU0J4djBfeC0tRkxOX1N3N1dxSF96YUpxSlQyNUlrVjZGX3pZRkFPVHVLOHVzMW1XMktQaUw5ZHEwbVE?oc=5",
+          "published_at": "2026-12-10T09:03:00+09:00"
+        },
+        {
+          "name": "이데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHhPS216dzlKTE1ZS0dwWl9PU0t2eG9jaFQ3OE1lWkI4VlI3bFJ0OUVZNDM4ZV9fVTlJVi1ZTUxqVmlmSC10am53NEJhM0ZMd2RWejRpMkxfVExnc3Y2UDNxU2Z3eUNVdW1IMW5nRkxIRjkwNzV3TVhCekhxTm0ydA?oc=5",
+          "published_at": "2026-12-10T09:03:34+09:00"
+        },
+        {
+          "name": "뉴시안",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUUWhObGdlRTRvSjVjSHRhc2Q2V2xQVE00ekxSdlhRTFI1dWNETDkxU3dMUk9zdFhXbWVqV0NvZHRpSF9NaEVUZVVtdDlHT1h1UV92RHlJVnlzR25qZnFyX2pqQnVEQlN5Njkwdg?oc=5",
+          "published_at": "2026-12-10T09:04:17+09:00"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lU0xFaWVmWHBqZjl3SXl4WW9pSHlzSkJ4UHVaelIyTVRCYldqWmd1WmVuQUpHdDd0R0lvSXo5aUVHcko4cy01Mmgtd0JtdTdBRUE2SmdlNE5mUQ?oc=5",
+          "published_at": "2026-12-10T09:05:34+09:00"
+        },
+        {
+          "name": "데일리안",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYXViZm1DUml2bGlfOTJYYUNwemtLOUpjaHB1OG1YN1AxR1ZjTXRabXJ5aGdWZ3lXd1RzeTZ6eEF6em51Vlk3RXZRZ1YzUWpFUDdES2Fkc2lJVnBXY3BPT0VycTFZWDJxWmR0NEMySHhaR0xLMk1mRU5vS29mVXdBdVRDbzdZa1hfa1kycHB2V1g0RDQzX1E0bUZrZTBJaGtuaWgxeFNrU0U4RzVmVHlaeG5hMTMyQndHLTNENlo3WlVPQ0xnTHd5R0ZvZVI2cnNkMVZmSTF1dlVZSXNNUlBPUVdpVnlzeXQwLURYTTJnRDQtVWhGcVQ4WU9VTXkxM3dLRDlFcnk5ak1IY29tUWtWVVdGdEdsam95?oc=5",
+          "published_at": "2026-12-10T09:06:00+09:00"
+        },
+        {
+          "name": "강원도민일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05WjM2OHo2dFI4akpoN2p2SHNwZmFYWjdCZG5YSUoyRDMtaThGRDJYdkE2dmRfMlp1WGR5ZGZ3d0w4bzNrN1pHSXNmT29ZQlhDQXFtc2V4SklmeTdBNjRxdFJjbzBtdXc?oc=5",
+          "published_at": "2026-12-10T09:08:30+09:00"
+        },
+        {
+          "name": "한국일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LZGRxU2o1VVRWZkpod3FENm5nZDZReHRSM1hYbV9jVVBXTmdBTFctek85RUswc1dhVU1YcEpDQ1pIQ2hhVGcyS2p6UzhualdOdm1zeUhCNk5CaDhiLVJzNVl2MjMtZFZ3RHZEOFpn0gFzQVVfeXFMTU91UjRCUDRVeWhDbnc1LWp5ZWdGQXBzUHEwVlF1WVp1TGNaSzhTNTU5N2xLNHpmbzE1UktjcC10NjRtcFh2S0FseFFqNElNQUFKdjlNSWN5NHNRSk4zYWlUTTlLZ19wNVR3bk5kOC1CbjlKVQ?oc=5",
+          "published_at": "2026-12-10T09:10:00+09:00"
+        },
+        {
+          "name": "쿠키뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DZnNLbjBVSlZxV01ya0ZWQmgwdmxXTkRLU1VhcHVybmEwdHVEY1FBRGV0cFFvclREemxLQW9lRGdaNW1oVG5GU2JmcF9WVUkyaW9NdHZkQU80RGlsSFBGY2pPdw?oc=5",
+          "published_at": "2026-12-10T09:10:12+09:00"
+        },
+        {
+          "name": "뉴시안",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMzVic3ZNWDlDOTVHX01LeXFxeGRuamN0MEx2VUltWU5WWEZ3ejZ2WUxmQ0pKTzBteTBOZUJsT014cnQycFFfZHptdUZqYU5uZVJ6VVp1dzFkZ29SOUJydEdKRURfN3ZpUlp5Ng?oc=5",
+          "published_at": "2026-12-10T09:11:21+09:00"
+        },
+        {
+          "name": "BBS",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GV3hJc2s1V0tMODl2aHE4dUExNnN1LWZDR1l3THBXSzMxWjlxUXJIX09OaFl1cjhOOWJvZVBDMk9GUUdXMzNyTFc1NEFGRTVaMktzN0Z4YTlLNEt2ajYzNFFINndCbjdqcEJN?oc=5",
+          "published_at": "2026-12-10T09:11:24+09:00"
+        },
+        {
+          "name": "아시아투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4weURUMzAta1NwYV85ekFteW5RRUlmWkF5NC15azV3R1VKZG1nVnZ0TjRaZ3NxaUphS1ZhRXFtd0hxbXhXa2U2TFRrNFM2UFlTZl9XaTR0a3dvUVQxQ2ZmaGc5TmNFU3doRUFZTnpB?oc=5",
+          "published_at": "2026-12-10T09:13:51+09:00"
+        },
+        {
+          "name": "SBS 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fZWNuUTY3a0I4NDdkaHJOVFZzamd5NDRwVnhjWHIyUGJoc2I4S3RELVFNdkdteWxhY3YwcUpCR1FXWVJZellqV0JyeUhKczRod2dNWGM2bS1HVE1hWWV5U2lhYWlueHNWaVE?oc=5",
+          "published_at": "2026-12-10T09:15:40+09:00"
+        },
+        {
+          "name": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjV6MnQ3cHE5by00eTJCZVhlVk5uUktNOGRmUE5KQlVwVmpiSURnNkx5YlRjVC0zcThZWGJZZ1kyWmVhYXdCajZxMzVjRVVtQ1JnYmlkaTVFclV1RjIyTWxpdG03c2llYjlyTzJ3ekZjY3FXaERaYkhlN0IzTGhXWmY0LUdFMFNaNEHSAZ4BQVVfeXFMT0NqLXpoZ1hpWHQyX2ZxRTRBWlAwVTducG5la244aVZwenF1WVFwYldrbk9STzVLaGl1VlRiZ3FlYzhhVVVJMUpNdl9saFVmaFV1Y1ZjSU5ONWFpWU4yTHM2Z3N0Q0dQRXE1Y1NoMjFOWVFFaUJhY2FjclE4TVFzbWx3X1JteHB0ekhtdWR0c2c1UXRmOTkyUTBxMTA2alE?oc=5",
+          "published_at": "2026-12-10T09:16:00+09:00"
+        },
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11YVcwWjJFMHlJdTJpNWtCbTE5eWIwTVFTaHZCWkI5RWNVWGlUNVYyenB0Y21DenJVTlFZNkxQcHAtekdVTFotSFE1Vk1WeWcyQ2YzTEZWc01uVkJlYUYzX2lnY2lkZ09CcDZwSG5aYkI1UQ?oc=5",
+          "published_at": "2026-12-10T09:16:30+09:00"
+        },
+        {
+          "name": "비즈중앙",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43WjhLcUlxNVdENGxoeUZBRU5DSTRPN3dmYnlnblVDazE0Qmk0Ylg0NFJROVRkYmN2R3RLQTdRYi11V0pmX1Q5Q2FrdFJEMVBZR2o2bGRCYTIxVC1nXzVpblVZeXZKdWxpMXk4LWhkVnA?oc=5",
+          "published_at": "2026-12-10T09:18:28+09:00"
+        },
+        {
+          "name": "OBC 뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VLWpmTm1lMzFGbUZ3VHNqZDZHdUtadWhodjZGbVcxUnMyZVZHQ2gwYnNfWlo4UWhIOWQzYm9va1habjMzTGNwQTBkZHFldmFqbHN5bmJaNVU4MDVnaUdjYWlmN2c2cGhKTEE?oc=5",
+          "published_at": "2026-12-10T09:19:57+09:00"
+        },
+        {
+          "name": "더페어",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BNTl3NVI1Z0NFWEZVaFVxNnpDRG1TaFVQRFRrQXFLVjM4dlVvZ1E2QUpwbnZ3RXlxM0gtaTZaYnloSE1kdzBlWUlWeEF2WEdQZ1lTaG1sRXZhQWN0bDg0X1Z2ZnN5LWVDYllYNV80ZV_SAXRBVV95cUxQaXlaQzJsX1FnRWtGd0tnc2Ruc0luMzVnNXRmM3U4U1huUzVUeHVRWFpEeXRnYlhwZ0JhaHVNd05fRTBkNmd2cHJCSlROOWEyUFBkTnFPNmJnQ1g3b0V2WXloZjRmd0tTdXUzV1RrZzRJY3hNaA?oc=5",
+          "published_at": "2026-12-10T09:21:40+09:00"
+        },
+        {
+          "name": "미디어인뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DdkVGME5oS2lvTkxrN3dPb25ZNks2cjdTWUUtNEs3YW5FRGcxWTI0VmhaakdMcU04WS1MdzlXSmNYcGJEVkZGVjRObjVPekVLOEVWd19QZkl0YUNuNW5MOWh1bnJ0R3QtWXlvZHBB?oc=5",
+          "published_at": "2026-12-10T09:22:01+09:00"
+        },
+        {
+          "name": "한국경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxRnR3ak5GNkc5LUtkeW5vUTlKZHRGN08xZ1o1WU90LTk2ek9jdUZNYkYwWldWMVBxMWFsMlZJTlZna2lJdThpZGhaZzRrUHVsaXZ0NDRzcDl1QQ?oc=5",
+          "published_at": "2026-12-10T09:22:23+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8waFNBV29Mal9tYUN2ZUVSQzFkOGFFSHp1WGFzbkRabkgzckJ0TXB0ZU5uckdMMzExUWUyNGwzM1NfMWUxdWVMa0w4cWpiZFNZSkE3QTd0Y3pEbTZaWUhxTFo0TDc?oc=5",
+          "published_at": "2026-12-10T09:23:04+09:00"
+        },
+        {
+          "name": "이데일리",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUNaMXEtTTR2ZjlEd1hfNVZ5UlY1Q0dUZUZWbVZBYVZkclI4ZFFqc1NPWEctT0l3cW9nUUF0RnE1aWVCX1FqamZYaTZzN3JGWWtheVh2dVV5aFIwTHY1WE1mY3NpajUyT0h2TzhJVWQ2S2JSRjRjVUFQSDZUcjRMUw?oc=5",
+          "published_at": "2026-12-10T09:23:21+09:00"
+        },
+        {
+          "name": "BBS",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YZEJwNWJuczFEcm5aYUZ5bE9RbnlRX1BUUFIwaFpfdUx4UmVpZmJycFFZZ05Kal9IeDYyTTF2UG9sRExtaEd2aHBHWnBQUmxfcGNWaUJMY0pZMjhoZnJjNW13UUdwRFlQVS13?oc=5",
+          "published_at": "2026-12-10T09:24:45+09:00"
+        },
+        {
+          "name": "한강타임즈",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tMFZBT1NjWmFCZXRIZmJSY2ptWjEwUDZQb2ZoMFN5cTFDRWNhSVRIS1JoTHp2MHUyWE5hMDhMRWc0YTF6YU5IcFBiejZTcmNyTTlSZFN2bzkxa1dEbWFuZ0swdGlYWUxMWFF3?oc=5",
+          "published_at": "2026-12-10T09:25:31+09:00"
+        },
+        {
+          "name": "뉴스핌",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12LWgyYmFSOUZBQjdtREtPVnZNeHpSTV9JRGFvR2Y2U205cmJMT3FGdV9vSG9HUnRIUTFnVU92YW5qUHV4SV9NN0QzRktpLW00THUxR3Rqc1hpdHFy?oc=5",
+          "published_at": "2026-12-10T09:28:00+09:00"
+        },
+        {
+          "name": "데일리안",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZjV3cFo1QXpoc2Q2dG05Z2NZX2QyblhuellLTXZLaWVHRV9YdnZWTVVqeE1Sa0Y1d0Q3RmJSV0ZzdllRdjFWX0drWmxpVkFRQmcyeXE1czZHZVVkYmRCNU8zSG1CVXA3SXZ4SWdhWG9TOXI2QmNRVE9oTjVGSU8xRUpoRjM0VFJTU0JndThyQVVtRDMzbFRHQXhoQl9Ca1lQVnhiTld2aWlET0NhbEVKbTRMSVZWSnY0dGlFbDdwalJRRm9XVlhLTkVDa0dmZlJiUEhoVWhnNFprTkV6aHlJYTd3d0RJZm8wVzFjSHZlcFNZRzJsdGw2U1FrTUpmTW1CeURQZWhnOUhFb1AzaFhZWkFLWFZfRWZU?oc=5",
+          "published_at": "2026-12-10T09:28:00+09:00"
+        },
+        {
+          "name": "이투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTM0xBXzYxdllCSURGNDZfeXpyb1M1QWhjdnhiY0o3Ni1GcDJWWnk5NHowdEF4d0VraXhSZmNMdnZ4M3JEN1lManJ5YzZJdklzT1RTSg?oc=5",
+          "published_at": "2026-12-10T09:29:00+09:00"
+        },
+        {
+          "name": "경기일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETDFDOFVpdXdyR0hXSE5wQXYybDJOQzVOaHo2dFV6UThsV0ZKY2hHajhaV1VLMktnTmVXaXJKbnNsSmd2d0Q2M0dEbDBzNWl2UDRsbDFLMFozeGs?oc=5",
+          "published_at": "2026-12-10T09:29:10+09:00"
+        },
+        {
+          "name": "머니투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeW0yaVJ1S19hV0c5aXR2X04zR296dXZ3UlhsMVVLa1ZfYndpY1psekl0NlUzcGRzU0xtcEFqcnc0ZEtZLWRHRjBOUUlsQ1IxV0tMWDlkVWxQc2RrNzNicExGYjk5UnY4eVHSAW9BVV95cUxNRFdlVllzTV90NGJIckQwajNuUDZqbU5fZWVMU3lHS2tRbm5Cal9xNXo5M1pzc1BFaUdsajUwRTJBcklZVWNrMVYwRUp2NlZ4eUs0WEJyeWljTk1GR045YXdlc0pwLTU3aU9iMTZZQjQ?oc=5",
+          "published_at": "2026-12-10T09:32:57+09:00"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tQVlSV3gxZ2tPa3E4Z2p6anBMYlhLQ3J6VHVPS0xOWFY4OEFrLTRCUVVyQ21CUVJzZlEySWhUNXdpb3JkTzR4dkNHMWYtVXBtMVpmMXp5ME5FQQ?oc=5",
+          "published_at": "2026-12-10T09:35:51+09:00"
+        },
+        {
+          "name": "아시아경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLY0I2cUh4ejZhTzJOMjlIMzhzbVlIU0dYb3FCeE9EVkoxZ0ZFbzNzcmc2M0RWMmtPNDVzVmtZb2FXX1EwajZaaWhYcElmX2xXZF9GS19SaGV0d0poaklIdw?oc=5",
+          "published_at": "2026-12-10T09:36:32+09:00"
+        },
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53YVJCdWZ3ZEVqOWJjblFiX1RtbXlmX3FhYXFkSVRRaXcwMU5QQ1ZOUmo2dFFIaTdYLWNubHhlM3dfcENyc0hoMkNkWlRZNXVWT1JBMGlRN1QwZ3JzTGE3WdIBeEFVX3lxTFBTMExxUzJtb0ZwRzF1c2RITlZUWG0tWVFfNnVpSDd3R25MVFZETGdVc2E5TFNVT1ZwTTl2cWZONWI1M29lai02a2hoWElPa3JEVWxRRjVCU0s3MmhlaTdtN3hFaElrbFBOZ1RjMFJDMFlvTVlNY0JqVw?oc=5",
+          "published_at": "2026-12-10T09:39:35+09:00"
+        },
+        {
+          "name": "현대경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55NVBJMHhiZUhlUWhfcGZtMllhMGhWVUM3NnFNa3dRSHNuTHBZcU9DV2o2RUZjd2JUT3c5OFAzZDVyU3NGejY1MDVOa1ppc3pjQVBPN1hONHNoZUxXajdocmk1d2d1WnpiSGpJ?oc=5",
+          "published_at": "2026-12-10T09:40:50+09:00"
+        },
+        {
+          "name": "뉴시안",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeV90aW5aVGtwSXdYcDRtb0puOHN1OUNXZlBUbFZtejAzVl9EWTlCT0hkTW1Qd3lUU29Ub3QxTlI0SVlGWXJlbGJIdUc2Z0RYNUZvU3RjeUExVXZtcWhRaV9Kam5PRDVTMEhjVw?oc=5",
+          "published_at": "2026-12-10T09:41:14+09:00"
+        },
+        {
+          "name": "세계비즈",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FckJMM3hjT0R1Wm5qZUg3NEItcWpOd241MGVWdDdDN2laMGp1RWdVMXVpV3Y2R3NOWUViZWJ4Q2dFRFZIRGs1MEs4bl82M2VfM1BiWHhGMWtZTkVy?oc=5",
+          "published_at": "2026-12-10T09:43:37+09:00"
+        },
+        {
+          "name": "YTN",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13WEJreUlRTVBNY2hBRXVGRzd2NThtcW5acVpwdEp5N3BIdHVMOWVxbXU3YlE4RGZyT05ySGc0SmZXb2Z6WU9DaXcyemo1Yk1VRHVjRlZxNVBSY1RhOUFsWllBRHo4T1luei1HQnpESQ?oc=5",
+          "published_at": "2026-12-10T09:46:00+09:00"
+        },
+        {
+          "name": "더팩트",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51NHhrdGZJLVYwN3hCS2EyNEN2WWRISWphQkJxZ2dhMzM0T3pWVDlYLW5fUUQ1c3kxTGJiT2xTNDVUUndjSkJBd0lYSWZVS1lKMlZQTUxn0gFQQVVfeXFMTTFIbmI3bGxOMmRLbDYyamlXTFlvOHJlTG5FNTFpdFRtOTZ2OVd4MS1VTVFiWnNvdGhKRUxnM2NIWUV3SmRycm1TX1p2dkJfX2U?oc=5",
+          "published_at": "2026-12-10T09:46:11+09:00"
+        },
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOS1lpcUI3eDlwdEZBMnlraFlrbS16MzNQVDZoNm82QWttQ24tLUNhT3ExbUR6amNZa3BKZFJkVlBBazZ3RGptTWZzamJ1ZF9oSkhGeENLeHFxTmJINFNrekw4eWplTzdXblZUYWNKMG9YQjQ?oc=5",
+          "published_at": "2026-12-10T09:46:45+09:00"
+        },
+        {
+          "name": "시사뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5bDlLWGU5ZnVKWWFrLU1tYWRWOVRDRllfazRzTnZMajZ1ZDl6eC0wVkpzVDZ3eWN1bXFiRmszZG9rZm92M0RKVVZZSjFBMG1TWEhkSmpEWFVoOXFDaGZBNzYwUQ?oc=5",
+          "published_at": "2026-12-10T09:50:56+09:00"
+        },
+        {
+          "name": "아주경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZYUJvMS1CMlRmU1B6MG5BRC1EVVFRZUpRMEk2d08xNmtxY3E3Qk9MdTNLdDVibHFrUm5PSTlEQy1XX1p5V1Q1SVRGcWs3cElPVklRY19XN1JxQdIBWEFVX3lxTE9aeFZvckNLSW1MM21fTXRBSVNCeEx5VWFSS2VVZXUwY1NtXzNaQktGM0otQmtycmlMTjhpR3dTbk9Pbi1WQjIzalF3ZDdqei1iMjVvOTNSXzI?oc=5",
+          "published_at": "2026-12-10T09:55:49+09:00"
+        },
+        {
+          "name": "핀포인트뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wUzA5SW5ORFl3M212a2NyWWlCTUVWWUhudGM0cmRFOWIzWjR2YjhGTkRCMUtzSUp3T2Joa3doc1p0X3ZSTFZxdElCazdMZjItV2NIalMxWDgxNnJmaFNKTVVrZGdVRXFNZXZlalpsNlhsQlE?oc=5",
+          "published_at": "2026-12-10T09:55:58+09:00"
+        },
+        {
+          "name": "서울경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ReXJQN2RkRnhnMUMtWFZPVGg1OHg3TVc0Q1dyaUhVb3ZjR3gtWVZHRnNnSVlqQVlZRzlBc3pqR1dELWlCaFhfbVVpMlRzVnpLdlc40gFTQVVfeXFMTVF5clA3ZGRGeGcxQy1YVk9UaDU4eDdNVzRDV3JpSFVvdmNHeC1ZVkdGc2dJWWpBWVlHOUFzempHV0QtaUJoWF9tVWkyVHNWekt2Vzg?oc=5",
+          "published_at": "2026-12-10T09:56:20+09:00"
+        },
+        {
+          "name": "한양경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjUXd3Z1ZKVjc4X2JNWWhnNUNXRDRmcUJjS3hFaTNNOGplajNXRVNiNGw4WWxqcU9zQWhpTUtrVXVBQ1ZaV3BrU0JuMWNZTUxVa0tWNUYwRmh5dzZnbUdueERtb1JXZ0ZpcnZRZ2UydHVCUQ?oc=5",
+          "published_at": "2026-12-10T10:06:17+09:00"
+        },
+        {
+          "name": "한국철도일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84aUYxUVNHX2M3VGRJaVVkdVk3blZodXFkVVJPTkJuTHJCQTVZUHpZOFJUUU5SWEJNdGlRTGFMNHBRZDI2Rnp3cncwVUxVdUhzdTVQNEt2bDV6TEM2TFhxeTkxckN6RnBpU1VuSzlsejc?oc=5",
+          "published_at": "2026-12-10T10:10:26+09:00"
+        },
+        {
+          "name": "국제뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kaEdDRHZwREJIU0g3MFBnUXlIcXF3eTFOby1vRU5uTDlHUDlaYWFmNWIzQTg1NndWV0JvNVRncmRtSnJPVlU5TjgtNjFNdzFZQmJ3YXlTWHVseTg0ZE16U3hMSlBPOGV2dEtiRDN3?oc=5",
+          "published_at": "2026-12-10T10:30:09+09:00"
+        },
+        {
+          "name": "크리스천투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53T1VNUlE4TWJ4dEd2ZEhYdW9VN0xzc2gyRkZYeU01OVBBYlR5UGpiVE5yMmpLMXgwSUJTcW5KbVgxXzVJamZibV8tQ3N1TERDbXZsUjFSYw?oc=5",
+          "published_at": "2026-12-10T10:31:06+09:00"
+        },
+        {
+          "name": "세계일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMmFKbFhlbFRJazFfSVcxajVuQmkzS3g5YmJXX1MwZ1BwVjBXSVVoUGFlRHhTU05Bd011MERmcGhvNTFHNXVPNk9YaFBENmdSanNoeG1GZUHSAVRBVV95cUxPYkNPUFBOdHNkZ2FMek1pamZiOTVDbjVYZy1Bdm1vMEppdjd3c19mWlAtdWZ5WG5EbTBIdE1xQ3h4LVprUVE0Vlc2REZ5WVo3bi1CS3k?oc=5",
+          "published_at": "2026-12-10T10:33:04+09:00"
+        },
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FSThaWGlxMThkMm9DTW51OGtUeE5nV0RZMFkwZnhnY1R2M3NNdHFVa2gza2lONW14cDBkeWQ4aVNsZkJTYlNsOThwcHA4aFdyU3VSQUZuOGRoMDjSAWBBVV95cUxPd3VELXp1MTd1NEQ3RVZ4UEZJdGtfanZ1SDdfNGk2eEdWRWNfWS1oc1NzN0FsMldBRkN1dXJ6VzctbUd1dEtLTllaQ2JWaF9KdkhYTTUzUHVNR0pYNFZud28?oc=5",
+          "published_at": "2026-12-10T10:44:14+09:00"
+        },
+        {
+          "name": "인디포커스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1CV2lEc2hXQW9lZWhmX2F4d2R3M0JpTWFXRTZLSV9oWi1rX2FyOHhPQWQwd2FHVldHdDNpWnJ2YWJSck0?oc=5",
+          "published_at": "2026-12-10T10:46:00+09:00"
+        },
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45VVZsS2VMMFJ4d2U5UXNZNTcxdDl1RDl4eDFwVkdYZDVXUldqSzl1RHgwSzFfQWVPWFR6T2FONjBESUlmZnItd1NaYU9YOF9KRzlaMHo0TnFJelJvYnNsMWlnSURpLWk0Z1RONzJIaEY5OTg?oc=5",
+          "published_at": "2026-12-10T10:46:30+09:00"
+        },
+        {
+          "name": "국제신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVBSaDhfaHhJcEdoVmFvbjFTNlJSQ2N2SWZoanZROGIyT1o1MEltczQ3VWVuQnVfTVd5OE9VMEFKT2lyY3BOWFozRGFadkdTb2o5b0JQZ3h2YXhUMDU1N28zVUFKQ09zcUhDaHhicU1iQm9FLVFsclhkcy0xM3R3b3kzMllseTJkanNFQW5R?oc=5",
+          "published_at": "2026-12-10T10:49:00+09:00"
+        },
+        {
+          "name": "포커스타임즈",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04UVYybW02U2JNUklMM29UUG1MYVd0X0oxcW5yWDI4VlNyay05NUlsVzJndHFTQ3pOa0lhck1haTZEOEt1MHB1bHkySElQQldJT01mWTFfUzg?oc=5",
+          "published_at": "2026-12-10T10:57:11+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xWFVtVU91d0doZkotdlAzdThOOXY2UExWdDVEeExKbW4wQnFhWUtNT2tSMEtaR0xNQ2FqMVl5WDFDTkduMkoxMFdMcw?oc=5",
+          "published_at": "2026-12-10T11:08:46+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16NFk4RldMeGVqY3FnaG1VSnpScm03aEZva0ktRHJicEhNM1V6ZE1XVmZqcmNQN1Z1M1c5OGhJdFdyVjVnVVB6NGpXdw?oc=5",
+          "published_at": "2026-12-10T11:23:02+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01cWdjRnByVzdLX1BDOW9aQU9GS2pjcUx3NkNTRUtqQWpCZG5nZ2lBYl8zOFM5bmdJT09rT2xZeE9VTUJ5THdEUlVCVQ?oc=5",
+          "published_at": "2026-12-10T12:33:00+09:00"
+        },
+        {
+          "name": "연합뉴스TV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaN2hKUlVlcHg0blBlSWhXTThla2dHMWhjcXUtd1F5ckFURmg5blRmTnJwQnNSU3g4VlBuRWlNYzc5Q0p5eG8xU1dPa1VUU0pLOFFySzc2MWJEb2tpcDlrMG9GU1lKMDQ?oc=5",
+          "published_at": "2026-12-10T13:04:00+09:00"
+        },
+        {
+          "name": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa19fcndxNExyTXdqdjR0dEt6Z3E3RWh4NjVRVFJvR3RfekpFZkhRS3ZqYldDM0tzeUpIVGl4aDBzSXk2OWdmNDZWN05RYS1ob0RhblZrZExsTEpBYlA3OWtLclNYWnhUczE4X2ZkXzBnUGxBYVdraGNsRTM2WUJwSy1WemVsVUc3MmRTdXdRYTA?oc=5",
+          "published_at": "2026-12-10T13:50:00+09:00"
+        },
+        {
+          "name": "세계일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQY0VJWE9yS2k2YXlHc0dSbVFxaEJITG1sbnNWWlpHMHFQSDJYYkJWdFpCQVhKUC00WmJSazNkQ1NlOTVsQnZXb3p0bEtDalRRMndVVFlYLVVwRklzUzVPbDlWY9IBVEFVX3lxTE55QnF2dm1FR1FkQ090QXlHc2pId1E5LU5KT0Z5VThZSHdVeEpyVW9RaEp0N0ZXU25CWEE0YmpCeExPTnFxb3pLdG9Sc3lMdWVOWXlobA?oc=5",
+          "published_at": "2026-12-10T14:53:44+09:00"
+        },
+        {
+          "name": "SK브로드밴드 회사소개",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Jam01MzVlQzhKbG9HY1BDeU1rRDhudGJsV1NDZlhkMGxmaEN3MFgxQXlYZ1ZSTThuZnp5V1BrbVN5NG9PX0xOcWZiWWRUeDRIMDFuZmZpZFJTY2dpRW9mNkRLaktXZGtraHoxM3ROWVU?oc=5",
+          "published_at": "2026-12-10T16:27:24+09:00"
+        }
+      ],
+      "id": "2026-12-11-traffic-0006"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "서울 지하철 2호선 신림역 화재로 역내 일부 구간 통제",
+      "summary": "서울 지하철 2호선 신림역 내부에서 화재가 발생하여 역내 일부 구간 이용이 일시 통제되었습니다.",
+      "region": [
+        "서울"
+      ],
+      "started_at": "2026-12-10T11:42:28+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "한국경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQWcxaUdVOWtmNzJ0aHhDNzlNaVlqa2Y0dk9sZk15X0RoLU1FQU9NeWx5TTRYcGVXUlg2VXlBM0NCeEYyZWtxTFFyOVB6MjJjNm5aR1VXYVVrQQ?oc=5",
+          "published_at": "2026-12-10T11:42:28+09:00"
+        }
+      ],
+      "id": "2026-12-11-traffic-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "강원 태백 대설 피해로 인한 가로수 쓰러짐 발생",
+      "summary": "대설주의보가 발효된 강원 태백시 일대에서 폭설로 인해 나무가 잇따라 쓰러져 소방당국이 긴급 안전조치를 실시했습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-10T17:46:36+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "뉴시스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hMVhudk5Ha0dIS0xodTZLWWN6eXZvZC03RGhpb0hOakNNa05UWGpzOVpLVlB5cVlNVmpZNHpwUTNwSzV2Q0hTcndrNXRWYkVpOXpPM3hGMHRkaW1KeXhGLdIBeEFVX3lxTE9EZ21XaG1WZkhTdWdncGp6SjRXb3E1VnppTEJ6YzNXVnd6ZVplSHRIS2N5MjVZQ3h2VExEeXB1d0JDTHFSMmZVeFp0R0kwdnNnM2pkWnQzNW4xU1ZHQjJEdlcxNWo1bDRKNTRSbmNyTVk4VHRkMWhMcQ?oc=5",
+          "published_at": "2026-12-10T17:46:36+09:00"
+        }
+      ],
+      "id": "2026-12-11-disaster-0008"
+    },
+    {
+      "category": "traffic",
+      "severity": "info",
+      "status": "ongoing",
+      "title": "중부내륙선 양평방향 충주분기점~감곡IC 구간 11일 일시 전면 차단",
+      "summary": "중부내륙고속도로 양평방향 충주분기점에서 감곡IC 구간이 12월 11일 낮 12시부터 약 20분간 일시 전면 차단됩니다.",
+      "region": [
+        "충북"
+      ],
+      "started_at": "2026-12-10T13:59:28+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "국제뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvQnRUR1NvMllLXzA3Zzk0XzBPN3pzZTFQNEZZQkFMSVpVdTNqOENENGplQjJHUXJUZVdVS1BlZl9DUGxQTk84N1ZCTTk5RjdrX3JLc2NSTUtNalQ0NXdpc1VlY3JYVGItUWVvMENB?oc=5",
+          "published_at": "2026-12-10T13:59:28+09:00"
+        },
+        {
+          "name": "동양일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PRXB6X0hONHktMjBKMjBndDl3a0pfSWk4ZVJ6YlhPMnVtalNzVUNUcTNQQXRpTlVRTzNBc05MSUIwTnFMelhUWFVFdzdGOUUxV1JESS0zdkYtaWQyaTA1TVl3ZUstQzRDUXQw?oc=5",
+          "published_at": "2026-12-10T15:03:24+09:00"
+        }
+      ],
+      "id": "2026-12-11-traffic-0009"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "강풍주의보 해제",
+      "summary": "보고 기간 중 거문도.초도, 울릉도.독도의 강풍주의보가 해제되었습니다. (기상청 발표 12-10 09:00 ~ 12-10 23:00)",
+      "region": [
+        "전남",
+        "경북"
+      ],
+      "started_at": "2026-12-10T09:00:00+09:00",
+      "ended_at": "2026-12-10T23:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-10T23:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-11-disaster-0010"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "대설주의보 해제",
+      "summary": "보고 기간 중 화천군, 홍천군평지, 삼척시산지, 평창군산지, 홍천군산지, 고성군산지 등 16개 구역의 대설주의보가 해제되었습니다. (기상청 발표 12-10 13:00 ~ 12-10 21:00)",
+      "region": [
+        "강원",
+        "경북"
+      ],
+      "started_at": "2026-12-10T13:00:00+09:00",
+      "ended_at": "2026-12-10T21:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-10T21:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-11-disaster-0011"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "제주 제주시 서쪽 57km 해역 규모 2.1 지진",
+      "summary": "기상청 발표: 제주 제주시 서쪽 57km 해역에서 규모 2.1 지진이 발생했습니다. (깊이 11km, 최대 진도 Ⅰ)",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-10T20:58:26+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/eqk-vol/search/korea.do",
+          "published_at": "2026-12-10T20:58:26+09:00"
+        }
+      ],
+      "id": "2026-12-11-disaster-0012"
+    }
+  ]
+}
