@@ -1,0 +1,251 @@
+{
+  "report_date": "2026-12-12",
+  "generated_at": "2026-12-12T20:45:44+09:00",
+  "window": {
+    "start": "2026-12-11T07:00:00+09:00",
+    "end": "2026-12-12T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 1건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 68건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 1건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 20건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": true,
+      "message": "gemini-3.8-flash: 기사 89건 → 사건 6건"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "서해안고속도로 무안 몽탄2터널 6중 추돌 사고",
+      "summary": "전남 무안군 서해안고속도로 몽탄2터널에서 차량 6대가 연쇄 추돌해 3명이 다쳤습니다.",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-11T13:11:16+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CUTVGTnV0WGlsc3F5RzlvdUl6al83NnEwSXpkQVJqeFVTckJVTUNiclNHdm80dHdqMklsWlN5MUhsZzdFYmx4cUJEZy10b1JHRkdBazRwWGlrYkXSAWBBVV95cUxQMWZWQVNPY2dsZTE2azQwU01qNzNXelZIMFhUVUZIS0lsWDVuMDh3OUtqQm45VHhRaXJoclYxMVU2TzJLTlF4UDhaTi1zOEJzWWdXQnNaOE51LXktbVlMMUc?oc=5",
+          "published_at": "2026-12-11T13:11:16+09:00"
+        },
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lZ3hoVmxyRXpKMjNEeTJWVTFyRDUyR3RRNVZvVU55a2I1WjkwY3MyaGdSN0tvZjRaUGtCOWpsWTZsTjhaS1ZsVGp6MA?oc=5",
+          "published_at": "2026-12-11T13:20:00+09:00"
+        },
+        {
+          "name": "전남일보|진일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54WG5zUnQwODFuYUUxcWJ0Z1owbkJYZkZHTDdhS2lKMUJ6MnhsblJaR2FYUkdMR25mcG9WRlFaNkRQQkNJV1lWTnVXNDlmUllha2cxc2JGMDlSVlNIN0FDZXdNd1Z5NDFiZVF0QUVpOA?oc=5",
+          "published_at": "2026-12-11T13:24:31+09:00"
+        },
+        {
+          "name": "전국매일신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XQ2REcGZhck9iUi1FNHE2T1ZKQkpRMXVnMXpSOS1XazV2ZW5XQTBYdE13dmZGTE1KYmI0UWl1UzNCcEY4QWFTY1Z3WWJ3M1p1aWJkR3NTc2tBV1NRQ0o4RUZHMmFKc05Nb25fSS13?oc=5",
+          "published_at": "2026-12-11T13:28:38+09:00"
+        },
+        {
+          "name": "KBC광주방송",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83WS1ST0s2VGs3MXhDLW5JTXc4V3hmbHpHWjEtZm9Pb1p3LXE1V2N6dkpkb2lYMC1RZ2RTUnU3djVINWFKUDhza2FXSTAyYmNvTkkydjBxVEJrRFAwdDJ4dw?oc=5",
+          "published_at": "2026-12-11T13:44:17+09:00"
+        },
+        {
+          "name": "메디컬투데이",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZQUVlZjhSTkQtVndZVVpscGo1OXJVMzQxMGt1QWJETnJqRWpiMEJRZkJwZWw3SVdMT0Y3d3FUN25xd0VrME9PWlhPV3hGQWE4NG83akgweHVKZnlMNS1VdDdIMjloYTFXNGtSYQ?oc=5",
+          "published_at": "2026-12-11T14:29:26+09:00"
+        }
+      ],
+      "id": "2026-12-12-traffic-0001"
+    },
+    {
+      "category": "traffic",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "전남 무안 화물차 충돌 및 화재로 도로 전면 통제",
+      "summary": "전남 무안군 무안읍 교촌교차로 인근 외곽도로에서 15톤 화물차가 중앙분리대를 들이받고 화재가 발생해 양방향 교통이 전면 통제되었습니다.",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-11T15:07:53+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "스페셜타임스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50emh2UG5JUl9USjduWlJDU0ZOYTlJVzhmbjdUTllSQnJpSXcyZU9yLUI0UXR6aXpxVXNUdVREemEwTTdfTk4wSERmMEJzMm9rc29EXzZhejB6eWZMV2dKYUtqbnctZ1RTVGY0eWVZRDliZw?oc=5",
+          "published_at": "2026-12-11T15:07:53+09:00"
+        },
+        {
+          "name": "뉴스1",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXY1NTQjNDRlZhNk1xbG0zdHVUSmhJYlptX3hMdF9pU0xLNUdDYmJjNEl5bF9uQjJ5a1FHaVFHWFhIblB5eHFUZlFaVFBGWW5TRU5YM0lUQVFMWlI0cWQ0?oc=5",
+          "published_at": "2026-12-11T15:29:52+09:00"
+        }
+      ],
+      "id": "2026-12-12-traffic-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "울산 남구 하천 스티렌 모노머 유출",
+      "summary": "울산 남구의 한 하천에서 화학물질인 스티렌 모노머가 유출되는 사고가 발생했으며, 인명피해는 없는 것으로 파악됐습니다.",
+      "region": [
+        "울산"
+      ],
+      "started_at": "2026-12-11T18:25:12+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "재경일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJNW4tVDdGdUVpa194X19CN3RzT05EcHczQk1wZWpWeWl0UEZVdVhuYVdvcTR5WmVIVHMtY2F4T1pQamhUYUlRTU5TYw?oc=5",
+          "published_at": "2026-12-11T18:25:12+09:00"
+        }
+      ],
+      "id": "2026-12-12-disaster-0003"
+    },
+    {
+      "category": "traffic",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "동해고속도로 부산 방향 3중 추돌 및 차량 화재",
+      "summary": "동해고속도로 부산 방향 도로에서 차량 3대가 잇따라 추돌한 뒤 승용차 1대에 불이 났습니다.",
+      "region": [],
+      "started_at": "2026-12-11T11:22:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "LG헬로비전",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEY0NfNkRkWXdsRXJXdzdQWnJUNUxhbzZQUnZWZ3B2OE1nZnRQd0lHWlByZ3BLbWF6UGhNS28yWUxfeFdlaVZjYVdlVmNPbl9wX1ZoeE1zRmt6d1FKS2lmUmdxcHFmVVBFRHdRSWkwUDFJQdIBdkFVX3lxTE5SVjhNMjd1UDJwRVpEYm1sUDBEQ3hBM1RTMUt2b2NmS0tjSWtkWTFYWkktTTNfaklrN3pLTlFyT3pqOV9aalJrYjEzS0xTUExiWWF0UnpnWF9sU0FfcjJjVWRpUEhxTE9lTlQtMl9kdS1vaHBuZEE?oc=5",
+          "published_at": "2026-12-11T11:22:00+09:00"
+        }
+      ],
+      "id": "2026-12-12-traffic-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "강원 태백 대설 속 도로 위 쓰러진 나무 긴급 제거",
+      "summary": "강원도 태백에서 대설주의보가 발효된 가운데 도로 위로 나무가 잇따라 쓰러져 소방 당국이 긴급 제거 작업을 벌였습니다.",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2026-12-11T07:11:45+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "콜뉴스24",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPQUFJcUNONkZrMU9YSE9FT1kzTDdpbWFQTmRYWGNZZnhBR3hXWWFZSkdEbXM2V1RHZW1qQi1MY3FHYUtoYUptbmJVOV9tWk1KcU05d1lVRnQ4ZTA1UGN2SE9WWGdNTXdTMG12Zw?oc=5",
+          "published_at": "2026-12-11T07:11:45+09:00"
+        }
+      ],
+      "id": "2026-12-12-disaster-0005"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "resolved",
+      "title": "경북 포항 동국제강 공장 화재 발생",
+      "summary": "경북 포항시 동국제강 공장에서 화재가 발생했으나 인명피해 없이 약 50분 만에 큰 불길이 잡혔습니다.",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2026-12-11T11:30:21+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "매일안전신문",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NSGU4amZ4TmZZYkdROVlwT2FtUUJxRmJlMW1SYmpCcHdEeHpSMllQeGFlNDk4T3J4YllGek5DZGZRZV81UDg5UTNXclZmMUJ1eEM1bHAyelHSAWhBVV95cUxPdnloZmhxZDZiSWhURWhhaE9acW5vSTlXUFBPaWpOTTFOa2JnNnhnS3pBNkl1bTN2cGhVRGVXdzNMT3AtVlRoUzdnQnJ2VUt2b2VvOUU0YUdFQjkwS0x1b0FJSTBPM0pQVQ?oc=5",
+          "published_at": "2026-12-11T11:30:21+09:00"
+        }
+      ],
+      "id": "2026-12-12-disaster-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "풍랑주의보 해제",
+      "summary": "보고 기간 중 경북남부앞바다, 동해남부남쪽안쪽먼바다, 동해남부남쪽바깥먼바다, 강원남부앞바다, 강원북부앞바다, 강원중부앞바다 등 7개 구역의 풍랑주의보가 해제되었습니다. (기상청 발표 12-11 09:00 ~ 12-12 02:00)",
+      "region": [
+        "강원",
+        "경북"
+      ],
+      "started_at": "2026-12-11T09:00:00+09:00",
+      "ended_at": "2026-12-12T02:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-12T02:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-12-disaster-0007"
+    }
+  ]
+}
