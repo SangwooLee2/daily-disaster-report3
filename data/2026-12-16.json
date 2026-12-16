@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-16",
-  "generated_at": "2026-12-16T00:57:07+09:00",
+  "generated_at": "2026-12-16T18:43:38+09:00",
   "window": {
     "start": "2026-12-15T07:00:00+09:00",
     "end": "2026-12-16T07:00:00+09:00"
@@ -14,8 +14,8 @@
   "sources_status": [
     {
       "name": "기상청 기상특보",
-      "ok": false,
-      "message": "TimeoutError: The read operation timed out"
+      "ok": true,
+      "message": "공식 발표 3건"
     },
     {
       "name": "기상청 지진정보",
@@ -40,22 +40,22 @@
     {
       "name": "Google 뉴스 RSS (재난·재해)",
       "ok": true,
-      "message": "검색어 4/4개 성공, 기사 75건"
+      "message": "검색어 4/4개 성공, 기사 59건"
     },
     {
       "name": "Google 뉴스 RSS (유무선 통신망 두절)",
       "ok": true,
-      "message": "검색어 2/2개 성공, 기사 3건"
+      "message": "검색어 2/2개 성공, 기사 4건"
     },
     {
       "name": "Google 뉴스 RSS (교통 두절)",
       "ok": true,
-      "message": "검색어 3/3개 성공, 기사 49건"
+      "message": "검색어 3/3개 성공, 기사 38건"
     },
     {
       "name": "Gemini 분류·요약",
       "ok": false,
-      "message": "ClientError: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguag"
+      "message": "ClientError: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generati"
     }
   ],
   "dropped": {
@@ -64,5 +64,69 @@
     "invalid": 0,
     "duplicate": 0
   },
-  "events": []
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "대설주의보 발효 중",
+      "summary": "구례군산간에 대설주의보가 발효 중입니다. 보고 기간 중 평창군산지, 삼척시산지, 강릉시산지, 홍천군산지, 양양군산지, 속초시산지 등 8개 구역에서는 해제되었습니다. (기상청 발표 12-15 07:00 ~ 12-16 04:20)",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-15T07:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-16T04:20:00+09:00"
+        }
+      ],
+      "id": "2026-12-16-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "제주도남동쪽안쪽먼바다, 제주도남동쪽바깥먼바다, 남해동부중간먼바다에 풍랑주의보가 발효 중입니다. 보고 기간 중 서해남부북쪽바깥먼바다, 서해남부북쪽안쪽먼바다, 서해남부남쪽안쪽먼바다, 서해남부남쪽바깥먼바다, 제주도서부앞바다, 제주도남부앞바다 등 25개 구역에서는 해제되었습니다. (기상청 발표 12-15 08:00 ~ 12-16 06:00)",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-15T08:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-16T06:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-16-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "강풍주의보 해제",
+      "summary": "보고 기간 중 거문도.초도, 흑산도.홍도, 완도군여서도의 강풍주의보가 해제되었습니다. (기상청 발표 12-15 09:00)",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-15T09:00:00+09:00",
+      "ended_at": "2026-12-15T09:00:00+09:00",
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-15T09:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-16-disaster-0003"
+    }
+  ]
 }
