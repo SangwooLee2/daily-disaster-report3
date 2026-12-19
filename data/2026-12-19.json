@@ -1,0 +1,132 @@
+{
+  "report_date": "2026-12-19",
+  "generated_at": "2026-12-19T10:01:45+09:00",
+  "window": {
+    "start": "2026-12-18T07:00:00+09:00",
+    "end": "2026-12-19T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 2건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 1건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 3/4개 성공, 기사 115건 · HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 1/2개 성공, 기사 0건 · HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 2/3개 성공, 기사 29건 · HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": false,
+      "message": "ClientError: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generati"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "흑산도.홍도에 강풍주의보가 발효 중입니다. 보고 기간 중 삼척시평지, 동해시평지, 영덕군, 경주시동부, 고성군평지, 속초시평지 등 21개 구역에서는 해제되었습니다. (기상청 발표 12-18 07:30 ~ 12-19 01:00)",
+      "region": [
+        "전남"
+      ],
+      "started_at": "2026-12-18T07:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-19T01:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-19-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "동해중부바깥먼바다, 제주도남서쪽안쪽먼바다, 제주도남서쪽바깥먼바다, 서해남부남쪽바깥먼바다, 서해남부남쪽안쪽먼바다, 서해남부북쪽안쪽먼바다 등 7개 구역에 풍랑주의보가 발효 중입니다. 보고 기간 중 동해중부안쪽먼바다, 강원남부앞바다, 강원북부앞바다, 강원중부앞바다, 동해남부북쪽안쪽먼바다에서는 해제되었습니다. (기상청 발표 12-18 10:00 ~ 12-19 04:00)",
+      "region": [
+        "제주"
+      ],
+      "started_at": "2026-12-18T10:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2026-12-19T04:00:00+09:00"
+        }
+      ],
+      "id": "2026-12-19-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "resolved",
+      "title": "대구 군위군 남남동쪽 10km 지역 규모 2.0 지진",
+      "summary": "기상청 발표: 대구 군위군 남남동쪽 10km 지역에서 규모 2.0 지진이 발생했습니다. (깊이 17km, 최대 진도 Ⅰ)",
+      "region": [
+        "대구"
+      ],
+      "started_at": "2026-12-18T10:26:26+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/eqk-vol/search/korea.do",
+          "published_at": "2026-12-18T10:26:26+09:00"
+        }
+      ],
+      "id": "2026-12-19-disaster-0003"
+    }
+  ]
+}
