@@ -1,0 +1,251 @@
+{
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02T11:27:37+09:00",
+  "window": {
+    "start": "2027-01-01T07:00:00+09:00",
+    "end": "2027-01-02T07:00:00+09:00"
+  },
+  "sample": false,
+  "attribution": [
+    "자료출처 — 기상청(기상청 API허브) 「기상특보」·「국내·외 지진정보」를 이 페이지가 재가공(특보구역 묶음·요약)",
+    "자료출처 — 국토교통부 국가교통정보센터(ITS 오픈API) 돌발상황·재난상황·위험물질 운송차량 사고정보를 이 페이지가 재가공",
+    "언론 보도 항목: Google 뉴스 검색 결과를 Google Gemini(AI)로 묶고 요약 (항목별 원문 링크)"
+  ],
+  "sources_status": [
+    {
+      "name": "기상청 기상특보",
+      "ok": true,
+      "message": "공식 발표 8건"
+    },
+    {
+      "name": "기상청 지진정보",
+      "ok": true,
+      "message": "공식 발표 0건"
+    },
+    {
+      "name": "국가교통정보센터 돌발상황",
+      "ok": false,
+      "message": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+    },
+    {
+      "name": "국가교통정보센터 재난상황",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "국가교통정보센터 위험물질 운송차량 사고",
+      "ok": false,
+      "message": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": "Google 뉴스 RSS (재난·재해)",
+      "ok": true,
+      "message": "검색어 4/4개 성공, 기사 141건"
+    },
+    {
+      "name": "Google 뉴스 RSS (유무선 통신망 두절)",
+      "ok": true,
+      "message": "검색어 2/2개 성공, 기사 0건"
+    },
+    {
+      "name": "Google 뉴스 RSS (교통 두절)",
+      "ok": true,
+      "message": "검색어 3/3개 성공, 기사 33건"
+    },
+    {
+      "name": "Gemini 분류·요약",
+      "ok": false,
+      "message": "ClientError: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguag"
+    }
+  ],
+  "dropped": {
+    "no_source": 0,
+    "out_of_window": 0,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "events": [
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "풍랑경보 발효 중",
+      "summary": "남해동부중간먼바다, 전남광주북부서해앞바다, 전남광주중부서해앞바다, 경북북부앞바다, 강원중부앞바다, 강원북부앞바다 등 7개 구역에 풍랑경보가 발효 중입니다. (기상청 발표 01-01 07:00 ~ 01-01 12:00)",
+      "region": [
+        "강원",
+        "전남",
+        "경북"
+      ],
+      "started_at": "2027-01-01T07:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2027-01-01T12:00:00+09:00"
+        }
+      ],
+      "id": "2027-01-02-disaster-0001"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "강풍경보 발효 중",
+      "summary": "제주시중산간, 제주도산지, 울릉도.독도에 강풍경보가 발효 중입니다. (기상청 발표 01-01 08:30 ~ 01-02 03:00)",
+      "region": [
+        "경북",
+        "제주"
+      ],
+      "started_at": "2027-01-01T08:30:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2027-01-02T03:00:00+09:00"
+        }
+      ],
+      "id": "2027-01-02-disaster-0002"
+    },
+    {
+      "category": "disaster",
+      "severity": "critical",
+      "status": "ongoing",
+      "title": "대설경보 발효 중",
+      "summary": "울릉도.독도에 대설경보가 발효 중입니다. 보고 기간 중 태안군, 홍성군서부에서는 해제되었습니다. (기상청 발표 01-01 11:00 ~ 01-02 03:40)",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2027-01-01T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2027-01-02T03:40:00+09:00"
+        }
+      ],
+      "id": "2027-01-02-disaster-0003"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "대설주의보 발효 중",
+      "summary": "곡성군북부, 순창군, 정읍시, 화순군, 담양군, 광주동부 등 22개 구역에 대설주의보가 발효 중입니다. 보고 기간 중 군산시(옥도면 제외), 김제시, 장흥군, 영암군, 군산옥도면(어청도 제외), 신안군(흑산면제외) 등 31개 구역에서는 해제되었습니다. (기상청 발표 01-01 07:00 ~ 01-02 07:00)",
+      "region": [
+        "광주",
+        "충남",
+        "전북",
+        "전남",
+        "경북",
+        "경남"
+      ],
+      "started_at": "2027-01-01T07:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2027-01-02T07:00:00+09:00"
+        }
+      ],
+      "id": "2027-01-02-disaster-0004"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "한파주의보 발효 중",
+      "summary": "양양군산지에 한파주의보가 발효 중입니다. 보고 기간 중 경산시, 울진군평지, 연평도.우도, 백령도.대청도, 서귀포시남부, 제주시동부 등 50개 구역에서는 해제되었습니다. (기상청 발표 01-01 10:00 ~ 01-01 10:10)",
+      "region": [
+        "강원"
+      ],
+      "started_at": "2027-01-01T10:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2027-01-01T10:10:00+09:00"
+        }
+      ],
+      "id": "2027-01-02-disaster-0005"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "강풍주의보 발효 중",
+      "summary": "완도군여서도, 거문도.초도, 흑산도.홍도, 제주시중산간, 제주시북부, 서귀포시서부 등 20개 구역에 강풍주의보가 발효 중입니다. 보고 기간 중 백령도.대청도, 군산어청도, 인천북부, 연평도.우도, 시흥시, 평택시 등 85개 구역에서는 해제되었습니다. (기상청 발표 01-01 11:00 ~ 01-02 03:00)",
+      "region": [
+        "강원",
+        "전남",
+        "제주"
+      ],
+      "started_at": "2027-01-01T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2027-01-02T03:00:00+09:00"
+        }
+      ],
+      "id": "2027-01-02-disaster-0006"
+    },
+    {
+      "category": "disaster",
+      "severity": "warning",
+      "status": "ongoing",
+      "title": "풍랑주의보 발효 중",
+      "summary": "서해중부북쪽안쪽먼바다, 서해중부북쪽바깥먼바다, 서해중부남쪽안쪽먼바다, 서해중부남쪽바깥먼바다, 서해남부북쪽바깥먼바다, 전남광주북부서해앞바다 등 29개 구역에 풍랑주의보가 발효 중입니다. 보고 기간 중 인천·경기남부앞바다, 인천·경기북부앞바다, 경남중부남해앞바다, 거제시동부앞바다, 경남서부남해앞바다, 전남광주서부남해앞바다 등 9개 구역에서는 해제되었습니다. (기상청 발표 01-01 11:00 ~ 01-02 06:00)",
+      "region": [
+        "강원",
+        "전북",
+        "전남",
+        "경북",
+        "제주"
+      ],
+      "started_at": "2027-01-01T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2027-01-02T06:00:00+09:00"
+        }
+      ],
+      "id": "2027-01-02-disaster-0007"
+    },
+    {
+      "category": "disaster",
+      "severity": "info",
+      "status": "ongoing",
+      "title": "건조주의보 발효 중",
+      "summary": "포항시, 영덕군, 울진군산지에 건조주의보가 발효 중입니다. (기상청 발표 01-01 11:00)",
+      "region": [
+        "경북"
+      ],
+      "started_at": "2027-01-01T11:00:00+09:00",
+      "ended_at": null,
+      "sources": [
+        {
+          "name": "기상청",
+          "type": "official",
+          "url": "https://www.weather.go.kr/w/weather/warning/status.do",
+          "published_at": "2027-01-01T11:00:00+09:00"
+        }
+      ],
+      "id": "2027-01-02-disaster-0008"
+    }
+  ]
+}
